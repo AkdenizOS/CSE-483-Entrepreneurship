@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Quiz havuzunu ve ek soruları denetler, iki klasörün konu dosyalarını ve README.md'lerini üretir.
+"""Quiz havuzunu ve ek soruları denetler, iki klasörün konu dosyalarını ve README.md'lerini,
+bir de lab sayfasının menüsünü (lab.json) üretir.
 
 Kullanım: python3 exams/olustur.py
 """
 import collections
+import html
 import json
 import pathlib
 import re
@@ -201,7 +203,37 @@ def write(folder, questions, page, readme):
     (folder / "README.md").write_text("\n".join(readme(by_topic, place)), encoding="utf-8")
 
 
+def lab_menu():
+    """Lab'ın sol menüsü. Başlıklar soru dosyalarından ve video sayfalarından gelir; "page" lab'daki sayfadır."""
+    asked_in, extra_in = (collections.Counter(q["topic"] for q in d["questions"]) for d in (pool, extra))
+
+    def chapters(folder):
+        return [{"title": t["title"].replace("Bölüm ", "").replace(":", " ·", 1), "page": f"kosgeb.html?bolum={int(t['id'][-2:])}", "file": t["note"],
+                 "questions": {"page": f"quiz-havuzu.html#{t['id']}", "count": asked_in[t["id"]] + extra_in[t["id"]]}}
+                for t in topics if t["note"].startswith(f"kosgeb/{folder}/")]
+
+    def video(path):
+        title = html.unescape(re.search(r"<h1>(.*?)</h1>", path.read_text(encoding="utf-8"))[1])
+        return {"title": f"{int(path.name[:2])} · {title}", "page": f"video-notlari.html?sayfa=tr/{path.name}"}
+
+    in_group = collections.Counter(q["group"] for q in extra["questions"])
+    videos = [video(p) for p in sorted((HERE.parent / "resources/videos/tr").glob("[0-9]*.html"))]
+    return {
+        "lead": "Quiz soruları, KOSGEB bölümleri ve ders videolarının notları tek yerde.",
+        "start": {"title": "Quiz havuzunu çöz", "page": "quiz-havuzu.html#havuz"},
+        "parts": [
+            {"title": "Sorular", "note": f"Quizlerde çıkan {len(pool['questions'])} soru, ayrıca {len(extra['questions'])} ek soru", "items":
+                [{"title": "Tüm sorularda ara", "page": "quiz-havuzu.html"}, {"title": "Quiz havuzu", "page": "quiz-havuzu.html#havuz", "count": len(pool["questions"])}]
+                + [{"title": g["title"], "page": f"quiz-havuzu.html#{g['id']}", "count": in_group[g["id"]]} for g in groups]},
+            {"title": "KOSGEB final", "note": "İleri Girişimcilik, Bölüm 9–16: not, video özeti ve sorular", "items": chapters("ileri")},
+            {"title": "KOSGEB vize", "note": "Geleneksel Girişimcilik, Bölüm 1–8: not, video özeti ve sorular", "items": chapters("geleneksel")},
+            {"title": "Ders videoları", "note": f"{len(videos)} videonun görselli notları, Türkçe ve İngilizce", "items": videos},
+        ],
+    }
+
+
 check()
+(HERE.parent / "lab.json").write_text(json.dumps(lab_menu(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 write(POOL_DIR, pool["questions"], pool_page, pool_readme)
 write(EXTRA_DIR, extra["questions"], extra_page, lambda by_topic, place: extra_readme(by_topic))
 print(f"havuz {len(pool['questions'])}, ek {len(extra['questions'])} soru, {ND} deneme")
