@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 Aşağıdakilerden hangisi girişimcinin iki kişiyi tanıştırmasıyla ilgili doğru değildir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 217, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 Business Networking Akademi araştırmalarına göre insanlar ilişkilerini yönetmediklerinde cep telefonlarına kayıtlı kişilerin en fazla yüzde kaçıyla görüşürler?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 216, Kendimizi Sınayalım S5; LMS Bölüm 9 S5. Görüldüğü
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Aşağıdakilerden hangisi girişimcinin sosyal ağlarda etkili bir çevre oluşturmasıyla ilgili doğru değildir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 217, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 I- Tanınmak  
 II- Zaman kazanmak  
@@ -101,7 +101,7 @@ Kaynak: Kitap s. 216, Kendimizi Sınayalım S3; LMS Bölüm 9 S9. Görüldüğü
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 “Paydaşların hepsi önemlidir. Ancak bir tanesi, girişimin geleceğini daha çok etkiler.” Bu paydaş, aşağıdakilerden hangisidir?
 

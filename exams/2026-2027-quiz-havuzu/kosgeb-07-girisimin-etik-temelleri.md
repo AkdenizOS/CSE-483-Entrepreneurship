@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/8 deneme
+**Kaç kez soruldu:** 2/9 deneme
 
 Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın düzenlenmesine yönelik kurallara işaret etmektedir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, den
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 “Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 4.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 “Girişimcinin öngörülebilir olması” aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 8.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zamanında ödeme sorumluluğu aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim, tedarik pazarlama ve satış sonrası hizmetleri hangi sorumluluk alanı içerisinde yer almaktadır?
 

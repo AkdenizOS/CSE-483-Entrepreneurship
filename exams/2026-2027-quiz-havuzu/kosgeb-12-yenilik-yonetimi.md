@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 Aşağıdaki bireylerin yenilik sürecinde üstlendikleri rollerden hangisi yenilikleri destekleme ve yeni fikirlerin ortaya çıkması için zemin hazırlama faaliyetlerini içermektedir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 295, Kendimizi Sınayalım S8; LMS Bölüm 12 S2. Görüldüğ�
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 “Daha önce olmayan bir ürün/hizmet, süreç veya yöntemin geliştirilmesi ile faydaya dönüşen değişiklik” şeklinde tanımlanan yenilik türü aşağıdakilerden hangisidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 294, Kendimizi Sınayalım S3; LMS Bölüm 12 S4. Görüldüğ�
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 Aşağıdaki yenilik stratejilerinin hangisinde daha önce başkaları tarafından geliştirilen yeniliklerden ziyade öncü olan yenilikleri ortaya çıkarmaya yönelme söz konusudur?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 295, Kendimizi Sınayalım S10; LMS Bölüm 12 S3. Görüldüğ
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 I. Yenilik; sürdürülebilir ekonomik büyüme için bir itici güçtür.  
 II. Yenilik, rekabet gücünün temel dinamiğidir.  
@@ -100,7 +100,7 @@ Kaynak: Kitap s. 294, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Aşağıdakilerden hangisi başarılı bir yeniliğin özelliklerinde biri olarak ifade edilemez?
 
@@ -123,7 +123,7 @@ Kaynak: Kitap s. 295, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 “Yeniliğin ortaya çıkması için işletmenin tüm birimlerinin birlikte ve uyumlu bir şekilde çalışması gerekir.” cümlesi ile yeniliğin aşağıdaki özelliklerinden hangisine vurgu yapılmaktadır?
 
@@ -146,7 +146,7 @@ Kaynak: Kitap s. 294, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Aşağıdakilerden hangisi yenilikçi bir örgüt kültürü inşa etmek için yapılması gerekenlerden biri değildir?
 
@@ -169,7 +169,7 @@ Kaynak: Kitap s. 295, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 ## Soru 8
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Aşağıdakilerin hangisi yeniliğin içsel kaynaklarından biridir?
 

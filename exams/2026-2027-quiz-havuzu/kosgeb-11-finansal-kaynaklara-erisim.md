@@ -1,10 +1,33 @@
 # Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim
 
-11 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/11-finansal-kaynaklara-erisim.md). Havuzun geneli: [README](README.md).
+12 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/11-finansal-kaynaklara-erisim.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
+
+Girişimcinin sattığı mal veya hizmetin bedelinin ödeme vadesinin, girişimcinin faaliyetlerini yürütmek üzere satın aldığı mal veya hizmetin ödeme vadesinden fazla olması neticesinde daha fazla fon ihtiyacının doğması durumunu ifade eden kavram aşağıdakilerden hangisidir?
+
+- a) alacaklara yatırım yapma
+- b) vadeli satış
+- c) teminat temelli satış
+- d) vadeli borçlanma
+- e) bölünmüş fonlama
+
+<details>
+<summary>Cevap</summary>
+
+**a) alacaklara yatırım yapma**
+
+Müşteriler size, sizin tedarikçiye ödeme yaptığınızdan daha geç ödüyorsa paranız alacaklarda bağlı kalır. Bu açığı finanse etmeye alacaklara yatırım yapma denir.
+
+Kaynak: Kitap metni s. 252; LMS Bölüm 11 S6. Görüldüğü yer: derleme, deneme 9.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 1/9 deneme
 
 Girişimcinin bir grup insan tarafından internet aracılığıyla finanse edilmesine ne denir?
 
@@ -25,9 +48,32 @@ Kaynak: Kitap s. 270, Kendimizi Sınayalım S8. Görüldüğü yer: derleme, den
 
 </details>
 
-## Soru 2
+## Soru 3
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
+
+Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değildir?
+
+- a) Borç için ödenen faiz ve diğer giderler vergiden düşülebilir.
+- b) Borçla finansmanda girişimciler kontrolü başkaları ile paylaşmazlar.
+- c) Borcun maliyeti özsermayenin maliyetinden daha azdır.
+- d) Borcun maliyeti (faiz) girişimcinin kazancına bağlı değildir.
+- e) Borç arttıkça girişimin riski artar.
+
+<details>
+<summary>Cevap</summary>
+
+**e) Borç arttıkça girişimin riski artar.**
+
+Borç arttıkça riskin artması doğru bir ifadedir, ancak fayda değil sakıncadır: işler kötü gitse de faiz ve anapara ödenmek zorundadır. Diğer seçenekler borçla finansmanın avantajlarıdır.
+
+Kaynak: Kitap s. 269, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, deneme 9.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/9 deneme
 
 Aşağıdakilerden hangisi özsermaye bulmaya yönelik finansman türlerindendir?
 
@@ -48,9 +94,9 @@ Kaynak: Kitap metni s. 255. Görüldüğü yer: derleme, deneme 6.
 
 </details>
 
-## Soru 3
+## Soru 5
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 Aşağıdakilerden hangisi girişimcilere destek veren kamu kurum ve kuruluşları arasında yer almaz?
 
@@ -71,9 +117,9 @@ Kaynak: Kitap metni s. 265-267. Görüldüğü yer: deneme 7.
 
 </details>
 
-## Soru 4
+## Soru 6
 
-**Kaç kez soruldu:** 1/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
 Faktoring şirketinin girişimciye sadece finansman hizmeti sunduğu, faktoring firmasının faturadan vadeye kadar olan faiz ve masrafı düşerek girişimciye ön ödeme yaptığı, tahsilatı girişimcinin yürüttüğü faktoring türü aşağıdakilerden hangisidir?
 
@@ -94,32 +140,32 @@ Kaynak: Kitap metni s. 262. Görüldüğü yer: deneme 7.
 
 </details>
 
-## Soru 5
+## Soru 7
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
 
-Girişimcinin sattığı mal veya hizmetin bedelinin ödeme vadesinin, girişimcinin faaliyetlerini yürütmek üzere satın aldığı mal veya hizmetin ödeme vadesinden fazla olması neticesinde daha fazla fon ihtiyacının doğması durumunu ifade eden kavram aşağıdakilerden hangisidir?
+Uzun vadeli yatırım malının ihracatı işlemlerinin finansmanında kullanılan finansman kaynağı hangisidir?
 
-- a) alacaklara yatırım yapma
-- b) vadeli satış
-- c) teminat temelli satış
-- d) vadeli borçlanma
-- e) bölünmüş fonlama
+- a) kredili mevduat
+- b) barter
+- c) borçlu cari hesap
+- d) forfaiting
+- e) taksit ödemeli kredi
 
 <details>
 <summary>Cevap</summary>
 
-**a) alacaklara yatırım yapma**
+**d) forfaiting**
 
-Müşteriler size, sizin tedarikçiye ödeme yaptığınızdan daha geç ödüyorsa paranız alacaklarda bağlı kalır. Bu açığı finanse etmeye alacaklara yatırım yapma denir.
+Forfaiting, genellikle bir yıldan uzun vadeli yatırım malı ihracatından doğan alacağın forfaitere devredilip iskonto edilmesidir. Barter takastır; borçlu cari hesap ve taksit ödemeli kredi ise banka kredisi türleridir.
 
-Kaynak: Kitap metni s. 252; LMS Bölüm 11 S6. Görüldüğü yer: derleme.
+Kaynak: Kitap s. 269, Kendimizi Sınayalım S5. Görüldüğü yer: deneme 9.
 
 </details>
 
-## Soru 6
+## Soru 8
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Kısa vadeli krediler daha çok hangi amaçla kullanılmalıdır?
 
@@ -140,9 +186,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 7
+## Soru 9
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Aşağıdakilerden hangisi özsermaye ile finansman çeşitlerindendir?
 
@@ -163,9 +209,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 8
+## Soru 10
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 İlgili şirketin, girişimcinin ihtiyaç duyduğu bir makine, techizat veya gayrimenkulü satın alıp kullanımını dönemlik kira ödemeleri karşılığında girişimciye vermesi ve sözleşme dönemi sonunda mülkiyetin sembolik bir bedelle veya bedelsiz olarak girişimciye devredilmesi işlemini ifade eden finansman türü aşağıdakilerden hangisidir?
 
@@ -186,9 +232,9 @@ Kaynak: Kitap metni s. 262. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 9
+## Soru 11
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Nakit girişi düzenli olan işletmeler, ne tür banka kredisi kullanmalıdır?
 
@@ -209,9 +255,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 10
+## Soru 12
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 
@@ -229,28 +275,5 @@ Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 Risk (girişim) sermayesi ağırlıklı olarak büyümeyi finanse eder: talebi kanıtlanmış ve ölçeklenmek için paraya ihtiyaç duyan firmaları. Çekirdek ve kuruluş sermayesi genellikle daha önce kuruculardan, aileden, hibelerden veya iş meleklerinden gelir; halka arz ise çoğunlukla bir çıkış yoludur.
 
 Kaynak: Kitap s. 270, Kendimizi Sınayalım S10; LMS Bölüm 11 S1. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 11
-
-**Kaç kez soruldu:** 0/8 deneme
-
-Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değildir?
-
-- a) Borç için ödenen faiz ve diğer giderler vergiden düşülebilir.
-- b) Borçla finansmanda girişimciler kontrolü başkaları ile paylaşmazlar.
-- c) Borcun maliyeti özsermayenin maliyetinden daha azdır.
-- d) Borcun maliyeti (faiz) girişimcinin kazancına bağlı değildir.
-- e) Borç arttıkça girişimin riski artar.
-
-<details>
-<summary>Cevap</summary>
-
-**e) Borç arttıkça girişimin riski artar.**
-
-Borç arttıkça riskin artması doğru bir ifadedir, ancak fayda değil sakıncadır: işler kötü gitse de faiz ve anapara ödenmek zorundadır. Diğer seçenekler borçla finansmanın avantajlarıdır.
-
-Kaynak: Kitap s. 269, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 </details>

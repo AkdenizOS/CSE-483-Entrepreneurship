@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 3/8 deneme
+**Kaç kez soruldu:** 4/9 deneme
+
+The snow-clearing founder argues that being a student while starting a company is a real advantage. What reason does the interview give?
+
+- a) Students can use university labs and equipment without any charge
+- b) Students already know how corporates and large institutions operate
+- c) Investors take students more seriously than experienced engineers
+- d) Students may run a company without registering it as a business
+- e) A near "blank page" with little to lose can think outside the box
+
+<details>
+<summary>Cevap</summary>
+
+**e) A near "blank page" with little to lose can think outside the box**
+
+Öğrencinin işlerin nasıl "yapılması gerektiğine" dair yerleşik kalıpları ve kaybedecek şeyi azdır. Bu da alışılmadık çözümleri düşünmeyi ve denemeyi kolaylaştırır.
+
+Kaynak: Video 2. Görüldüğü yer: derleme, deneme 2, deneme 5, deneme 6, deneme 9.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 3/9 deneme
 
 A founder got stuck in a Dutch train because of a few centimetres of snow, then watched a video of trucks clearing an airport runway and imagined one machine that clears and compresses the snow in a single pass. How does the interview classify where this idea came from?
 
@@ -25,32 +48,9 @@ Kaynak: Video 2. Görüldüğü yer: derleme, deneme 1, deneme 7, deneme 8.
 
 </details>
 
-## Soru 2
-
-**Kaç kez soruldu:** 3/8 deneme
-
-The snow-clearing founder argues that being a student while starting a company is a real advantage. What reason does the interview give?
-
-- a) Students can use university labs and equipment without any charge
-- b) Students already know how corporates and large institutions operate
-- c) Investors take students more seriously than experienced engineers
-- d) Students may run a company without registering it as a business
-- e) A near "blank page" with little to lose can think outside the box
-
-<details>
-<summary>Cevap</summary>
-
-**e) A near "blank page" with little to lose can think outside the box**
-
-Öğrencinin işlerin nasıl "yapılması gerektiğine" dair yerleşik kalıpları ve kaybedecek şeyi azdır. Bu da alışılmadık çözümleri düşünmeyi ve denemeyi kolaylaştırır.
-
-Kaynak: Video 2. Görüldüğü yer: derleme, deneme 2, deneme 5, deneme 6.
-
-</details>
-
 ## Soru 3
 
-**Kaç kez soruldu:** 2/8 deneme
+**Kaç kez soruldu:** 2/9 deneme
 
 The founder of Tide Microfluidics developed a technology for making small particles during a PhD and was already in contact with pharmaceutical and food companies. According to the interview, what finally let the founder identify a clear market need for ultrasound contrast agents?
 

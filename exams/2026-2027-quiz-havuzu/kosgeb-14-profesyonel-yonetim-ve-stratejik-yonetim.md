@@ -1,10 +1,33 @@
 # Bölüm 14: Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim
 
-5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md). Havuzun geneli: [README](README.md).
+6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 1/9 deneme
+
+Stratejik yönetimle ilgili aşağıdakilerden hangisi yanlıştır?
+
+- a) Stratejik yönetimin temelinde karar alma yatmaktadır.
+- b) Rekabet üstünlüğünün uzun bir süre elde tutulması önemlidir.
+- c) Kârlılık girişim performansını ölçmede en fazla tercih edilen yoldur.
+- d) Stratejik yönetim, girişimin dış ve iç çevresinin analizlerini; stratejinin belirlenmesini ve uygulanmasını birleştiren bütünleşik bir yönetim sürecidir.
+- e) Rekabet üstünlüğü, rakiplerin önünde ya da performans açısından endüstri ortalamasının üzerinde olmak demektir.
+
+<details>
+<summary>Cevap</summary>
+
+**a) Stratejik yönetimin temelinde karar alma yatmaktadır.**
+
+Stratejik yönetimin temelinde karar alma değil, sürdürülebilir rekabet üstünlüğü yatar. Diğer ifadeler kitapta doğru olarak geçer.
+
+Kaynak: Kitap s. 335, Kendimizi Sınayalım S8; LMS Bölüm 14 S10. Görüldüğü yer: deneme 9.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 0/9 deneme
 
 Aşağıdakilerden hangisi biçimselleşmenin üstünlükleri arasında yer almaz?
 
@@ -25,9 +48,9 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S2; LMS Bölüm 14 S9. Görüldüğ�
 
 </details>
 
-## Soru 2
+## Soru 3
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Karar alma sürecinde yeni fikirlere en fazla ihtiyaç duyulan aşama aşağıdakilerden hangisidir?
 
@@ -48,9 +71,9 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S5; LMS Bölüm 14 S6. Görüldüğ�
 
 </details>
 
-## Soru 3
+## Soru 4
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Aşağıdakilerden hangisi işlevsel yapının üstünlükleri arasında yer alır?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 Aşağıdakilerden hangisi özendirici bir ücret sistemidir?
 
@@ -94,9 +117,9 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 0/8 deneme
+**Kaç kez soruldu:** 0/9 deneme
 
 İşlevsel ve çok bölümlü yapıları bir arada uygulama olanağı sağlayan yapı aşağıdakilerden hangisidir?
 

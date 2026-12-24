@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 5/8 deneme
+**Kaç kez soruldu:** 5/9 deneme
 
 A founder took a snow-clearing prototype to the Finnish Arctic Circle for two months, but no snow fell, the lake ice was too thin to drive on, the prototype was slow to set up, and the funding ran only until April. What lesson did the founder draw?
 
@@ -27,7 +27,7 @@ Kaynak: Video 7. Görüldüğü yer: derleme, deneme 1, deneme 5, deneme 6, dene
 
 ## Soru 2
 
-**Kaç kez soruldu:** 3/8 deneme
+**Kaç kez soruldu:** 4/9 deneme
 
 At BitSensor, a new feature such as hacker profiles is first released as a very small, unstable version, and only later does the team spend several weeks turning it into a stable part of the product. Why does the founder work this way?
 
@@ -44,6 +44,6 @@ At BitSensor, a new feature such as hacker profiles is first released as a very 
 
 Küçük bir ilk sürüm, müşterilerin özelliği kullanıp kullanmadığını ve nasıl kullandığını gösterir. Kararlı hale getirmek için gereken haftalar ancak işe yaradığı görülen özelliğe harcanır.
 
-Kaynak: Video 7. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 4, csehavuz.
+Kaynak: Video 7. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 4, csehavuz, deneme 9.
 
 </details>
