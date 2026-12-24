@@ -95,6 +95,10 @@ img {
   gap: 1.25rem;
 }
 
+.top .pager {
+  white-space: nowrap;
+}
+
 /* ---------- hero ---------- */
 
 .hero {

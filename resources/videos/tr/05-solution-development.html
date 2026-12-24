@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05 · Çözüm geliştirme (Solution development) · CSE 483 video notları</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <a class="home" href="index.html">CSE 483 · Video notları</a>
+  <nav class="pager" aria-label="Videolar">
+    <a href="../05-solution-development.html" lang="en" hreflang="en">English</a>
+    <a href="04-getting-the-idea.html">&larr; 04</a>
+    <a href="06-customer-discovery-and-validation.html">06 &rarr;</a>
+  </nav>
+</header>
+
+<main>
+<header class="hero">
+  <span class="num" aria-hidden="true">05</span>
+  <p class="kicker">Hafta 2 · Ders 3</p>
+  <h1>Çözüm geliştirme</h1>
+  <p class="lede">Bir iş fikri bir yığın tahminle başlar. Bu ders tahminleri gerçeklere nasıl çevireceğini gösteriyor: bir beachhead market seç, bir persona ile konuş, ürün uyana kadar pivot et, pazarın büyüklüğünü hesapla ve fiyatı giderdiğin acıya göre belirle.</p>
+  <dl class="facts">
+    <div><dt>Süre</dt><dd>9:50</dd></div>
+    <div><dt>Biçim</dt><dd>Animasyonlu ders</dd></div>
+    <div><dt>Eğitmen</dt><dd>Dap Hartmann (TU Delft)</dd></div>
+  </dl>
+  <figure>
+    <a href="../img/05/title.jpg"><img src="../img/05/title.jpg" alt="Başlık kartı: Entrepreneurship for Engineers, Solution Development, Dap Hartmann, TU Delft" width="1280" height="720"></a>
+  </figure>
+</header>
+
+<nav class="toc" aria-label="Bölümler">
+  <h2>Bu videoda</h2>
+  <ol>
+    <li><span class="ts">00:00</span><a href="#guesses">Gerçeğe dönüşmesi gereken tahminler</a></li>
+    <li><span class="ts">01:05</span><a href="#beachhead">Beachhead market (köprübaşı pazar)</a></li>
+    <li><span class="ts">01:35</span><a href="#persona">Persona ve pivot</a></li>
+    <li><span class="ts">02:43</span><a href="#market-size">Pazar ne kadar büyük?</a></li>
+    <li><span class="ts">04:03</span><a href="#pricing">Fiyatı maliyete değil acıya göre belirle</a></li>
+    <li><span class="ts">05:25</span><a href="#price-factors">Fiyatı etkileyen diğer şeyler</a></li>
+    <li><span class="ts">06:45</span><a href="#hci">Vaka: Holland Container Innovations</a></li>
+    <li><span class="ts">08:44</span><a href="#principles">Üç ilke</a></li>
+    <li><span class="ts">&middot;&middot;:&middot;&middot;</span><a href="#terms">Bilinmesi gereken terimler</a></li>
+  </ol>
+</nav>
+
+<article class="notes">
+
+<section id="guesses">
+  <span class="ts">00:00</span>
+  <h2>Gerçeğe dönüşmesi gereken tahminler</h2>
+  <p>İş fikrin ancak onun için ödeme yapmaya istekli müşterilerin sayısı kadar iyidir. Müşterinin gerçek bir acısını gidermeli ya da ona gerçek bir kazanç sağlamalısın. Bu acıyı ya da kazancı para olarak sayıya da dökmelisin, çünkü bu sayı ürününün fiyatını belirlemene yardım eder.</p>
+  <p>Girişimci adaylarının çoğunun yaptığı en büyük hata, müşterinin ne istediğini tam olarak bildiğini varsayıp ürünü bu algıya göre yapmaktır. Pazarda bir ihtiyaç belirlediğinde, varsayımını potansiyel müşterilerle konuşarak doğrula. Başlangıçta iş fikrin bir yığın tahmindir ve bu tahminleri gerçeklere çevirmen gerekir. Binadan dışarı çıkıp gerçek insanlarla ihtiyaçları hakkında konuşmalısın.</p>
+  <figure>
+    <a href="../img/05/go-out.jpg"><img src="../img/05/go-out.jpg" alt="Aralarında bir grup müşteriyle çizilmiş iki eğitmen; düşünce balonunda ofisten sarkıp dışarı çık diye bağıran biri" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">01:02</span>Binadan dışarı çık: Ders 1'deki tavsiyenin aynısı.</figcaption>
+  </figure>
+</section>
+
+<section id="beachhead">
+  <span class="ts">01:05</span>
+  <h2>Beachhead market (köprübaşı pazar)</h2>
+  <p>Dışarı çıkmadan önce ürünün için en olası hedef grubun kim olduğuna karar ver. Birkaç olası müşteri segmenti olabilir. En erişilebilir olana odaklan.</p>
+  <p>Ders, beachhead market'i (köprübaşı pazar) şöyle tanımlıyor: müşterilerin ürününü satın almaya hevesli olduğu ve gelecekteki diğer pazar segmentlerinin habercisi olan pazar segmenti.</p>
+  <figure>
+    <a href="../img/05/beachhead.jpg"><img src="../img/05/beachhead.jpg" alt="Tepenin eteğinde kesikli çizgiyle çevrili bir müşteri grubu; daha yukarıdaki diğer gruplara gelecek yazılı oklarla ulaşılıyor" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">01:31</span>Beachhead, kesikli çizginin içindeki grup. Tepedeki gruplar sonra geliyor.</figcaption>
+  </figure>
+</section>
+
+<section id="persona">
+  <span class="ts">01:35</span>
+  <h2>Persona ve pivot</h2>
+  <p>Beachhead market'ini bulunca bir persona taslağı çıkar: o pazardaki tipik bir müşterinin bütün demografik ve sosyal özelliklerini taşıyan bir kişi. Sonra personanın gerçek hayattaki örneklerini bul ve onlarla ürününe ilişkin ihtiyaçlarını konuş.</p>
+  <figure>
+    <a href="../img/05/real-life.jpg"><img src="../img/05/real-life.jpg" alt="Üzerinde çöp adam olan bir persona sayfası; yanında gerçekçi bir kadın çizimi ve gerçek hayattaki örneklerle konuş yazısı" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">01:55</span>Persona bir taslak. Görüşmeler ise ona uyan gerçek insanlarla yapılmalı.</figcaption>
+  </figure>
+  <p>İlk varsayımların geçerli kalacak mı, yoksa bu insanların söylediklerinden dolayı onları değiştirmen mi gerekecek? Bu, pivoting denen yinelemeli bir süreçtir. Ürün özellikleri, gerçek müşteri ihtiyaçlarıyla eşleşene kadar ayarlanır.</p>
+  <figure>
+    <a href="../img/05/pivoting.jpg"><img src="../img/05/pivoting.jpg" alt="Kutudan tel kafese, piramide ve sonunda küreye adım adım değişen bir dizi şekil" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">02:26</span>Küreye dönüşen bir kutu olarak çizilmiş pivot süreci.</figcaption>
+  </figure>
+  <p>Müşteri ihtiyaçlarının ilk fikrinden epey farklı çıkmasına hazırlıklı ol. Onları karşılamak için bambaşka bir ürün gerekebilir. Bu ürün-pazar uyumu (product-market fit) sürecinden sonra, pivot edilmiş çözümün hâlâ sürdürebileceğin ve sürdürmek istediğin bir iş fikri olduğunu doğrula.</p>
+</section>
+
+<section id="market-size">
+  <span class="ts">02:43</span>
+  <h2>Pazar ne kadar büyük?</h2>
+  <p>Ürün fikrin personanın beklentileriyle örtüştüğünde geriye iki konu kalır:</p>
+  <ol>
+    <li>Personan kaç müşteriyi temsil ediyor? Başka bir deyişle, beachhead market'in ne kadar büyük?</li>
+    <li>Ürünün için ne kadar ödemeye istekliler?</li>
+  </ol>
+  <figure>
+    <a href="../img/05/two-questions.jpg"><img src="../img/05/two-questions.jpg" alt="Ürünün çevresinde para tutan müşterilerin üstünde iki tabela: 1 Kaç müşteri var? ve 2 Ne kadar ödemeye istekliler?" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">03:02</span>İyi bir ürün-pazar uyumunun ardından gelen iki soru.</figcaption>
+  </figure>
+  <p>Personanın ihtiyaçlarının beachhead market'i hâlâ temsil ettiğinden emin ol. Etmiyorsa pivot ederken ana akım bir pazardan niş bir pazara kaymış olabilirsin. Bazı niş pazarlar çok kârlıdır ama genellikle daha geniş bir segmente odaklanmak daha iyidir.</p>
+  <p>Şunu da unutma: bulduğuna inandığın total addressable market (toplam ulaşılabilir pazar) bir şeydir, onun ürününü almaya istekli olan kısmı başka bir şey. Aradaki fark büyüktür.</p>
+  <figure>
+    <a href="../img/05/tam.jpg"><img src="../img/05/tam.jpg" alt="Birkaç figürün çevresinde total addressable market (TAM) yazılı büyük kesikli çerçeve; ürünün üstünde duran tek müşterinin çevresinde çok daha küçük bir kesikli çerçeve" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">03:31</span>Total addressable market ve onun satın alan küçük kısmı.</figcaption>
+  </figure>
+  <p>Total addressable market'i belirlemek başlı başına zor. O pastadan senin payına düşecek dilimi tahmin etmek daha da zor. Bu yüzden başlangıçta çok temkinli ilerle ve müşterileri birer birer keşfet; önce 10 gerçek müşteri bul, sonra 20, sonra 50, sonra 100 ve böyle devam et. Beachhead market yeterince büyükse fiyata geçebilirsin.</p>
+</section>
+
+<section id="pricing">
+  <span class="ts">04:03</span>
+  <h2>Fiyatı maliyete değil acıya göre belirle</h2>
+  <p>Fiyatlandırma çetrefillidir ve birkaç etkene bağlıdır. Elbette müşterilerin ödemeye istekli olduğu fiyat, gereken bütün genel giderler dahil, ürünü üretmenin sana maliyetinden belirgin biçimde yüksek olmalı.</p>
+  <p>Ama müşteri fiyatı asla maliyet fiyatına dayanmamalı. "Maliyet artı %50" gibi bir fiyatlandırma stratejisi anlamsızdır. Doğru yaklaşım, fiyatı doğrudan ürünün giderdiği acıyla ya da sağladığı kazançla ilişkilendirmektir.</p>
+  <figure>
+    <a href="../img/05/pain-pricing.jpg"><img src="../img/05/pain-pricing.jpg" alt="Fiyat etiketli ürün ve bir yığın para; yanında banknot desteleri üzerinde duran acılar ve kazançlar yazılı iki sütun" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">04:47</span>Fiyat, para olarak ifade edilen acı ve kazançla ölçülür.</figcaption>
+  </figure>
+  <p>Örnek, banyondaki damlayan bir musluk. Muhtemelen onu bir an önce tamir ettirmek istersin. İhtiyacın olan küçük lastik contanın üretimi belki bir euro sent, belki daha az tutar. Ama sen acı çeken bir müşterisin, çünkü damlayan musluk gerçekten sinir bozucudur, özellikle geceleri. Yedek conta için bir euro elli sent ödemeye fazlasıyla razısın. Bu, maliyet fiyatının 150 katı.</p>
+  <figure>
+    <a href="../img/05/faucet.jpg"><img src="../img/05/faucet.jpg" alt="Damlayan bir musluk, acılar yazılı yüksek bir sütun ve 1,50 euro fiyat etiketli bir lastik conta" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">05:20</span>Üretimi bir sent tutan conta, bitirdiği acı sayesinde 1,50 &euro;'ya satılıyor.</figcaption>
+  </figure>
+</section>
+
+<section id="price-factors">
+  <span class="ts">05:25</span>
+  <h2>Fiyatı etkileyen diğer şeyler</h2>
+  <p>Fiyatı iki etken daha belirler. Biri rekabet: hangi alternatifler var ve fiyatları ne? Diğeri unique selling point'lerin (seni ayıran satış özellikleri): çözümün bir yönüyle özel mi ve bu fazladan paraya değer mi?</p>
+  <p>Pek çok ürün zamanla epey ucuzlar. Pazara aynı ya da benzer ürünlerle başka tedarikçiler girer ve fiyat, pazar payı savaşında önemli bir araca dönüşür. Early adopter (erken benimseyen) segmenti doyduktan sonra çoğunluk pazarına ulaşmanın en iyi yolu ürünü daha düşük fiyata sunmaktır. Birçok insan yeni bir ürünü yalnızca onlar için çok pahalı olduğundan almaz. Neyse ki bu aşamada ölçek ekonomisi (economies of scale) devreye girip maliyet fiyatını düşürür.</p>
+  <figure>
+    <a href="../img/05/curve.jpg"><img src="../img/05/curve.jpg" alt="Geniş orta kısmında çoğunluk pazarı yazan bir çan eğrisi; eteğinde ürün ve bir yığın para" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">06:11</span>Early adopter'lardan sonra çoğunluk pazarı gelir ve ona daha düşük fiyatla ulaşılır.</figcaption>
+  </figure>
+  <p>Ürünün daha küçük, daha basit ya da sadeleştirilmiş sürümleri de pazarın düşük bütçeli ucunu doldurabilir. Apple'ın tanıttığı iPad mini daha küçük ve daha taşınabilir bir iPad'di. Pek çok insan için aynı zamanda parası yeten bir iPad'di.</p>
+  <figure>
+    <a href="../img/05/ipad-mini.jpg"><img src="../img/05/ipad-mini.jpg" alt="Bir iPad çizimi, yanında mini yazılı daha küçük bir iPad" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">06:39</span>Uygun fiyatlı sürüm olarak iPad mini.</figcaption>
+  </figure>
+</section>
+
+<section id="hci">
+  <span class="ts">06:45</span>
+  <h2>Vaka: Holland Container Innovations</h2>
+  <p>Ders, customer discovery (müşteri keşfi) ve customer validation'ı (müşteri doğrulama) Holland Container Innovations (HCI) ile örnekliyor: 2008'de TU Delft öğrencilerinin kurduğu bir startup. Standart 40 fitlik bir yük konteynerini ilk hacminin üçte birine katlayan patentli bir yöntemle başladı. Öğrenciler, bunun değerli bir avantaj olacağı müşterileri bulmak için pazarı araştırdı.</p>
+  <div class="frames">
+    <figure>
+      <a href="../img/05/hci.jpg"><img src="../img/05/hci.jpg" alt="Standart bir yük konteyneri taşıyan kamyon, üstünde 2008 yılı" width="1280" height="720" loading="lazy"></a>
+      <figcaption><span class="ts">07:00</span>Standart 40 fitlik bir konteyner.</figcaption>
+    </figure>
+    <figure>
+      <a href="../img/05/folded.jpg"><img src="../img/05/folded.jpg" alt="Aynı kamyon, konteyner düz katlanmış; üstünde TU Delft logosu ve 2008 yılı" width="1280" height="720" loading="lazy"></a>
+      <figcaption><span class="ts">07:11</span>Aynı konteyner, katlanmış hâlde.</figcaption>
+    </figure>
+  </div>
+  <h3>Önce sayılar</h3>
+  <p>HCI'nin önce potansiyel müşterilerin katlanır konteynerlerden ne kazanacağını sayıya dökmesi gerekiyordu, özellikle de bunlar normal konteynerlerden pahalı olacağı için. Hedef müşterileri için ayrıntılı bir business case (iş gerekçesi) hazırladı ve uygun fiyatı belirlemek için bunu kullandı.</p>
+  <h3>Sonra pivot</h3>
+  <p>Ardından HCI, ürün-pazar uyumuna doğru pivot etti. Bu süreçte patentli teknolojinin potansiyel müşterilerin aradığı çözüm olmadığı ortaya çıktı. Katlama ve açma çok uzun sürüyordu ve işlemin sağlamlığı konusunda endişeler vardı. Katlanır konteynerin baştan sona yeniden tasarlanması gerekti ve bu yeni bir patent getirdi. Yeni konteyner bir dakika içinde ilk hacminin yalnızca %25'ine katlanıyor ve müşterinin gereksinimlerini karşılıyor.</p>
+  <figure>
+    <a href="../img/05/new-fold.jpg"><img src="../img/05/new-fold.jpg" alt="Konteyneri daha da yassı katlanmış kamyon, yanında elleri belinde duran bir adam" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">08:21</span>Yeniden tasarlanan konteyner: hacmin %25'i, bir dakika içinde katlanıyor.</figcaption>
+  </figure>
+  <p>Sıraya dikkat et. Sayıya dökülmüş değer önerisi (quantified value proposition), asıl ürün-pazar uyumundan önce geldi. Müşterinin olası mali kazancı yeterince büyük değilse, katlama işlemini müşterinin ihtiyaçlarına uydurmak zaman kaybıdır. Ne kadar zekice tasarlamış olursan ol, müşteri konteynerini asla satın almaz.</p>
+  <figure>
+    <a href="../img/05/qvp.jpg"><img src="../img/05/qvp.jpg" alt="Quantified value proposition yazısından aşağıdaki product market fit yazısına inen ok; altında ürünün başındaki müşteriler" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">08:35</span>Önce değeri sayıya dök. Ürünü sonra uydur.</figcaption>
+  </figure>
+</section>
+
+<section id="principles">
+  <span class="ts">08:44</span>
+  <h2>Üç ilke</h2>
+  <p>Bu derste çözüm, aynı zamanda son kullanıcı olan bir müşteriye doğrudan satılan bir üründü. İş fikrin, kazanç sağlayan bir süreç ya da hizmet de olabilir. Son kullanıcı satın alan kişi olmayabilir ve alttaki iş modeli doğrudan satıştan daha karmaşık olabilir. Üç temel ilke aynı kalır:</p>
+  <ol>
+    <li>Çözüm probleme kusursuz uymalı.</li>
+    <li>Fiyat, maliyet fiyatına bağlı değildir. Acıyı gidermenin ya da kazancı sağlamanın değerine bağlıdır.</li>
+    <li>Beachhead market yeterince büyük ve gelecekteki daha da büyük bir pazarın öncüsü olmalı.</li>
+  </ol>
+  <figure>
+    <a href="../img/05/principles.jpg"><img src="../img/05/principles.jpg" alt="El yazısıyla yazılmış üç ilke; ikincisinde maliyet fiyatı sözcüklerinin üstü çizili" width="1280" height="720" loading="lazy"></a>
+    <figcaption><span class="ts">09:39</span>Dersin kapanış slaytı.</figcaption>
+  </figure>
+</section>
+
+<section id="terms" class="terms">
+  <span class="ts">Özet</span>
+  <h2>Bilinmesi gereken terimler</h2>
+  <dl>
+    <dt>Beachhead market (köprübaşı pazar)</dt>
+    <dd>Müşterilerin ürününü satın almaya hevesli olduğu ve gelecekteki diğer pazar segmentlerinin habercisi olan pazar segmenti.</dd>
+    <dt>Persona</dt>
+    <dd>Beachhead market'teki tipik bir müşterinin bütün demografik ve sosyal özelliklerini taşıyan kişi.</dd>
+    <dt>Pivoting (pivot etmek)</dt>
+    <dd>Ürün özelliklerini gerçek müşteri ihtiyaçlarıyla eşleşene kadar ayarlamaya dayanan yinelemeli süreç.</dd>
+    <dt>Product-market fit (ürün-pazar uyumu)</dt>
+    <dd>Ürünün ile müşterilerinin ondan beklediği şey arasındaki iyi eşleşme. Ona pivot ederek ulaşırsın.</dd>
+    <dt>Total addressable market, TAM (toplam ulaşılabilir pazar)</dt>
+    <dd>Bulduğuna inandığın pazarın tamamı. Yalnızca bir kısmı ürününü satın almaya isteklidir.</dd>
+    <dt>Niche market (niş pazar)</dt>
+    <dd>Ana akım pazardan uzak, dar bir segment. Çok kârlı olabilir ama daha geniş bir segmente odaklanmak genellikle daha iyidir.</dd>
+    <dt>Unique selling points (seni ayıran satış özellikleri)</dt>
+    <dd>Çözümünü özel kılan ve belki de fazladan paraya değer yapan şeyler.</dd>
+    <dt>Economies of scale (ölçek ekonomisi)</dt>
+    <dd>Ürün çoğunluk pazarına satılmaya başlayınca maliyet fiyatını aşağı çeken etki.</dd>
+    <dt>Quantified value proposition (sayıya dökülmüş değer önerisi)</dt>
+    <dd>Müşterinin acısının ya da kazancının para olarak ifadesi. Ürün-pazar uyumundan önce gelir ve fiyatı belirler.</dd>
+  </dl>
+</section>
+
+</article>
+</main>
+
+<footer class="foot">
+  <nav class="pager" aria-label="Sonraki ve önceki video">
+    <a rel="prev" href="04-getting-the-idea.html"><small>Önceki · 04</small>Fikri bulmak</a>
+    <a rel="next" href="06-customer-discovery-and-validation.html"><small>Sonraki · 06</small>Müşteri keşfi ve doğrulama (Customer discovery and validation)</a>
+  </nav>
+  <p>Kaynak: <i lang="en">Entrepreneurship for Engineers</i> (TTE01x), 4TU'nun hazırladığı çevrimiçi ders. Bu sayfa dersin bir videosu üzerine çalışma notudur. Görseller videodan alınmış karelerdir; her zaman damgası, o kısmın videoda nerede başladığını gösterir.</p>
+</footer>
+
+</div>
+</body>
+</html>

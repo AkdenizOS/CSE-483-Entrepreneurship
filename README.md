@@ -61,8 +61,9 @@ Practice questions that have not appeared in a quiz are kept apart in
 **5. Write under your own `## Notes — <Name> (<term>)` heading** at the bottom of each week note.
 
 **6. Read the course videos.** [`resources/videos/`](resources/videos/index.html) has one
-illustrated page for each of the 15 *Entrepreneurship for Engineers* (TTE01x) videos. The
-pages are HTML, so clone the repository and open `index.html` in a browser.
+illustrated page for each of the 15 *Entrepreneurship for Engineers* (TTE01x) videos, in English
+and in [Turkish](resources/videos/tr/index.html). Read them on the
+[lab page](https://akdenizos.org/lab/cse-483/video-notlari.html), which loads them from this repository.
 
 ## Layout
 
@@ -72,7 +73,7 @@ course-info.md   Glossary (Turkish ↔ English)
 weeks/NN-*.md    One file per week: the shared plan on top, everyone's notes below
 exams/           Quiz question pool (2026-2027), KOSGEB set (undated) and how to add a paper
 resources/       Syllabus PDF
-resources/videos/  Illustrated notes on the 15 course videos, one HTML page each
+resources/videos/  Illustrated notes on the 15 course videos, one HTML page each; Turkish in tr/
 kosgeb/          KOSGEB handbook (PDF) and chapter notes in Turkish: geleneksel/ (midterm), ileri/ (final)
 ```
 
