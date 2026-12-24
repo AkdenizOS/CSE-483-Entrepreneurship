@@ -1,0 +1,45 @@
+# Bölüm 16 — İş Planı Geliştirme
+
+2 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/16-is-plani-gelistirme.md). Havuzun geneli: [README](README.md).
+
+## Soru 1
+
+Finansal projeksiyonlar için elde edilebilecek en kolay bilgi aşağıdakilerden hangisidir?
+
+- a) Makina-teçhizat ihtiyacı
+- b) Birim maliyetler
+- c) Kârlılık oranları
+- d) Başvuru masrafları
+- e) Satış tahminleri
+
+<details>
+<summary>Cevap</summary>
+
+**d) Başvuru masrafları**
+
+Başvuru masrafları bellidir ve ilan edilir, yani doğrudan öğrenilebilir. Satışlar, birim maliyetler ve kârlılık ise tahmin gerektirir.
+
+Kaynak: kitap s. 371, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavında da var: Bölüm 16 S3; görüldüğü yer: derleme.
+
+</details>
+
+## Soru 2
+
+İş Planının hangi bölümü en önemsiz bölümdür?
+
+- a) Finansal Plan
+- b) Girişim Ekibi
+- c) Uygulama Unsurları
+- d) Hiçbiri. Bütün bölümler yerine göre önem içerebilir.
+- e) İş Fikri ve Fırsatlar
+
+<details>
+<summary>Cevap</summary>
+
+**d) Hiçbiri. Bütün bölümler yerine göre önem içerebilir.**
+
+İş planında baştan önemsiz sayılabilecek bir bölüm yoktur. Hangisinin öne çıkacağı girişime ve okuyana göre değişir: yatırımcı önce ekibe, banka önce finansal plana bakabilir.
+
+Kaynak: kitap s. 370, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>

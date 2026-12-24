@@ -1,0 +1,217 @@
+# Bölüm 15 — Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri
+
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/15-buyume-sureci-ve-stratejileri.md). Havuzun geneli: [README](README.md).
+
+## Soru 1
+
+Aşağıdakilerden hangisi imtiyaz verme yönteminin sağlıklı işlemesi için imtiyaz veren ve alanın dikkat etmesi gereken belli başlı unsurlardan değildir?
+
+- a) Bireysel çıkarını işbirliğinden önce düşünmek
+- b) Karşılıklı beklentilerin tanımlanmış olması
+- c) Meydana gelen değişimlere ilişkiyi koruyarak uyum sağlayabilmek
+- d) Uzun vadeli planlanması
+- e) Güç dengesinin iyi ayarlanması
+
+<details>
+<summary>Cevap</summary>
+
+**a) Bireysel çıkarını işbirliğinden önce düşünmek**
+
+İmtiyaz (franchising) uzun vadeli bir ortaklıktır ve ancak iki taraf da işbirliğini öne koyarsa yürür. Bireysel çıkarı öne almak ilişkiye zarar verir.
+
+Kaynak: kitap s. 355, Kendimizi Sınayalım S10 (anahtarla aynı); görüldüğü yer: derleme, deneme 2.
+
+</details>
+
+## Soru 2
+
+Aşağıdakilerden hangisi büyümenin yönetimi ile ilgili doğru değildir?
+
+- a) büyümeyi kalıcı hale getirebilmek için girişimcinin içyapıyı büyüme ile uyumlu hale getirmesi önemlidir.
+- b) birçok küçük ve yeni firmaların planlama yapmadığı için planlama yeteneğinin küçük işletmelerde de daha iyi performansla ilgili olduğu iddia edilemez.
+- c) küçük işletmeler büyümek istiyorlarsa bankalar, yatırımcılar ve devlet destekleri gibi dış kaynaklardan faydalanma yoluna gitmelidirler
+- d) bu sebeple büyüme sürecinde olan yeni işletmelerin pazar araştırmasına özellikle zaman ve kaynak ayırması gerekmektedir.
+- e) büyümenin kalıcı olmasını isteyen işletmeler araştırma ve geliştirme (ar-ge) faaliyetlerine önem vermelidirler.
+
+<details>
+<summary>Cevap</summary>
+
+**b) birçok küçük ve yeni firmaların planlama yapmadığı için planlama yeteneğinin küçük işletmelerde de daha iyi performansla ilgili olduğu iddia edilemez.**
+
+Birçok küçük firmanın plan yapmaması, planlamanın onlara faydasız olduğu anlamına gelmez. Planlama yeteneği küçük işletmelerde de daha iyi performansla ilişkilidir; bu yüzden yanlış ifade budur.
+
+Kaynak: kitap s. 355, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 3
+
+“İki veya daha fazla bağımsız işletmenin ortak stratejik amaçlar doğrultusunda oluşturduğu, her bir üyenin kimliklerini/ özerkliklerini koruduğu ancak her bir üyeye mülkiyet, operasyonel sorumluluklar ve finansal riskler ve ödüller veren bağımsız bir işletmenin kurulması” olarak tanımlanan işbirliği türü aşağıdakilerden hangisidir?
+
+- a) Değer zinciri anlaşması
+- b) Ortak girişim
+- c) Lisans sözleşmesi
+- d) Şirket birleşmesi
+- e) Satın alma
+
+<details>
+<summary>Cevap</summary>
+
+**b) Ortak girişim**
+
+Ortak girişimde taraflar bağımsız kalır, ancak ayrı bir yeni işletme kurup mülkiyetini, sorumluluklarını, risklerini ve kazancını paylaşır. Birleşme veya satın almada ise özerklik korunmaz.
+
+Kaynak: kitap s. 355, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 4
+
+Yeni ve küçük işletmelerin büyümesinde etkili olan girişimcilik yönelimini oluşturan unsurlar hangileridir?
+
+- a) İnovasyon, risk alma, proaktif olma
+- b) Risk alma, inovasyon, odaklanma
+- c) İnovasyon, proaktif olma, odaklanma
+- d) İnovasyon, farklılaştırma, proaktif olma
+- e) Proaktif olma, odaklanma, farklılaştırma
+
+<details>
+<summary>Cevap</summary>
+
+**a) İnovasyon, risk alma, proaktif olma**
+
+Girişimcilik yönelimi inovasyon, risk alma ve proaktif olmadan oluşur. Odaklanma ve farklılaştırma ise rekabet stratejileridir.
+
+Kaynak: kitap s. 354, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 5
+
+I. maliyet liderliği  
+II. iletişim ağını genişletme  
+III. farklılaştırma  
+IV. teknolojiden yararlanma  
+Yukarıda sıralanan ifadelerden hangileri Porter'ın, rekabet avantajına ulaşmak için firmaların kullandığı yaklaşımlardandır?
+
+- a) III-IV
+- b) I ve III
+- c) I-III-IV
+- d) II ve III
+- e) I ve II
+
+<details>
+<summary>Cevap</summary>
+
+**b) I ve III**
+
+Porter'ın jenerik stratejileri maliyet liderliği, farklılaştırma ve odaklanmadır. İletişim ağını genişletme ve teknolojiden yararlanma bunların arasında değildir.
+
+Kaynak: kitap metni s. 343; görüldüğü yer: derleme.
+
+</details>
+
+## Soru 6
+
+Firmanın "faaliyette bulunduğu mevcut iş alanları içinde veya benzer konularda yeni işlere girişmesi" durumunda firmanın hangi büyüme stratejisini uyguladığını iddia edebiliriz?
+
+- a) İşbirliği stratejisi
+- b) Yatay büyüme stratejisi
+- c) İlgili çeşitlendirme stratejisi
+- d) İlgisiz çeşitlendirme stratejisi
+- e) Dikey büyüme stratejisi
+
+<details>
+<summary>Cevap</summary>
+
+**c) İlgili çeşitlendirme stratejisi**
+
+Mevcut işe benzer alanlarda yeni işlere girmek ilgili çeşitlendirmedir. Yeni işin mevcut işle bağı olmasaydı ilgisiz çeşitlendirme, tedarikçinin veya dağıtıcının işine girilseydi dikey büyüme olurdu.
+
+Kaynak: kitap s. 355, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 7
+
+Aşağıdakilerden hangisi uluslararası pazarlarda faaliyet göstermek için kullanılan yöntemlerden biri değildir?
+
+- a) şirket birleşmeleri ve satın alma
+- b) ihracat
+- c) doğrudan yatırım
+- d) lisans sözleşmeleri
+- e) ürün çeşidini artırmak
+
+<details>
+<summary>Cevap</summary>
+
+**e) ürün çeşidini artırmak**
+
+İhracat, lisans sözleşmesi, doğrudan yatırım ile birleşme ve satın alma yabancı pazara giriş yollarıdır. Ürün çeşidini artırmak ise tamamen iç pazarda da yapılabilir; bu yüzden bir giriş yöntemi değildir.
+
+Kaynak: kitap metni s. 352; görüldüğü yer: derleme.
+
+</details>
+
+## Soru 8
+
+Porter'a göre bir sektörde beş unsur, firmalar tarafından dikkate alınmalı ve analiz edilmelidir; aşağıdakilerden hangisi bunlardan biri değildir?
+
+- a) ikame malların varlığı ve mevcut işletmeler arasındaki rekabetin yoğunluğudur
+- b) pazara giriş kolaylığı
+- c) tedarikçilerin pazarlık gücü
+- d) işletmenin örgüt yapısı
+- e) müşterilerin pazarlık gücü
+
+<details>
+<summary>Cevap</summary>
+
+**d) işletmenin örgüt yapısı**
+
+Porter'ın beş gücü mevcut işletmeler arası rekabet, pazara yeni girenler, ikame mallar, tedarikçilerin ve müşterilerin pazarlık gücüdür. Bunlar firmanın çevresindeki sektörü anlatır; örgüt yapısı ise firmanın içindedir.
+
+Kaynak: kitap metni s. 342; LMS sınavında da var: Bölüm 15 S9; görüldüğü yer: derleme.
+
+</details>
+
+## Soru 9
+
+Farklılaştırma stratejisinin temel amacı aşağıdakilerden hangisidir?
+
+- a) maliyet kontrolü ve verimlilik sağlamak
+- b) müşteri sadakati yaratarak satışları arttırmak
+- c) pazarlamaya yoğunluk vermek
+- d) farklılaştırmayı belirli bir bölgeye yaymak
+- e) düşük maliyet sağlamak
+
+<details>
+<summary>Cevap</summary>
+
+**b) müşteri sadakati yaratarak satışları arttırmak**
+
+Farklılaştırma, müşterinin benzersiz gördüğü bir şey sunar; böylece müşteri sadık kalır ve satışlar artar. Maliyet kontrolü, verimlilik ve düşük maliyet ise maliyet liderliğinin amaçlarıdır.
+
+Kaynak: kitap metni s. 343; görüldüğü yer: derleme.
+
+</details>
+
+## Soru 10
+
+Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde yaşadığı kriz aşamalarından biri değildir?
+
+- a) Kontrol krizi
+- b) Bürokrasi krizi
+- c) Otonomi krizi
+- d) İnovasyon krizi
+- e) Liderlik krizi
+
+<details>
+<summary>Cevap</summary>
+
+**d) İnovasyon krizi**
+
+Greiner'in büyüme modelinde işletme sırasıyla liderlik, otonomi, kontrol ve bürokrasi krizlerinden geçer. İnovasyon krizi bunlardan biri değildir.
+
+Kaynak: kitap s. 354, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>

@@ -1,0 +1,154 @@
+# Bölüm 12 — Yenilik Yönetimi
+
+7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/12-yenilik-yonetimi.md). Havuzun geneli: [README](README.md).
+
+## Soru 1
+
+Aşağıdaki bireylerin yenilik sürecinde üstlendikleri rollerden hangisi yenilikleri destekleme ve yeni fikirlerin ortaya çıkması için zemin hazırlama faaliyetlerini içermektedir?
+
+- a) Denetleyiciler
+- b) Sponsorlar
+- c) Proje yöneticileri
+- d) Girişimciler
+- e) Fikir üreticileri
+
+<details>
+<summary>Cevap</summary>
+
+**b) Sponsorlar**
+
+Sponsorlar yeniliğe arka çıkar: destek verir ve yeni fikirlerin doğabileceği zemini hazırlar. Fikir üreticileri fikrin kendisini ortaya koyar, proje yöneticileri ise işi yürütür.
+
+Kaynak: kitap s. 295, Kendimizi Sınayalım S8 (anahtarla aynı); LMS sınavında da var: Bölüm 12 S2; görüldüğü yer: derleme, deneme 1.
+
+</details>
+
+## Soru 2
+
+I. Yenilik; sürdürülebilir ekonomik büyüme için bir itici güçtür.  
+II. Yenilik, rekabet gücünün temel dinamiğidir.  
+III. Yaratıcılık ve yenilik girişimciliğin iki temel dinamiğidir.  
+IV. Yeniliğin girişimciye veya işletmeye fayda yaratması yeterlidir  
+Yenilik ve girişimcilik ile ilgili yukarıda yer alan ifadelerden hangisi veya hangileri doğrudur?
+
+- a) III ve IV
+- b) II ve IV
+- c) Yalnız I
+- d) I, II ve III
+- e) I ve II
+
+<details>
+<summary>Cevap</summary>
+
+**d) I, II ve III**
+
+I, II ve III doğrudur. IV yanlıştır, çünkü yeniliğin yalnızca girişimciye veya işletmeye değil, müşteriye ve topluma da fayda sağlaması beklenir.
+
+Kaynak: kitap s. 294, Kendimizi Sınayalım S1 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 3
+
+Aşağıdakilerden hangisi başarılı bir yeniliğin özelliklerinde biri olarak ifade edilemez?
+
+- a) Başarılı bir yenilik, strateji temellidir.
+- b) Başarılı bir yenilik, etkili iç ve dış bağlantılar üzerine kurulur.
+- c) Başarılı bir yenilik, ancak onu destekleyen örgütsel bir ortamda meydana gelecektir.
+- d) Başarılı bir yenilik için teknoloji odaklı olmak pazardaki durumu takip etmekten daha önemlidir.
+- e) Başarılı bir yenilik, değişimleri gerçekleştirmeye imkân veren bir mekanizmayı gerektirir.
+
+<details>
+<summary>Cevap</summary>
+
+**d) Başarılı bir yenilik için teknoloji odaklı olmak pazardaki durumu takip etmekten daha önemlidir.**
+
+Başarılı yenilik hem teknolojiyi hem pazarı gözetir. Teknolojiyi pazarı takip etmekten üstün tutmak sık görülen bir başarısızlık nedenidir; bu yüzden bu ifade özellik sayılamaz.
+
+Kaynak: kitap s. 295, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 4
+
+“Yeniliğin ortaya çıkması için işletmenin tüm birimlerinin birlikte ve uyumlu bir şekilde çalışması gerekir.” cümlesi ile yeniliğin aşağıdaki özelliklerinden hangisine vurgu yapılmaktadır?
+
+- a) Yenilik, bir süreçtir ve süreklidir.
+- b) Yenilik, çevreye adapte olmanın ve çevreyle bütünleşmenin bir aracıdır.
+- c) Yenilik, fonksiyonlar arası bütünleşmenin bir ürünüdür.
+- d) Yenilik, ülkeler ve işletmeler için en önemli rekabet araçlarından biridir.
+- e) Yenilik, bir problem çözme sürecidir.
+
+<details>
+<summary>Cevap</summary>
+
+**c) Yenilik, fonksiyonlar arası bütünleşmenin bir ürünüdür.**
+
+Tüm birimlerin birlikte ve uyumlu çalışması, fonksiyonlar arası bütünleşme demektir. Cümle rekabeti, çevreyi veya problem çözmeyi vurgulamaz.
+
+Kaynak: kitap s. 294, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 5
+
+Aşağıdakilerden hangisi yenilikçi bir örgüt kültürü inşa etmek için yapılması gerekenlerden biri değildir?
+
+- a) İşletme içinden gelen bilgileri değerlendirmek
+- b) İşletmenin çevresinden gelen bilgileri takip etmek
+- c) Örgüt üyelerinin katılımını sağlamak
+- d) Kapsamlı bir cezalandırma sistemi kurmak
+- e) Değişimi destekleyen bir yönetim anlayışı geliştirmek
+
+<details>
+<summary>Cevap</summary>
+
+**d) Kapsamlı bir cezalandırma sistemi kurmak**
+
+Yenilik, denemekten ve bazen başarısız olmaktan çekinmeyen insanlar ister. Kapsamlı cezalandırma, çalışanların riskten kaçmasına ve hatalarını saklamasına yol açar; bilgi akışı, katılım ve değişime destek ise yeni fikirleri teşvik eder.
+
+Kaynak: kitap s. 295, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 6
+
+Aşağıdakilerin hangisi yeniliğin içsel kaynaklarından biridir?
+
+- a) Tedarikçiler
+- b) Pazarlama birimi
+- c) Üniversiteler
+- d) Müşteriler
+- e) Yenilik toplulukları
+
+<details>
+<summary>Cevap</summary>
+
+**b) Pazarlama birimi**
+
+İçsel kaynak işletmenin kendi içindedir; seçeneklerden yalnızca pazarlama birimi böyledir. Tedarikçiler, üniversiteler, müşteriler ve yenilik toplulukları dışsal kaynaklardır.
+
+Kaynak: kitap s. 295, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 7
+
+“Daha önce olmayan bir ürün/hizmet, süreç veya yöntemin geliştirilmesi ile faydaya dönüşen değişiklik” şeklinde tanımlanan yenilik türü aşağıdakilerden hangisidir?
+
+- a) Teknolojik yenilik
+- b) Radikal yenilik
+- c) Aşamalı yenilik
+- d) Ürün/hizmet yeniliği
+- e) Süreç yeniliği
+
+<details>
+<summary>Cevap</summary>
+
+**b) Radikal yenilik**
+
+Daha önce olmayan bir şey geliştirmek radikal yeniliktir; aşamalı yenilik var olanı kademeli olarak iyileştirir.
+
+Kaynak: kitap s. 294, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavında da var: Bölüm 12 S4; görüldüğü yer: deneme 2.
+
+</details>

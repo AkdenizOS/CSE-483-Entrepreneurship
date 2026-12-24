@@ -1,0 +1,87 @@
+# Bölüm 8 — Pazarlama İlkeleri ve Yönetimi
+
+4 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Havuzun geneli: [README](README.md).
+
+## Soru 1
+
+Aşağıdakilerden hangisi pazarlama yönetimi sürecinin aşamalarından biri değildir?
+
+- a) Uygulama
+- b) Kontrol
+- c) Analiz
+- d) Planlama
+- e) Tasarım
+
+<details>
+<summary>Cevap</summary>
+
+**e) Tasarım**
+
+Pazarlama yönetimi süreci analiz, planlama, uygulama ve kontrol aşamalarından oluşur. Tasarım bu aşamalardan biri değildir.
+
+Kaynak: kitap s. 185, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 2
+
+İşletmenin sadece pazarın bir bölümüne yönelerek orada üstünlüğü ele geçirmeye yönelmesi hangi hedef pazar stratejisini ifade etmektedir?
+
+- a) Makro pazarlama
+- b) Farklılaştırılmış pazarlama
+- c) Farklılaştırılmamış pazarlama
+- d) Mikro pazarlama
+- e) Yoğunlaştırılmış pazarlama
+
+<details>
+<summary>Cevap</summary>
+
+**e) Yoğunlaştırılmış pazarlama**
+
+Tüm gücü pazarın tek bir bölümüne verip orada üstün olmaya çalışmak yoğunlaştırılmış pazarlamadır. Farklılaştırılmış pazarlama birkaç bölüme ayrı tekliflerle, farklılaştırılmamış pazarlama ise tüm pazara tek teklifle gider.
+
+Kaynak: kitap s. 186, Kendimizi Sınayalım S7 (anahtarla aynı); LMS sınavında da var: Bölüm 8 S10; görüldüğü yer: derleme.
+
+</details>
+
+## Soru 3
+
+Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildir?
+
+- a) Rakip markaların müşterilerini ikna etme
+- b) Tekrarlı satış yaparak marka bağlılığı yaratma
+- c) Stokları arttırma
+- d) Müşteri tatminini artırma
+- e) Mevsimlik satış dengesizliklerini giderme
+
+<details>
+<summary>Cevap</summary>
+
+**c) Stokları arttırma**
+
+Satış geliştirme daha çok ve daha hızlı satmayı amaçlar, yani stokları arttırmaz, eritir. Diğer seçenekler satış geliştirmenin gerçek avantajlarıdır.
+
+Kaynak: kitap s. 186, Kendimizi Sınayalım S10 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 4
+
+Döviz kurları, faiz, kredi, enflasyon oranları, büyüme verileri gibi makroekonomik göstergeler hangi çevre faktörünün kapsamına girmektedir?
+
+- a) Sosyal faktörler
+- b) Teknolojik faktörler
+- c) Ürün faktörü
+- d) Politik faktörler
+- e) Ekonomik faktörler
+
+<details>
+<summary>Cevap</summary>
+
+**e) Ekonomik faktörler**
+
+Kur, faiz, kredi, enflasyon ve büyüme verileri PEST analizinin ekonomik başlığına girer.
+
+Kaynak: kitap s. 185, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: deneme 2.
+
+</details>

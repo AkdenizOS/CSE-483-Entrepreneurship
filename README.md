@@ -52,7 +52,8 @@ already done confidence intervals.
 the final its *İleri Girişimcilik* training. [`kosgeb/`](kosgeb/README.md) has the KOSGEB handbook
 (PDF) and a study note for each of its 16 chapters, with video summaries and the book's own
 self-test answers. [`exams/undated-kosgeb-sinav3/`](exams/undated-kosgeb-sinav3/) holds material a
-previous student collected for an exam on it.
+previous student collected for an exam on it. [`exams/2026-2027-quiz-havuzu/`](exams/2026-2027-quiz-havuzu/)
+has 134 Moodle quiz questions with answers, sorted by course video and KOSGEB chapter.
 
 **5. Write under your own `## Notes — <Name> (<term>)` heading** at the bottom of each week note.
 
@@ -66,7 +67,7 @@ pages are HTML, so clone the repository and open `index.html` in a browser.
 README.md        This page
 course-info.md   Glossary (Turkish ↔ English)
 weeks/NN-*.md    One file per week: the shared plan on top, everyone's notes below
-exams/           Past exam material (KOSGEB set, undated) and how to add a paper
+exams/           Quiz question pool (2026-2027), KOSGEB set (undated) and how to add a paper
 resources/       Syllabus PDF
 resources/videos/  Illustrated notes on the 15 course videos, one HTML page each
 kosgeb/          KOSGEB handbook (PDF) and chapter notes in Turkish: geleneksel/ (midterm), ileri/ (final)
