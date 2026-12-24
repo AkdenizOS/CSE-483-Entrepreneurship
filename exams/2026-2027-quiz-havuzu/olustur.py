@@ -89,7 +89,7 @@ def readme(by_topic, place):
 
     out += ["## En çok sorulanlar", "", "| Kaç denemede çıktı | Soru sayısı |", "|---------|-------------|"]
     out += [f"| {n}/{ND} | {count[n]} |" for n in range(ND, -1, -1)]
-    out += ["", "0 olanlar yalnızca derlemede var; derleme bir deneme olmadığı için sayıma girmiyor. Birden çok kez çıkanlar:", "", "| Kaç kez | Soru | Yer |", "|---------|------|-----|"]
+    out += ["", "0 olanlar yalnızca derlemede veya csehavuz'da var; bunlar tek bir deneme olmadığı için sayıma girmiyor. Birden çok kez çıkanlar:", "", "| Kaç kez | Soru | Yer |", "|---------|------|-----|"]
     for q in sorted(repeated, key=lambda q: -asked(q)):
         t, i = place[q["id"]]
         out.append(f"| {asked(q)}/{ND} | {short(q['stem'])} | [{t['title'].split(':')[0]}, Soru {i}]({t['file']}#soru-{i}) |")

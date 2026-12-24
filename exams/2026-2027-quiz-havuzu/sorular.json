@@ -7,7 +7,9 @@
   "deneme 4": "25 soruluk Moodle denemesi, doğru cevapları işaretli",
   "deneme 5": "25 soruluk Moodle denemesinin metin dökümü, doğru cevapları yazılı",
   "deneme 6": "20 soruluk metin dökümü, doğru cevapları yazılı; konu dağılımı 5 sorusu eksik bir denemeye uyuyor",
-  "deneme 7": "25 soruluk Moodle denemesinin metin dökümü, doğru cevapları yazılı"
+  "deneme 7": "25 soruluk Moodle denemesinin metin dökümü, doğru cevapları yazılı",
+  "deneme 8": "csehavuz.vercel.app \"Çıkmış quiz\" grubunda bir kişide çıktığı işaretli 25 soru, doğru cevapları görünür",
+  "csehavuz": "csehavuz.vercel.app \"Çıkmış quiz\" grubunun kalan 13 sorusu; hangi denemede çıktıkları belli değil, sayıma girmiyor"
  },
  "topics": [
   {
@@ -255,7 +257,8 @@
    "ref": "Video 1",
    "sources": [
     "derleme",
-    "deneme 3"
+    "deneme 3",
+    "deneme 8"
    ]
   },
   {
@@ -297,7 +300,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 7"
+    "deneme 7",
+    "deneme 8"
    ]
   },
   {
@@ -385,7 +389,8 @@
     "derleme",
     "deneme 1",
     "deneme 2",
-    "deneme 6"
+    "deneme 6",
+    "deneme 8"
    ]
   },
   {
@@ -407,7 +412,8 @@
     "derleme",
     "deneme 2",
     "deneme 4",
-    "deneme 5"
+    "deneme 5",
+    "deneme 8"
    ]
   },
   {
@@ -430,7 +436,8 @@
     "deneme 3",
     "deneme 4",
     "deneme 5",
-    "deneme 7"
+    "deneme 7",
+    "csehavuz"
    ]
   },
   {
@@ -475,7 +482,8 @@
     "derleme",
     "deneme 1",
     "deneme 6",
-    "deneme 7"
+    "deneme 7",
+    "deneme 8"
    ]
   },
   {
@@ -499,7 +507,8 @@
     "deneme 2",
     "deneme 4",
     "deneme 6",
-    "deneme 7"
+    "deneme 7",
+    "deneme 8"
    ]
   },
   {
@@ -539,7 +548,8 @@
    "why": "İş gerekçesi (business case), müşterinin satın almaya değecek kadar kazanıp kazanmadığını gösterir. Kazanç çok küçükse zekice bir katlama tasarımına harcanan para boşa gider.",
    "ref": "Video 5",
    "sources": [
-    "derleme"
+    "derleme",
+    "csehavuz"
    ]
   },
   {
@@ -562,7 +572,8 @@
     "deneme 1",
     "deneme 2",
     "deneme 3",
-    "deneme 6"
+    "deneme 6",
+    "deneme 8"
    ]
   },
   {
@@ -606,7 +617,8 @@
     "derleme",
     "deneme 2",
     "deneme 3",
-    "deneme 4"
+    "deneme 4",
+    "csehavuz"
    ]
   },
   {
@@ -629,7 +641,8 @@
     "deneme 1",
     "deneme 5",
     "deneme 6",
-    "deneme 7"
+    "deneme 7",
+    "deneme 8"
    ]
   },
   {
@@ -674,7 +687,8 @@
     "deneme 2",
     "deneme 3",
     "deneme 4",
-    "deneme 5"
+    "deneme 5",
+    "deneme 8"
    ]
   },
   {
@@ -696,7 +710,8 @@
     "derleme",
     "deneme 3",
     "deneme 6",
-    "deneme 7"
+    "deneme 7",
+    "csehavuz"
    ]
   },
   {
@@ -718,7 +733,8 @@
     "derleme",
     "deneme 1",
     "deneme 5",
-    "deneme 7"
+    "deneme 7",
+    "deneme 8"
    ]
   },
   {
@@ -741,7 +757,8 @@
     "deneme 1",
     "deneme 3",
     "deneme 4",
-    "deneme 7"
+    "deneme 7",
+    "deneme 8"
    ]
   },
   {
@@ -808,7 +825,8 @@
    "sources": [
     "derleme",
     "deneme 2",
-    "deneme 6"
+    "deneme 6",
+    "deneme 8"
    ]
   },
   {
@@ -831,7 +849,8 @@
     "deneme 1",
     "deneme 2",
     "deneme 4",
-    "deneme 5"
+    "deneme 5",
+    "deneme 8"
    ]
   },
   {
@@ -852,7 +871,8 @@
    "sources": [
     "derleme",
     "deneme 3",
-    "deneme 7"
+    "deneme 7",
+    "csehavuz"
    ]
   },
   {
@@ -874,7 +894,8 @@
     "derleme",
     "deneme 1",
     "deneme 2",
-    "deneme 3"
+    "deneme 3",
+    "deneme 8"
    ]
   },
   {
@@ -896,7 +917,8 @@
     "derleme",
     "deneme 3",
     "deneme 5",
-    "deneme 7"
+    "deneme 7",
+    "deneme 8"
    ]
   },
   {
@@ -918,7 +940,8 @@
     "derleme",
     "deneme 1",
     "deneme 4",
-    "deneme 6"
+    "deneme 6",
+    "csehavuz"
    ]
   },
   {
@@ -964,7 +987,8 @@
     "deneme 2",
     "deneme 3",
     "deneme 5",
-    "deneme 7"
+    "deneme 7",
+    "deneme 8"
    ]
   },
   {
@@ -986,7 +1010,8 @@
     "derleme",
     "deneme 1",
     "deneme 4",
-    "deneme 6"
+    "deneme 6",
+    "csehavuz"
    ]
   },
   {
@@ -1033,7 +1058,8 @@
    "sources": [
     "derleme",
     "deneme 2",
-    "deneme 4"
+    "deneme 4",
+    "deneme 8"
    ]
   },
   {
@@ -1056,7 +1082,8 @@
     "deneme 3",
     "deneme 5",
     "deneme 6",
-    "deneme 7"
+    "deneme 7",
+    "deneme 8"
    ]
   },
   {
@@ -1096,7 +1123,8 @@
    "ref": "Kitap s. 45, Kendimizi Sınayalım S4",
    "sources": [
     "derleme",
-    "deneme 2"
+    "deneme 2",
+    "csehavuz"
    ]
   },
   {
@@ -1326,7 +1354,8 @@
    "why": "Yapılabilirlik analizi pazarın ihtiyaç ve talebine, kurucu ekibin geçmişine ve yatırımın geri dönüşüne bakar. Ekip üyelerinin hobileri bunun parçası değildir.",
    "ref": "Kitap s. 81, Kendimizi Sınayalım S2",
    "sources": [
-    "derleme"
+    "derleme",
+    "csehavuz"
    ]
   },
   {
@@ -1689,7 +1718,8 @@
    "why": "Türkiye'de banka, izin alınarak anonim şirket şeklinde kurulmak zorundadır; bu yüzden gerçek kişi tacir banka kuramaz. Diğer faaliyetler gerçek kişilere açıktır.",
    "ref": "Kitap s. 137, Kendimizi Sınayalım S2",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 8"
    ]
   },
   {
@@ -1749,7 +1779,8 @@
    "sources": [
     "derleme",
     "deneme 5",
-    "deneme 6"
+    "deneme 6",
+    "csehavuz"
    ]
   },
   {
@@ -1828,7 +1859,8 @@
    "sources": [
     "derleme",
     "deneme 5",
-    "deneme 7"
+    "deneme 7",
+    "csehavuz"
    ]
   },
   {
@@ -2039,7 +2071,8 @@
    "why": "Varlıklar = kısa vadeli yabancı kaynaklar + uzun vadeli yabancı kaynaklar + sermaye. Kaynaklar eşitliğin sağ tarafıdır; dönen veya duran varlık içeren seçenekler diğer tarafı karıştırır.",
    "ref": "Kitap metni s. 234",
    "sources": [
-    "derleme"
+    "derleme",
+    "csehavuz"
    ]
   },
   {
@@ -2078,7 +2111,8 @@
    "ref": "Kitap s. 237, Kendimizi Sınayalım S10; LMS Bölüm 10 S5",
    "sources": [
     "derleme",
-    "deneme 6"
+    "deneme 6",
+    "deneme 8"
    ]
   },
   {
@@ -2097,7 +2131,8 @@
    "why": "Sermaye bütçelemesi, duran varlıklara yapılan uzun vadeli yatırımlarla ilgilidir. İşletme sermayesi dönen varlıklarla ilgilidir; otofinansman ise işletmenin kendi kârını kullanmasıdır.",
    "ref": "Kitap metni s. 223",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 8"
    ]
   },
   {
@@ -3213,6 +3248,101 @@
    "ref": "Kitap s. 45, Kendimizi Sınayalım S8",
    "sources": [
     "deneme 7"
+   ]
+  },
+  {
+   "id": "q151",
+   "topic": "kosgeb-13",
+   "lang": "tr",
+   "stem": "Bir firmanın mevcut durumda kullandığı Markaya ilişkin koruma süresi sona ermiştir (başvuru tarihinden itibaren 10 yıl geçmiştir). Mevcut Markası ile çalışmalarına devam etmeyi planlayan firmaya bu durumda nasıl bir strateji izlemesi önerilir?",
+   "options": [
+    "Markasını başka bir firmaya devretmelidir.",
+    "Markasını Faydalı Modele dönüştürerek Faydalı Model başvurusunda bulunmalıdır.",
+    "Markasının tescilini yenilemek üzere altı aylık süre içerisinde başvuruda bulunmalıdır.",
+    "Markasını Patente dönüştürerek Patent başvurusunda bulunmalıdır.",
+    "Korumasız olarak Markasını kullanmaya devam etmelidir."
+   ],
+   "answer": 2,
+   "why": "Marka başvuru tarihinden itibaren 10 yıl korunur ve onar yıllık dönemlerle yenilenebilir. Süre bittikten sonra altı ay içinde yenilenmeyen marka hükümsüz sayılır. Marka, patente veya faydalı modele dönüştürülemez.",
+   "ref": "Kitap s. 312, Kendimizi Sınayalım S3; LMS Bölüm 13 S2",
+   "sources": [
+    "deneme 8"
+   ]
+  },
+  {
+   "id": "q152",
+   "topic": "kosgeb-07",
+   "lang": "tr",
+   "stem": "“Girişimcinin öngörülebilir olması” aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?",
+   "options": [
+    "Güvenilirlik",
+    "Adil olma",
+    "Dürüstlük",
+    "Sorumluluk bilinci",
+    "Kaynakları etkin kullanma"
+   ],
+   "answer": 0,
+   "why": "Güvenilirlik girişimciyi öngörülebilir kılar; öngörülebilirlik de müşteri, çalışan ve tedarikçiyle ilişkilerde güven yaratır.",
+   "ref": "Kitap s. 153, Kendimizi Sınayalım S6",
+   "sources": [
+    "deneme 8"
+   ]
+  },
+  {
+   "id": "q153",
+   "topic": "kosgeb-08",
+   "lang": "tr",
+   "stem": "Aşağıdakilerden hangisi pazarlama karması bileşenlerinden biri değildir?",
+   "options": [
+    "Tutundurma",
+    "Ürün",
+    "Fiyat",
+    "Ambalaj",
+    "Dağıtım"
+   ],
+   "answer": 3,
+   "why": "Pazarlama karması dört bileşenden oluşur: ürün, fiyat, dağıtım ve tutundurma. Ambalaj ayrı bir bileşen değildir, ürünün parçasıdır.",
+   "ref": "Kitap s. 186, Kendimizi Sınayalım S9",
+   "sources": [
+    "deneme 8"
+   ]
+  },
+  {
+   "id": "q154",
+   "topic": "kosgeb-09",
+   "lang": "tr",
+   "stem": "Business Networking Akademi araştırmalarına göre insanlar ilişkilerini yönetmediklerinde cep telefonlarına kayıtlı kişilerin en fazla yüzde kaçıyla görüşürler?",
+   "options": [
+    "%1",
+    "%100",
+    "%25",
+    "%70",
+    "%5"
+   ],
+   "answer": 4,
+   "why": "Kitaba göre insanlar bir ay içinde telefonlarına kayıtlı kişilerin %5'inden azıyla iletişim kurar: 500 kişilik rehberde en fazla 25 kişi. \"25\" sayısı yüzünden %25 şıkkı karıştırılabilir.",
+   "ref": "Kitap s. 216, Kendimizi Sınayalım S5; LMS Bölüm 9 S5",
+   "sources": [
+    "deneme 8"
+   ]
+  },
+  {
+   "id": "q155",
+   "topic": "kosgeb-10",
+   "lang": "tr",
+   "stem": "I. bilanço\nII. gelir tablosu\nIII. nakit akış tablosu\nIV. özkaynak değişim tablosu\nV. dipnotlar\nYukarıdakilerden hangisinde temel finansal tablolar seti doğru sıralanmıştır?",
+   "options": [
+    "I ve II",
+    "I ve III",
+    "I, II, III, IV ve V",
+    "III ve V",
+    "II, III ve V"
+   ],
+   "answer": 2,
+   "why": "Temel finansal tablolar seti bu beş parçanın tamamıdır. Dipnotlar da sete dahildir.",
+   "ref": "Kitap s. 237, Kendimizi Sınayalım S4; LMS Bölüm 10 S7",
+   "sources": [
+    "csehavuz"
    ]
   }
  ]
