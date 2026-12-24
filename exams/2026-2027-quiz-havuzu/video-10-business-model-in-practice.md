@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 8/12 deneme
+**Kaç kez soruldu:** 9/13 deneme
 
 In the United States, snow-clearing contractors are paid per inch of snow they remove. Why did the founder of the snow-clearing start-up reject this performance-based model?
 
@@ -21,13 +21,13 @@ In the United States, snow-clearing contractors are paid per inch of snow they r
 
 İnç başına ücret almak, temizleme işini ekiplerle bizzat yapmak demektir. Kurucu ise müteahhit olmak değil, teknoloji şirketi olarak kalmak istiyordu.
 
-Kaynak: Video 10. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 4, deneme 5, deneme 8, deneme 9, deneme 10, deneme 11.
+Kaynak: Video 10. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 4, deneme 5, deneme 8, deneme 9, deneme 10, deneme 11, deneme 13.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 3/12 deneme
+**Kaç kez soruldu:** 3/13 deneme
 
 Nowi Energy weighs two options: selling its sensors to customers in bulk, or offering the sensor data as a subscription at, for example, two euros per room. How does the lecture classify these two options?
 

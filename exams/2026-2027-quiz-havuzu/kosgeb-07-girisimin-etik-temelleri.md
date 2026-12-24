@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/12 deneme
+**Kaç kez soruldu:** 2/13 deneme
+
+Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
+
+- a) Sosyal sorumluluklar
+- b) Örnek olma sorumluluğu
+- c) Ahlaki sorumluluklar
+- d) Bireysel sorumluluklar
+- e) Yasal sorumluluklar
+
+<details>
+<summary>Cevap</summary>
+
+**a) Sosyal sorumluluklar**
+
+Bireysel sorumluluk (ürün, üretim, tedarik, satış sonrası) yerine getirilmezse zararı toplum da görür; bu toplumsal maliyetler sosyal sorumluluk alanına girer.
+
+Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1, deneme 13.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 2/13 deneme
 
 Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
 
@@ -25,32 +48,9 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme, den
 
 </details>
 
-## Soru 2
-
-**Kaç kez soruldu:** 1/12 deneme
-
-Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
-
-- a) Sosyal sorumluluklar
-- b) Örnek olma sorumluluğu
-- c) Ahlaki sorumluluklar
-- d) Bireysel sorumluluklar
-- e) Yasal sorumluluklar
-
-<details>
-<summary>Cevap</summary>
-
-**a) Sosyal sorumluluklar**
-
-Bireysel sorumluluk (ürün, üretim, tedarik, satış sonrası) yerine getirilmezse zararı toplum da görür; bu toplumsal maliyetler sosyal sorumluluk alanına girer.
-
-Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1.
-
-</details>
-
 ## Soru 3
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın düzenlenmesine yönelik kurallara işaret etmektedir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, den
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 “Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 4.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 “Girişimcinin öngörülebilir olması” aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 

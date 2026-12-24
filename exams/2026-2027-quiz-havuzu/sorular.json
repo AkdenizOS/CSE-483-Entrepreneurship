@@ -13,6 +13,7 @@
   "deneme 10": "25 soruluk Moodle inceleme sayfası, doğru cevapları görünür",
   "deneme 11": "25 soruluk denemenin metin dökümü, doğru cevapları yazılı",
   "deneme 12": "25 soruluk denemenin metin dökümü, cevap anahtarı sonunda",
+  "deneme 13": "25 soruluk denemenin metin dökümü, doğru cevapları işaretli",
   "csehavuz": "csehavuz.vercel.app \"Çıkmış quiz\" grubunun kalan 13 sorusu; hangi denemede çıktıkları belli değil, sayıma girmiyor",
   "kitap": "kitabın \"Kendimizi Sınayalım\" testlerinden doğrudan eklenen 51 soru; cevapları kitabın anahtarından"
  },
@@ -264,7 +265,8 @@
     "derleme",
     "deneme 3",
     "deneme 8",
-    "deneme 9"
+    "deneme 9",
+    "deneme 13"
    ]
   },
   {
@@ -357,7 +359,8 @@
     "derleme",
     "deneme 3",
     "deneme 4",
-    "deneme 10"
+    "deneme 10",
+    "deneme 13"
    ]
   },
   {
@@ -407,7 +410,8 @@
     "deneme 2",
     "deneme 6",
     "deneme 8",
-    "deneme 10"
+    "deneme 10",
+    "deneme 13"
    ]
   },
   {
@@ -432,7 +436,8 @@
     "deneme 5",
     "deneme 8",
     "deneme 9",
-    "deneme 12"
+    "deneme 12",
+    "deneme 13"
    ]
   },
   {
@@ -484,7 +489,8 @@
     "deneme 5",
     "deneme 9",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 13"
    ]
   },
   {
@@ -533,7 +539,8 @@
     "deneme 4",
     "deneme 6",
     "deneme 7",
-    "deneme 8"
+    "deneme 8",
+    "deneme 13"
    ]
   },
   {
@@ -628,7 +635,8 @@
     "deneme 5",
     "deneme 7",
     "deneme 9",
-    "deneme 12"
+    "deneme 12",
+    "deneme 13"
    ]
   },
   {
@@ -679,7 +687,8 @@
     "deneme 7",
     "deneme 8",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 13"
    ]
   },
   {
@@ -730,7 +739,8 @@
     "deneme 8",
     "deneme 9",
     "deneme 10",
-    "deneme 12"
+    "deneme 12",
+    "deneme 13"
    ]
   },
   {
@@ -754,7 +764,8 @@
     "deneme 6",
     "deneme 7",
     "csehavuz",
-    "deneme 10"
+    "deneme 10",
+    "deneme 13"
    ]
   },
   {
@@ -829,7 +840,8 @@
     "deneme 5",
     "deneme 7",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 13"
    ]
   },
   {
@@ -879,7 +891,8 @@
     "deneme 6",
     "deneme 8",
     "deneme 9",
-    "deneme 12"
+    "deneme 12",
+    "deneme 13"
    ]
   },
   {
@@ -906,7 +919,8 @@
     "deneme 8",
     "deneme 9",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 13"
    ]
   },
   {
@@ -954,7 +968,8 @@
     "deneme 3",
     "deneme 8",
     "deneme 9",
-    "deneme 12"
+    "deneme 12",
+    "deneme 13"
    ]
   },
   {
@@ -1029,7 +1044,8 @@
     "deneme 5",
     "deneme 7",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 13"
    ]
   },
   {
@@ -1054,7 +1070,8 @@
     "deneme 5",
     "deneme 7",
     "deneme 8",
-    "deneme 9"
+    "deneme 9",
+    "deneme 13"
    ]
   },
   {
@@ -1133,7 +1150,8 @@
     "deneme 9",
     "deneme 10",
     "deneme 11",
-    "deneme 12"
+    "deneme 12",
+    "deneme 13"
    ]
   },
   {
@@ -1180,7 +1198,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 11"
+    "deneme 11",
+    "deneme 13"
    ]
   },
   {
@@ -1220,7 +1239,8 @@
    "why": "Kendisinin ve ailesinin geleceğini güvence altına alma isteği güvenliğe yönelik motivasyondur. \"Çevresel motivasyonlar\" kitaptaki dört grup arasında yoktur.",
    "ref": "Kitap s. 45, Kendimizi Sınayalım S6",
    "sources": [
-    "deneme 3"
+    "deneme 3",
+    "deneme 13"
    ]
   },
   {
@@ -1626,7 +1646,8 @@
    "why": "Turizm gelirinin önemli kısmını dövizle elde ederken giderlerinin çoğu TL'dir; bu yüzden kur artışından olumlu etkilenebilir. Diğer sektörler ithal girdiye veya döviz giderine daha bağımlıdır.",
    "ref": "Kitap s. 121, Kendimizi Sınayalım S10; LMS Bölüm 5 S7",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 13"
    ]
   },
   {
@@ -1821,7 +1842,8 @@
    "why": "Bireysel sorumluluk (ürün, üretim, tedarik, satış sonrası) yerine getirilmezse zararı toplum da görür; bu toplumsal maliyetler sosyal sorumluluk alanına girer.",
    "ref": "Kitap s. 152, Kendimizi Sınayalım S4",
    "sources": [
-    "deneme 1"
+    "deneme 1",
+    "deneme 13"
    ]
   },
   {
@@ -2001,7 +2023,8 @@
    "ref": "Kitap s. 217, Kendimizi Sınayalım S7",
    "sources": [
     "derleme",
-    "deneme 2"
+    "deneme 2",
+    "deneme 13"
    ]
   },
   {
@@ -2198,7 +2221,8 @@
    "sources": [
     "derleme",
     "deneme 6",
-    "deneme 8"
+    "deneme 8",
+    "deneme 13"
    ]
   },
   {
@@ -2838,7 +2862,8 @@
    "why": "Matris yapı, işlevsel yapı ile bölümlü yapıyı birleştirir. Çalışan hem bir işlevsel birime bağlıdır hem de bir proje veya ürün yöneticisiyle çalışır.",
    "ref": "Kitap s. 334, Kendimizi Sınayalım S4; LMS Bölüm 14 S7",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 13"
    ]
   },
   {
@@ -2918,7 +2943,8 @@
    "ref": "Kitap metni s. 352; LMS Bölüm 15 S2",
    "sources": [
     "deneme 3",
-    "deneme 12"
+    "deneme 12",
+    "deneme 13"
    ]
   },
   {

@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 Aşağıdakilerden hangisi Müşteri Kesitleri tanımlamak için yaygın olarak kullanılan kriterlerden değildir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 98, Kendimizi Sınayalım S3; LMS Bölüm 4 S4. Görüldüğü 
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 Kişilik, İlgi alanları, Hobiler, Değerler gibi özelliklere göre yapılan müşteri kesitlerine ayırma aşağıdakilerden hangisine göre yapılmıştır?
 

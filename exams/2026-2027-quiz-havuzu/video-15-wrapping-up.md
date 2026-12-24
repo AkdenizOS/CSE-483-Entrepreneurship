@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 8/12 deneme
+**Kaç kez soruldu:** 8/13 deneme
 
 When presenting a business plan in a pitch, the lecture says two questions need to be answered. Which two?
 
@@ -27,7 +27,7 @@ Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 7/12 deneme
+**Kaç kez soruldu:** 8/13 deneme
 
 The closing lecture reviews the value proposition, the MVP, the business model, funding and the ecosystem. Why does it say these steps should be treated as iterative rather than as a staged process?
 
@@ -44,13 +44,13 @@ The closing lecture reviews the value proposition, the MVP, the business model, 
 
 Start-up hâlâ işe yarayan şeyi arayan bir yapıdır. Bir adımda öğrenilen, diğerlerini değiştirir; bu yüzden adımlar taşlar yerine oturana kadar tekrarlanır.
 
-Kaynak: Video 15. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 8, deneme 9, deneme 10, deneme 11, deneme 12.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 8, deneme 9, deneme 10, deneme 11, deneme 12, deneme 13.
 
 </details>
 
 ## Soru 3
 
-**Kaç kez soruldu:** 7/12 deneme
+**Kaç kez soruldu:** 7/13 deneme
 
 The lecture describes a paradox in founding a start-up, which also explains why juries value the team behind an idea so highly. What is this paradox?
 
@@ -73,7 +73,7 @@ Kaynak: Video 15. Görüldüğü yer: derleme, deneme 3, deneme 5, deneme 6, den
 
 ## Soru 4
 
-**Kaç kez soruldu:** 2/12 deneme
+**Kaç kez soruldu:** 3/13 deneme
 
 A founder lacks some skills the venture needs and plans to develop all of them personally before starting. The closing lecture cites Howard Stevenson's 1984 definition of entrepreneurship against this plan. What is that definition?
 
@@ -90,6 +90,6 @@ A founder lacks some skills the venture needs and plans to develop all of them p
 
 Stevenson girişimciliği, kontrol edilen kaynakların ötesinde fırsat peşinde koşmak olarak tanımlar. Yani eksik beceriler başkalarında bulunabilir; hepsini önce kendinizde geliştirmeniz gerekmez.
 
-Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1, deneme 11.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1, deneme 11, deneme 13.
 
 </details>

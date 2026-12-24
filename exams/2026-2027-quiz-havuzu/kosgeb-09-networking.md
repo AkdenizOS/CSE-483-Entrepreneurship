@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 2/13 deneme
 
 Aşağıdakilerden hangisi girişimcinin iki kişiyi tanıştırmasıyla ilgili doğru değildir?
 
@@ -21,13 +21,13 @@ Aşağıdakilerden hangisi girişimcinin iki kişiyi tanıştırmasıyla ilgili 
 
 Abartılı övgü beklentiyi yükseltir ve inandırıcılığı zedeler. İyi bir tanıştırma, iki taraf hakkında kısa ve dengeli bilgi verir ve sonrasında geri bildirimle takip edilir.
 
-Kaynak: Kitap s. 217, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, deneme 2.
+Kaynak: Kitap s. 217, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, deneme 2, deneme 13.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 Business Networking Akademi araştırmalarına göre insanlar ilişkilerini yönetmediklerinde cep telefonlarına kayıtlı kişilerin en fazla yüzde kaçıyla görüşürler?
 

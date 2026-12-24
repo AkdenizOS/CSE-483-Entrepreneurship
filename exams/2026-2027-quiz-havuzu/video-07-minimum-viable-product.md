@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 7/12 deneme
+**Kaç kez soruldu:** 8/13 deneme
 
 A founder took a snow-clearing prototype to the Finnish Arctic Circle for two months, but no snow fell, the lake ice was too thin to drive on, the prototype was slow to set up, and the funding ran only until April. What lesson did the founder draw?
 
@@ -21,13 +21,13 @@ A founder took a snow-clearing prototype to the Finnish Arctic Circle for two mo
 
 Hava, buz, kurulum süresi ve fon bitiş tarihi önceden düşünülebilecek risklerdi. Bunlar için plan yapmak, bir şey ters gittiğinde hedefe giden başka bir yol bırakır.
 
-Kaynak: Video 7. Görüldüğü yer: derleme, deneme 1, deneme 5, deneme 6, deneme 7, deneme 8, deneme 10, deneme 11.
+Kaynak: Video 7. Görüldüğü yer: derleme, deneme 1, deneme 5, deneme 6, deneme 7, deneme 8, deneme 10, deneme 11, deneme 13.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 5/12 deneme
+**Kaç kez soruldu:** 5/13 deneme
 
 At BitSensor, a new feature such as hacker profiles is first released as a very small, unstable version, and only later does the team spend several weeks turning it into a stable part of the product. Why does the founder work this way?
 

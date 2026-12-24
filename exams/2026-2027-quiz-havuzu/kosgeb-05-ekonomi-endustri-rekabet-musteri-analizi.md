@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 Yüksek döviz kurları ile ilgili olarak hangi ifade yanlıştır?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 119, Kendimizi Sınayalım S2. Görüldüğü yer: deneme 1.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 Sektörler arası farklar incelenirken hangileri daha önemlidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 120, Kendimizi Sınayalım S6; LMS Bölüm 5 S1. Görüldüğü
 
 ## Soru 3
 
-**Kaç kez soruldu:** henüz çıkmadı
+**Kaç kez soruldu:** 1/13 deneme
 
 Hangi sektör döviz kurlarındaki artıştan nispeten olumlu etkilenebilir?
 
@@ -67,7 +67,7 @@ Hangi sektör döviz kurlarındaki artıştan nispeten olumlu etkilenebilir?
 
 Turizm gelirinin önemli kısmını dövizle elde ederken giderlerinin çoğu TL'dir; bu yüzden kur artışından olumlu etkilenebilir. Diğer sektörler ithal girdiye veya döviz giderine daha bağımlıdır.
 
-Kaynak: Kitap s. 121, Kendimizi Sınayalım S10; LMS Bölüm 5 S7. Görüldüğü yer: derleme.
+Kaynak: Kitap s. 121, Kendimizi Sınayalım S10; LMS Bölüm 5 S7. Görüldüğü yer: derleme, deneme 13.
 
 </details>
 

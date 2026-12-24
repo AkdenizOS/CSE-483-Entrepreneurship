@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 “Yönetici Özeti” bölümünde mutlaka olması gerekmez diyebileceğiniz bilgi aşağıdakilerden hangisidir?
 

@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 5/12 deneme
+**Kaç kez soruldu:** 5/13 deneme
 
 A research group has developed a new nanomaterial that could be used in health, industrial engineering or agriculture, but it does not yet know which customer need to serve. What does the lecture describe as the key task for an entrepreneur starting from this point?
 
@@ -27,7 +27,7 @@ Kaynak: Video 1. Görüldüğü yer: derleme, deneme 2, deneme 6, deneme 10, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 4/12 deneme
+**Kaç kez soruldu:** 4/13 deneme
 
 Studies compare how expert entrepreneurs, who have started several businesses, evaluate ideas with how first-time founders do. Where novices look mainly for novelty, what do the experts pay more attention to?
 
@@ -50,7 +50,7 @@ Kaynak: Video 1. Görüldüğü yer: derleme, deneme 1, deneme 4, deneme 5, dene
 
 ## Soru 3
 
-**Kaç kez soruldu:** 3/12 deneme
+**Kaç kez soruldu:** 4/13 deneme
 
 The lecture calls the entrepreneur as a heroic individual a myth, and notes that an investor's typical first question is "tell me more about your team." Beyond complementary skills, what deeper match does a founding team need to find?
 
@@ -67,6 +67,6 @@ The lecture calls the entrepreneur as a heroic individual a myth, and notes that
 
 Beceriler birbirini tamamlasa bile kişiler farklı şeyler isteyebilir. Ekibi ayakta tutan, güdülerin ve değerlerin de daha derin düzeyde birbirini tamamlamasıdır.
 
-Kaynak: Video 1. Görüldüğü yer: derleme, deneme 3, deneme 8, deneme 9.
+Kaynak: Video 1. Görüldüğü yer: derleme, deneme 3, deneme 8, deneme 9, deneme 13.
 
 </details>

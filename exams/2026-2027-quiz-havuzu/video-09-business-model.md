@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 7/12 deneme
+**Kaç kez soruldu:** 7/13 deneme
+
+Flow2 connects owners of expensive industrial equipment with companies that want to rent it. Waze gives drivers a free navigation app and sells the traffic data they generate to local governments and road authorities. What makes Waze an asymmetric rather than a symmetric platform?
+
+- a) It uses one side to create value for the other, without linking them
+- b) It owns the assets it offers, whereas Flow2 owns no excavators at all
+- c) It charges both sides equally, whereas Flow2 charges only one side
+- d) It resells navigation apps that it buys from TomTom and from Garmin
+- e) It earns from selling devices, whereas Flow2 earns only from adverts
+
+<details>
+<summary>Cevap</summary>
+
+**a) It uses one side to create value for the other, without linking them**
+
+Flow2 iki tarafı doğrudan buluşturur: sahipler kullanıcılara kiralar. Waze'de ise sürücüler ile yol idareleri birbiriyle etkileşmez; sürücülerin verisi idareler için değer yaratmakta kullanılır.
+
+Kaynak: Video 9. Görüldüğü yer: derleme, deneme 1, deneme 3, deneme 5, deneme 7, deneme 10, deneme 11, deneme 13.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 7/13 deneme
 
 A Netflix customer pays every month and may watch as much as they like. Which of the lecture's value-capturing add-ons describe this arrangement?
 
@@ -25,9 +48,9 @@ Kaynak: Video 9. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, dene
 
 </details>
 
-## Soru 2
+## Soru 3
 
-**Kaç kez soruldu:** 6/12 deneme
+**Kaç kez soruldu:** 6/13 deneme
 
 A car wash at a Shell station and the audit services of the big four firms deliver services rather than physical products. Which of the five business model structures does the lecture on business models place them in?
 
@@ -48,32 +71,9 @@ Kaynak: Video 9. Görüldüğü yer: derleme, deneme 1, deneme 3, deneme 4, dene
 
 </details>
 
-## Soru 3
-
-**Kaç kez soruldu:** 6/12 deneme
-
-Flow2 connects owners of expensive industrial equipment with companies that want to rent it. Waze gives drivers a free navigation app and sells the traffic data they generate to local governments and road authorities. What makes Waze an asymmetric rather than a symmetric platform?
-
-- a) It uses one side to create value for the other, without linking them
-- b) It owns the assets it offers, whereas Flow2 owns no excavators at all
-- c) It charges both sides equally, whereas Flow2 charges only one side
-- d) It resells navigation apps that it buys from TomTom and from Garmin
-- e) It earns from selling devices, whereas Flow2 earns only from adverts
-
-<details>
-<summary>Cevap</summary>
-
-**a) It uses one side to create value for the other, without linking them**
-
-Flow2 iki tarafı doğrudan buluşturur: sahipler kullanıcılara kiralar. Waze'de ise sürücüler ile yol idareleri birbiriyle etkileşmez; sürücülerin verisi idareler için değer yaratmakta kullanılır.
-
-Kaynak: Video 9. Görüldüğü yer: derleme, deneme 1, deneme 3, deneme 5, deneme 7, deneme 10, deneme 11.
-
-</details>
-
 ## Soru 4
 
-**Kaç kez soruldu:** 5/12 deneme
+**Kaç kez soruldu:** 6/13 deneme
 
 McDonald's and Repair Café both use the licensing or franchising business model structure. According to the lecture, what does this structure give the focal organisation?
 
@@ -90,6 +90,6 @@ McDonald's and Repair Café both use the licensing or franchising business model
 
 Merkez markayı, konsepti ve kuralları sağlar; temel faaliyetleri yerel taraflar yürütür. Böylece her noktayı kendisi işletmeden coğrafi olarak yayılabilir.
 
-Kaynak: Video 9. Görüldüğü yer: derleme, deneme 2, deneme 6, deneme 8, deneme 9, deneme 12.
+Kaynak: Video 9. Görüldüğü yer: derleme, deneme 2, deneme 6, deneme 8, deneme 9, deneme 12, deneme 13.
 
 </details>

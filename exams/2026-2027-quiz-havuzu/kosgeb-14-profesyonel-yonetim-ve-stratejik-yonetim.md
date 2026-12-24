@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
+
+İşlevsel ve çok bölümlü yapıları bir arada uygulama olanağı sağlayan yapı aşağıdakilerden hangisidir?
+
+- a) Basit
+- b) Şebeke
+- c) Sanal
+- d) İşletme grubu
+- e) Matris
+
+<details>
+<summary>Cevap</summary>
+
+**e) Matris**
+
+Matris yapı, işlevsel yapı ile bölümlü yapıyı birleştirir. Çalışan hem bir işlevsel birime bağlıdır hem de bir proje veya ürün yöneticisiyle çalışır.
+
+Kaynak: Kitap s. 334, Kendimizi Sınayalım S4; LMS Bölüm 14 S7. Görüldüğü yer: derleme, deneme 13.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 1/13 deneme
 
 Stratejik yönetimle ilgili aşağıdakilerden hangisi yanlıştır?
 
@@ -25,9 +48,9 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S8; LMS Bölüm 14 S10. Görüldüğ
 
 </details>
 
-## Soru 2
+## Soru 3
 
-**Kaç kez soruldu:** 1/12 deneme
+**Kaç kez soruldu:** 1/13 deneme
 
 Aşağıdakilerden hangisi farklılaştırma stratejisinin araçları arasında yer alır?
 
@@ -48,7 +71,7 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S10. Görüldüğü yer: deneme 10.
 
 </details>
 
-## Soru 3
+## Soru 4
 
 **Kaç kez soruldu:** henüz çıkmadı
 
@@ -71,7 +94,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S2; LMS Bölüm 14 S9. Görüldüğ�
 
 </details>
 
-## Soru 4
+## Soru 5
 
 **Kaç kez soruldu:** henüz çıkmadı
 
@@ -94,7 +117,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S5; LMS Bölüm 14 S6. Görüldüğ�
 
 </details>
 
-## Soru 5
+## Soru 6
 
 **Kaç kez soruldu:** henüz çıkmadı
 
@@ -117,7 +140,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 6
+## Soru 7
 
 **Kaç kez soruldu:** henüz çıkmadı
 
@@ -137,29 +160,6 @@ Aşağıdakilerden hangisi özendirici bir ücret sistemidir?
 Primli sistem yüksek performansa ek ödeme yapar, bu yüzden çalışanı özendirir. Kritik olay ve ikili karşılaştırma ise ücret sistemi değil, performans değerlendirme yöntemleridir.
 
 Kaynak: Kitap s. 335, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 7
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-İşlevsel ve çok bölümlü yapıları bir arada uygulama olanağı sağlayan yapı aşağıdakilerden hangisidir?
-
-- a) Basit
-- b) Şebeke
-- c) Sanal
-- d) İşletme grubu
-- e) Matris
-
-<details>
-<summary>Cevap</summary>
-
-**e) Matris**
-
-Matris yapı, işlevsel yapı ile bölümlü yapıyı birleştirir. Çalışan hem bir işlevsel birime bağlıdır hem de bir proje veya ürün yöneticisiyle çalışır.
-
-Kaynak: Kitap s. 334, Kendimizi Sınayalım S4; LMS Bölüm 14 S7. Görüldüğü yer: derleme.
 
 </details>
 
