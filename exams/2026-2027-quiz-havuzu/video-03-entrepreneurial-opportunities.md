@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 2/3 deneme
+
 A founder finds potential customers who clearly suffer from a pain, yet they hesitate to adopt the founder's better offer. How does the lecture explain this reluctance?
 
 - a) They never had the pain at all, so the customer interviews were done badly
@@ -24,6 +26,8 @@ Kaynak: video 3; görüldüğü yer: derleme, deneme 1, deneme 3.
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 2/3 deneme
 
 Suppose travel to Mars becomes possible and many companies start offering trips and hotel stays there. According to the lecture, what happens to the hotel-on-Mars opportunity, and what general property does this show?
 
@@ -46,6 +50,8 @@ Kaynak: video 3; görüldüğü yer: derleme, deneme 1, deneme 2.
 
 ## Soru 3
 
+**Kaç kez soruldu:** 1/3 deneme
+
 A student says that a hotel on Mars is already an entrepreneurial opportunity, because many people have had the idea and it is clearly exciting. What does the lecture on entrepreneurial opportunities say is still missing?
 
 - a) Nothing; an idea becomes an opportunity once enough people share it
@@ -66,6 +72,8 @@ Kaynak: video 3; görüldüğü yer: derleme, deneme 2.
 </details>
 
 ## Soru 4
+
+**Kaç kez soruldu:** 1/3 deneme
 
 The lecture stresses maintaining an information asymmetry: keeping hidden the specific knowledge by which value is delivered and what delivering it costs. Why does this matter for an opportunity?
 

@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 3/3 deneme
+
 When presenting a business plan in a pitch, the lecture says two questions need to be answered. Which two?
 
 - a) How much money is needed, and how soon will investors get it back?
@@ -24,6 +26,8 @@ Kaynak: video 15; görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 1/3 deneme
 
 The closing lecture reviews the value proposition, the MVP, the business model, funding and the ecosystem. Why does it say these steps should be treated as iterative rather than as a staged process?
 
@@ -46,6 +50,8 @@ Kaynak: video 15; görüldüğü yer: derleme, deneme 2.
 
 ## Soru 3
 
+**Kaç kez soruldu:** 1/3 deneme
+
 The lecture describes a paradox in founding a start-up, which also explains why juries value the team behind an idea so highly. What is this paradox?
 
 - a) Investors want detailed plans but never read the business plan itself
@@ -66,6 +72,8 @@ Kaynak: video 15; görüldüğü yer: derleme, deneme 3.
 </details>
 
 ## Soru 4
+
+**Kaç kez soruldu:** 1/3 deneme
 
 A founder lacks some skills the venture needs and plans to develop all of them personally before starting. The closing lecture cites Howard Stevenson's 1984 definition of entrepreneurship against this plan. What is that definition?
 

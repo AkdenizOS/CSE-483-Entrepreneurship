@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Girişimcinin sattığı mal veya hizmetin bedelinin ödeme vadesinin, girişimcinin faaliyetlerini yürütmek üzere satın aldığı mal veya hizmetin ödeme vadesinden fazla olması neticesinde daha fazla fon ihtiyacının doğması durumunu ifade eden kavram aşağıdakilerden hangisidir?
 
 - a) alacaklara yatırım yapma
@@ -24,6 +26,8 @@ Kaynak: kitap metni s. 252; LMS sınavında da var: Bölüm 11 S6; görüldüğ�
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Kısa vadeli krediler daha çok hangi amaçla kullanılmalıdır?
 
@@ -46,6 +50,8 @@ Kaynak: kitap s. 269, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü
 
 ## Soru 3
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi özsermaye ile finansman çeşitlerindendir?
 
 - a) Forfaiting
@@ -66,6 +72,8 @@ Kaynak: kitap s. 269, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü
 </details>
 
 ## Soru 4
+
+**Kaç kez soruldu:** 0/3 deneme
 
 İlgili şirketin, girişimcinin ihtiyaç duyduğu bir makine, techizat veya gayrimenkulü satın alıp kullanımını dönemlik kira ödemeleri karşılığında girişimciye vermesi ve sözleşme dönemi sonunda mülkiyetin sembolik bir bedelle veya bedelsiz olarak girişimciye devredilmesi işlemini ifade eden finansman türü aşağıdakilerden hangisidir?
 
@@ -88,6 +96,8 @@ Kaynak: kitap metni s. 262; görüldüğü yer: derleme.
 
 ## Soru 5
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Girişimcinin bir grup insan tarafından internet aracılığıyla finanse edilmesine ne denir?
 
 - a) forfaiting
@@ -108,6 +118,8 @@ Kaynak: kitap s. 270, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü
 </details>
 
 ## Soru 6
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Nakit girişi düzenli olan işletmeler, ne tür banka kredisi kullanmalıdır?
 
@@ -130,6 +142,8 @@ Kaynak: kitap s. 269, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü
 
 ## Soru 7
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 
 - a) İşletme sermayesi
@@ -151,6 +165,8 @@ Kaynak: kitap s. 270, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavın
 
 ## Soru 8
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değildir?
 
 - a) Borç için ödenen faiz ve diğer giderler vergiden düşülebilir.
@@ -171,6 +187,8 @@ Kaynak: kitap s. 269, Kendimizi Sınayalım S1 (anahtarla aynı); görüldüğü
 </details>
 
 ## Soru 9
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi özsermaye bulmaya yönelik finansman türlerindendir?
 

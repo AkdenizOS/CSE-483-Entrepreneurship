@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
 Patent tescil süreçlerine başlamadan önce ilgili buluşa ilişkin “Ön Araştırma” yapılması oldukça önemlidir. Aşağıdakilerden hangisi başvuru sahibince patent ön araştırması yapılabilecek kaynaklardan biri değildir?
 
 - a) Google Patent
@@ -25,6 +27,31 @@ Kaynak: kitap s. 313, Kendimizi Sınayalım S9 (anahtarla aynı); LMS sınavınd
 
 ## Soru 2
 
+**Kaç kez soruldu:** 1/3 deneme
+
+Buluşları korumak için kullanılan Patent ile Faydalı Model arasındaki temel fark aşağıdakilerden hangisidir?
+
+- a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.
+- b) Patentlenemeyecek bazı konular Faydalı Model başvurusuna konu olabilir.
+- c) Patent koruma süresi, Faydalı Modele göre daha kısadır.
+- d) Faydalı Model de sanayiye uygulanabilirlik söz konusu değildir.
+- e) Faydalı Model tescili için başvuru gerekmemektedir.
+
+<details>
+<summary>Cevap</summary>
+
+**a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.**
+
+Patent yenilik, buluş basamağı ve sanayiye uygulanabilirlik ister; faydalı modelde buluş basamağı aranmaz. Koruma süresi patentte 20, faydalı modelde 10 yıldır, yani patentinki daha uzundur.
+
+Kaynak: kitap s. 312, Kendimizi Sınayalım S2 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S5; görüldüğü yer: deneme 3.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıda bazı geleneksel ürün adları ve bunlara ilişkin Coğrafi İşaret tescil başvurusunda bulunan gerçek/tüzel kişiler verilmiştir. Buna göre hangi geleneksel ürün için başvuru, yetkili olmayan gerçek/tüzel kişi tarafından yapılmıştır?
 
 - a) Trabzon Kazaziyesi – Trabzon Kuyumcular ve Saatçılar Odası
@@ -44,7 +71,9 @@ Kaynak: kitap s. 313, Kendimizi Sınayalım S6 (anahtarla aynı); LMS sınavınd
 
 </details>
 
-## Soru 3
+## Soru 4
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Buluşların Patent tescili ile korunması sürecinde incelenen patentlenebilirlik kriterlerinden biri olan “Sanayiye Uygulanabilirlik” ile dikkate alınan husus aşağıdakilerden hangisidir?
 
@@ -65,7 +94,9 @@ Kaynak: kitap s. 313, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 4
+## Soru 5
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Telif Hakları’na ilişkin olarak aşağıdaki ifadelerden hangisi yanlıştır?
 
@@ -86,7 +117,9 @@ Kaynak: kitap s. 312, Kendimizi Sınayalım S5 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 5
+## Soru 6
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Bir firmanın mevcut durumda kullandığı Markaya ilişkin koruma süresi sona ermiştir (başvuru tarihinden itibaren 10 yıl geçmiştir). Mevcut Markası ile çalışmalarına devam etmeyi planlayan firmaya bu durumda nasıl bir strateji izlemesi önerilir?
 
@@ -107,7 +140,9 @@ Kaynak: kitap s. 312, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavınd
 
 </details>
 
-## Soru 6
+## Soru 7
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Türkiye’de Sınai Hakların (Patent, Faydalı Model, Marka, Tasarım, Coğrafi İşaret, Entegre Devre Topoğrafyası) ulusal tescili konusunda yetkili kuruluş aşağıdakilerden hangisidir?
 
@@ -128,7 +163,9 @@ Kaynak: kitap s. 313, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 7
+## Soru 8
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Bir buluşun kime ait olduğunu gösteren ve buluş sahibine çeşitli haklar sağlayarak buluşa iktisadi bir değer katan belge aşağıdakilerden hangisidir?
 
@@ -149,7 +186,9 @@ Kaynak: kitap s. 312, Kendimizi Sınayalım S1 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 8
+## Soru 9
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Tescilli tasarımların koruma süresine ilişkin olarak aşağıdaki ifadelerden hangisi doğrudur?
 
@@ -167,26 +206,5 @@ Tescilli tasarımların koruma süresine ilişkin olarak aşağıdaki ifadelerde
 Türkiye'de tescilli tasarım, başvuru tarihinden itibaren 5 yıl korunur ve beşer yıllık yenilemelerle toplam 25 yıla kadar uzatılabilir. 10 yılda bir yenilenen marka ile karıştırmayın.
 
 Kaynak: kitap s. 313, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S8; görüldüğü yer: derleme.
-
-</details>
-
-## Soru 9
-
-Buluşları korumak için kullanılan Patent ile Faydalı Model arasındaki temel fark aşağıdakilerden hangisidir?
-
-- a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.
-- b) Patentlenemeyecek bazı konular Faydalı Model başvurusuna konu olabilir.
-- c) Patent koruma süresi, Faydalı Modele göre daha kısadır.
-- d) Faydalı Model de sanayiye uygulanabilirlik söz konusu değildir.
-- e) Faydalı Model tescili için başvuru gerekmemektedir.
-
-<details>
-<summary>Cevap</summary>
-
-**a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.**
-
-Patent yenilik, buluş basamağı ve sanayiye uygulanabilirlik ister; faydalı modelde buluş basamağı aranmaz. Koruma süresi patentte 20, faydalı modelde 10 yıldır, yani patentinki daha uzundur.
-
-Kaynak: kitap s. 312, Kendimizi Sınayalım S2 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S5; görüldüğü yer: deneme 3.
 
 </details>

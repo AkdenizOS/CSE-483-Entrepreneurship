@@ -49,6 +49,48 @@ El Kitabı* (Türkçe). Her video ve bölüm ayrı dosyada. Cevaplar kapalı dur
 | [Bölüm 16 — İş Planı Geliştirme](kosgeb-16-is-plani-gelistirme.md) | 3 |
 | **Toplam** | **101** |
 
+## En çok sorulanlar
+
+Elimizdeki 3 denemede (toplam 75 soru) her sorunun kaç kez çıktığı:
+
+| Kaç kez | Soru sayısı |
+|---------|-------------|
+| 3/3 | 3 |
+| 2/3 | 11 |
+| 1/3 | 44 |
+| 0/3 | 82 |
+
+0 olanlar yalnızca derlemede var; derleme bir deneme olmadığı için sayıma girmiyor. Birden çok kez çıkanlar:
+
+| Kaç kez | Soru | Yer |
+|---------|------|-----|
+| 3/3 | Amsterdam Airport Schiphol told the founder of a snow-compressing machine that the technology was good but… | [Video 6, Soru 1](video-06-customer-discovery-and-validation.md#soru-1) |
+| 3/3 | The lecture advises defining key performance indicators already in the proposition phase, before a prototype… | [Video 11, Soru 1](video-11-funding.md#soru-1) |
+| 3/3 | When presenting a business plan in a pitch, the lecture says two questions need to be answered. Which two? | [Video 15, Soru 1](video-15-wrapping-up.md#soru-1) |
+| 2/3 | A founder finds potential customers who clearly suffer from a pain, yet they hesitate to adopt the founder's… | [Video 3, Soru 1](video-03-entrepreneurial-opportunities.md#soru-1) |
+| 2/3 | Suppose travel to Mars becomes possible and many companies start offering trips and hotel stays there.… | [Video 3, Soru 2](video-03-entrepreneurial-opportunities.md#soru-2) |
+| 2/3 | A building could save about 10% on energy costs by installing many more temperature sensors. According to the… | [Video 4, Soru 1](video-04-getting-the-idea.md#soru-1) |
+| 2/3 | After several rounds of pivoting based on talks with real-life examples of its persona, a team notices that… | [Video 5, Soru 1](video-05-solution-development.md#soru-1) |
+| 2/3 | At BitSensor, a new feature such as hacker profiles is first released as a very small, unstable version, and… | [Video 7, Soru 1](video-07-minimum-viable-product.md#soru-1) |
+| 2/3 | The founder of Zappos photographed shoes in local stores, put the pictures online, and only bought and… | [Video 8, Soru 1](video-08-customer-involvement.md#soru-1) |
+| 2/3 | A team puts up a landing page that describes its planned product and counts how many visitors sign up for… | [Video 8, Soru 2](video-08-customer-involvement.md#soru-2) |
+| 2/3 | A car wash at a Shell station and the audit services of the big four firms deliver services rather than… | [Video 9, Soru 1](video-09-business-model.md#soru-1) |
+| 2/3 | Flow2 connects owners of expensive industrial equipment with companies that want to rent it. Waze gives… | [Video 9, Soru 2](video-09-business-model.md#soru-2) |
+| 2/3 | In the United States, snow-clearing contractors are paid per inch of snow they remove. Why did the founder of… | [Video 10, Soru 1](video-10-business-model-in-practice.md#soru-1) |
+| 2/3 | A master's student at Wageningen University with a biotechnology idea for natural colourants needed six… | [Video 12, Soru 1](video-12-funding-in-practice.md#soru-1) |
+
+## Havuz nasıl çalışıyor
+
+3 denemeden çıkan düzen (örnek küçük; finalin aynı düzende olacağı kesin değil):
+
+- **Her deneme 25 soru: 18 video + 7 KOSGEB.** Üç denemede de aynı.
+- **Video soruları kotalı.** Her denemede Video 3, 8, 9, 11, 15 için 2'şer, Video 1, 2, 4, 5, 6, 7, 10, 12 için 1'er soru geldi. Video 13 ve 14'ten hiç soru yok.
+- **Video havuzu küçük ve büyük ölçüde elimizde.** Denemelerde görülen 37 farklı video sorusunun hepsi derlemede de vardı; toplam 39 video sorusu biliyoruz. Tekrarların hepsi bu gruptan.
+- **KOSGEB havuzu çok daha büyük.** Denemelerdeki 21 KOSGEB sorusunun hiçbiri tekrar etmedi ve yalnızca 8 tanesi derlemede vardı. Bölüm dağılımında sabit bir düzen görünmüyor, Bölüm 1-8'den de soru geliyor.
+- **KOSGEB sorularının kaynağı büyük ölçüde kitap.** Bu 21 sorunun 19 tanesi kitabın "Kendimizi Sınayalım" testlerinde aynen var.
+
+**Çalışma sırası:** önce 39 video sorusunun tamamı (bir denemenin 25 sorusundan 18'i), sonra kitabın 16 bölümündeki "Kendimizi Sınayalım" testleri.
+
 ## Kaynaklar ve doğrulama
 
 | Etiket | Ne |
@@ -66,4 +108,4 @@ El Kitabı* (Türkçe). Her video ve bölüm ayrı dosyada. Cevaplar kapalı dur
 ## Soru eklemek
 
 Soruyu ait olduğu video veya bölüm dosyasına aynı biçimde ekle, önce soru metnini klasörde aratıp tekrar olmadığını
-kontrol et ve bu sayfadaki sayıları güncelle. İsim, öğrenci numarası veya not yazma.
+kontrol et. Soru zaten varsa yalnızca "Kaç kez soruldu" sayısını artır. Bu sayfadaki sayıları da güncelle. İsim, öğrenci numarası veya not yazma.

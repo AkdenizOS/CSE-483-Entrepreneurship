@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
 Studies compare how expert entrepreneurs, who have started several businesses, evaluate ideas with how first-time founders do. Where novices look mainly for novelty, what do the experts pay more attention to?
 
 - a) Whether the founder can build the whole product with their own current skills
@@ -25,6 +27,8 @@ Kaynak: video 1; görüldüğü yer: derleme, deneme 1.
 
 ## Soru 2
 
+**Kaç kez soruldu:** 1/3 deneme
+
 The lecture calls the entrepreneur as a heroic individual a myth, and notes that an investor's typical first question is "tell me more about your team." Beyond complementary skills, what deeper match does a founding team need to find?
 
 - a) Identical backgrounds, so that the members rarely disagree on decisions
@@ -45,6 +49,8 @@ Kaynak: video 1; görüldüğü yer: derleme, deneme 3.
 </details>
 
 ## Soru 3
+
+**Kaç kez soruldu:** 1/3 deneme
 
 A research group has developed a new nanomaterial that could be used in health, industrial engineering or agriculture, but it does not yet know which customer need to serve. What does the lecture describe as the key task for an entrepreneur starting from this point?
 

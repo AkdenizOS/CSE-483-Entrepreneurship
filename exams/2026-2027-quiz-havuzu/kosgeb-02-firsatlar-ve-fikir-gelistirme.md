@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi müşterilerin “Yapılacak İşler Yönetimine” uygundur?
 
 - a) Radyo dinlemek
@@ -24,6 +26,8 @@ Kaynak: kitap s. 59, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü 
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi teknolojinin gelişmesi ile ortaya çıkmış bir inovasyondur?
 
@@ -46,6 +50,8 @@ Kaynak: kitap s. 60, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavınd
 
 ## Soru 3
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi doğrudur?
 
 - a) Girişimcilikte ilk adım böyle bir ihtiyaç ve pazar olup olmadığını test etmektir.
@@ -67,6 +73,8 @@ Kaynak: kitap s. 60, Kendimizi Sınayalım S9 (anahtarla aynı); LMS sınavında
 
 ## Soru 4
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi temel bir inovasyon kaynağı değildir?
 
 - a) Pazar Trendleri
@@ -87,6 +95,8 @@ Kaynak: kitap s. 59, Kendimizi Sınayalım S5 (anahtarla aynı); görüldüğü 
 </details>
 
 ## Soru 5
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi inovasyon çeşidi değildir?
 

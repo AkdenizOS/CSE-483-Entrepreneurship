@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
 İşletmenin bir an için alacaklarını tahsil edilememesi durumunda kısa vadeli borçlarını ödeme gücü hakkında bilgi veren oran aşağıdakilerden hangisidir?
 
 - a) Nakit Oran
@@ -25,6 +27,31 @@ Kaynak: kitap s. 237, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü
 
 ## Soru 2
 
+**Kaç kez soruldu:** 1/3 deneme
+
+İşletmenin sahip olduğu varlıkları ve bunların kaynaklarını gösteren tabloya ne ad verilir?
+
+- a) Bilanço
+- b) Nakit Akış Tablosu
+- c) Gelir Tablosu
+- d) Dipnotlar
+- e) Özkaynak Değişim Tablosu
+
+<details>
+<summary>Cevap</summary>
+
+**a) Bilanço**
+
+Bilanço belirli bir andaki varlıkları ve bunların kaynaklarını (borçlar ve özkaynak) gösterir. Gelir tablosu dönemin gelir ve giderini, nakit akış tablosu ise nakitteki değişimi gösterir.
+
+Kaynak: kitap s. 236, Kendimizi Sınayalım S1 (anahtarla aynı); LMS sınavında da var: Bölüm 10 S6; görüldüğü yer: deneme 1.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 0/3 deneme
+
 Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.  
 Dgn işletmesinin ekonomik sipariş miktarı ne olur?
 
@@ -45,7 +72,9 @@ Kaynak: kitap metni s. 228; LMS sınavında da var: Bölüm 10 S1 (aynı soru ve
 
 </details>
 
-## Soru 3
+## Soru 4
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Ⅰ. bilanço  
 Ⅱ. gelir tablosu  
@@ -71,7 +100,9 @@ Kaynak: kitap s. 237, Kendimizi Sınayalım S4 (anahtarla aynı); LMS sınavınd
 
 </details>
 
-## Soru 4
+## Soru 5
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Bilanço eşitliğinde kaynaklara karşılık gelen kalemler toplamı aşağıdakilerden hangisidir?
 
@@ -92,7 +123,9 @@ Kaynak: kitap metni s. 234; görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 6
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.  
 Dgn işletmesinin ekonomik sipariş miktarı için toplam stok maliyeti aşağıdakilerden hangisidir?
@@ -114,7 +147,9 @@ Kaynak: kitap metni s. 228; LMS sınavında da var: Bölüm 10 S2; görüldüğ�
 
 </details>
 
-## Soru 6
+## Soru 7
+
+**Kaç kez soruldu:** 0/3 deneme
 
 İşletmenin net çalışma sermayesi hakkında bilgi veren oran aşağıdakilerden hangisidir?
 
@@ -135,7 +170,9 @@ Kaynak: kitap s. 237, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavın
 
 </details>
 
-## Soru 7
+## Soru 8
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Sabit sermaye yatırımları olarak da ifade edilebilen, girişimcinin gerçekleştirmeyi düşündüğü proje ile ilgili ya da devam eden işletmecilik faaliyetleri içerisinde bilançonun duran varlıklarının finansmanını ifade eden kavram aşağıdakilerden hangisidir?
 
@@ -156,7 +193,9 @@ Kaynak: kitap metni s. 223; görüldüğü yer: derleme.
 
 </details>
 
-## Soru 8
+## Soru 9
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Bütçelerin oluşturulmasında başlangıç noktası aşağıdakilerden hangisidir?
 
@@ -177,7 +216,9 @@ Kaynak: kitap s. 237, Kendimizi Sınayalım S5 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 9
+## Soru 10
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi işletmenin bir an için stoklarını satamaması durumunda kısa vadeli borç ödeme kabiliyeti hakkında bilgi vermektedir?
 
@@ -195,26 +236,5 @@ Aşağıdakilerden hangisi işletmenin bir an için stoklarını satamaması dur
 Asit-test oranı stokları hesaba katmaz: (dönen varlıklar − stoklar) ÷ kısa vadeli borçlar. Cari oran stokları da içerir; nakit oran ise yalnızca nakit ve benzeri varlıklara bakar.
 
 Kaynak: kitap s. 238, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
-
-</details>
-
-## Soru 10
-
-İşletmenin sahip olduğu varlıkları ve bunların kaynaklarını gösteren tabloya ne ad verilir?
-
-- a) Bilanço
-- b) Nakit Akış Tablosu
-- c) Gelir Tablosu
-- d) Dipnotlar
-- e) Özkaynak Değişim Tablosu
-
-<details>
-<summary>Cevap</summary>
-
-**a) Bilanço**
-
-Bilanço belirli bir andaki varlıkları ve bunların kaynaklarını (borçlar ve özkaynak) gösterir. Gelir tablosu dönemin gelir ve giderini, nakit akış tablosu ise nakitteki değişimi gösterir.
-
-Kaynak: kitap s. 236, Kendimizi Sınayalım S1 (anahtarla aynı); LMS sınavında da var: Bölüm 10 S6; görüldüğü yer: deneme 1.
 
 </details>

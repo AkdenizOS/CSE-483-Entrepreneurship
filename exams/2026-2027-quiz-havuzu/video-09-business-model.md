@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 2/3 deneme
+
 A car wash at a Shell station and the audit services of the big four firms deliver services rather than physical products. Which of the five business model structures does the lecture on business models place them in?
 
 - a) Reseller, since the service is bought from suppliers and passed on
@@ -24,6 +26,8 @@ Kaynak: video 9; görüldüğü yer: derleme, deneme 1, deneme 3.
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 2/3 deneme
 
 Flow2 connects owners of expensive industrial equipment with companies that want to rent it. Waze gives drivers a free navigation app and sells the traffic data they generate to local governments and road authorities. What makes Waze an asymmetric rather than a symmetric platform?
 
@@ -46,6 +50,8 @@ Kaynak: video 9; görüldüğü yer: derleme, deneme 1, deneme 3.
 
 ## Soru 3
 
+**Kaç kez soruldu:** 1/3 deneme
+
 A Netflix customer pays every month and may watch as much as they like. Which of the lecture's value-capturing add-ons describe this arrangement?
 
 - a) A one-time payment for a single, durable object the customer owns
@@ -66,6 +72,8 @@ Kaynak: video 9; görüldüğü yer: derleme, deneme 2.
 </details>
 
 ## Soru 4
+
+**Kaç kez soruldu:** 1/3 deneme
 
 McDonald's and Repair Café both use the licensing or franchising business model structure. According to the lecture, what does this structure give the focal organisation?
 

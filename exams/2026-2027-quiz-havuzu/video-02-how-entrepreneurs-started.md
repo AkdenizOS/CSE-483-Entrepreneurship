@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
 A founder got stuck in a Dutch train because of a few centimetres of snow, then watched a video of trucks clearing an airport runway and imagined one machine that clears and compresses the snow in a single pass. How does the interview classify where this idea came from?
 
 - a) Directly from the founder's technical research expertise in snow physics
@@ -25,6 +27,8 @@ Kaynak: video 2; görüldüğü yer: derleme, deneme 1.
 
 ## Soru 2
 
+**Kaç kez soruldu:** 1/3 deneme
+
 The snow-clearing founder argues that being a student while starting a company is a real advantage. What reason does the interview give?
 
 - a) Students can use university labs and equipment without any charge
@@ -45,6 +49,8 @@ Kaynak: video 2; görüldüğü yer: derleme, deneme 2.
 </details>
 
 ## Soru 3
+
+**Kaç kez soruldu:** 1/3 deneme
 
 The founder of Tide Microfluidics developed a technology for making small particles during a PhD and was already in contact with pharmaceutical and food companies. According to the interview, what finally let the founder identify a clear market need for ultrasound contrast agents?
 

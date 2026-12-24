@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
 Aşağıdakilerden hangisi imtiyaz verme yönteminin sağlıklı işlemesi için imtiyaz veren ve alanın dikkat etmesi gereken belli başlı unsurlardan değildir?
 
 - a) Bireysel çıkarını işbirliğinden önce düşünmek
@@ -24,6 +26,8 @@ Kaynak: kitap s. 355, Kendimizi Sınayalım S10 (anahtarla aynı); görüldüğ�
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 1/3 deneme
 
 Firmanın "faaliyette bulunduğu mevcut iş alanları içinde veya benzer konularda yeni işlere girişmesi" durumunda firmanın hangi büyüme stratejisini uyguladığını iddia edebiliriz?
 
@@ -46,6 +50,78 @@ Kaynak: kitap s. 355, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü
 
 ## Soru 3
 
+**Kaç kez soruldu:** 1/3 deneme
+
+X işletmesinin resmi bir örgüt yapısının ve pek çok örgütsel sistemlerin de oluşturulmaya başlandığı bilinmektedir. ayrıca işletmenin, muhasebe, üretim, insan kaynakları, satın alma ve pazarlama sistemlerinin de kurulmaya başlandığı bilinmektedir. diğer taraftan iletişimin resmileşmeye ve kurumsallaşmaya başlamıştır.  
+Bu ifadelerden hareketle ilgili işletme için aşağıdakilerden hangisi söylenebilir?
+
+- a) yetki devri aşamasındadır
+- b) yönelme aşamasındadır
+- c) işbirliği aşamasındadır
+- d) yaratıcılık aşamasındadır
+- e) fikir aşamasındadır
+
+<details>
+<summary>Cevap</summary>
+
+**b) yönelme aşamasındadır**
+
+Resmî örgüt yapısının ve muhasebe, üretim, insan kaynakları gibi sistemlerin kurulması, iletişimin resmîleşmesi büyümenin ikinci aşaması olan yönelmeyi anlatır. Bu aşamanın krizi otonomi krizidir.
+
+Kaynak: kitap metni s. 345; görüldüğü yer: deneme 3.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/3 deneme
+
+Firmaların gelişmiş ülkedeki teknolojisi ve yetkinlikleri daha gelişmiş bir firmanın, iş gücü ve diğer kaynakların daha ucuz olduğu gelişmekte olan bir ülkede faaliyet gösteren bir firma ile üretim yapmak üzere yeteneklerini birleştirme yoluyla uluslararası pazarlara açılma stratejisi hangisidir?
+
+- a) ortak girişim
+- b) üretimi paylaşma
+- c) şirket birleşmeleri ve satın almaları
+- d) yönetim sözleşmeleri
+- e) lisans sözleşmeleri
+
+<details>
+<summary>Cevap</summary>
+
+**b) üretimi paylaşma**
+
+Gelişmiş ülkedeki teknolojisi güçlü firma ile iş gücü ucuz olan ülkedeki firmanın üretim için yeteneklerini birleştirmesi üretimi paylaşmadır. Ortak girişimde ise ayrı, bağımsız bir işletme kurulur.
+
+Kaynak: kitap metni s. 352; LMS sınavında da var: Bölüm 15 S2; görüldüğü yer: deneme 3.
+
+</details>
+
+## Soru 5
+
+**Kaç kez soruldu:** 1/3 deneme
+
+Uluslararası pazarlara ilk defa girecek hızla büyüyen şirket için en az riskli ve maliyetli metod aşağıdakilerden hangisidir?
+
+- a) Ortak girişim
+- b) Satın alma
+- c) İhracat
+- d) Şirket birleşmesi
+- e) Doğrudan yatırım
+
+<details>
+<summary>Cevap</summary>
+
+**c) İhracat**
+
+İhracat yabancı ülkede tesis veya ortaklık gerektirmez, bu yüzden ilk adım için en az riskli ve maliyetli yoldur. Doğrudan yatırım ise en riskli ve maliyetli olandır.
+
+Kaynak: kitap s. 355, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü yer: deneme 3.
+
+</details>
+
+## Soru 6
+
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi büyümenin yönetimi ile ilgili doğru değildir?
 
 - a) büyümeyi kalıcı hale getirebilmek için girişimcinin içyapıyı büyüme ile uyumlu hale getirmesi önemlidir.
@@ -65,7 +141,9 @@ Kaynak: kitap s. 355, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 4
+## Soru 7
+
+**Kaç kez soruldu:** 0/3 deneme
 
 “İki veya daha fazla bağımsız işletmenin ortak stratejik amaçlar doğrultusunda oluşturduğu, her bir üyenin kimliklerini/ özerkliklerini koruduğu ancak her bir üyeye mülkiyet, operasyonel sorumluluklar ve finansal riskler ve ödüller veren bağımsız bir işletmenin kurulması” olarak tanımlanan işbirliği türü aşağıdakilerden hangisidir?
 
@@ -86,7 +164,9 @@ Kaynak: kitap s. 355, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 5
+## Soru 8
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Yeni ve küçük işletmelerin büyümesinde etkili olan girişimcilik yönelimini oluşturan unsurlar hangileridir?
 
@@ -107,7 +187,9 @@ Kaynak: kitap s. 354, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 6
+## Soru 9
+
+**Kaç kez soruldu:** 0/3 deneme
 
 I. maliyet liderliği  
 II. iletişim ağını genişletme  
@@ -132,7 +214,9 @@ Kaynak: kitap metni s. 343; görüldüğü yer: derleme.
 
 </details>
 
-## Soru 7
+## Soru 10
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi uluslararası pazarlarda faaliyet göstermek için kullanılan yöntemlerden biri değildir?
 
@@ -153,7 +237,9 @@ Kaynak: kitap metni s. 352; görüldüğü yer: derleme.
 
 </details>
 
-## Soru 8
+## Soru 11
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Porter'a göre bir sektörde beş unsur, firmalar tarafından dikkate alınmalı ve analiz edilmelidir; aşağıdakilerden hangisi bunlardan biri değildir?
 
@@ -174,7 +260,9 @@ Kaynak: kitap metni s. 342; LMS sınavında da var: Bölüm 15 S9; görüldüğ�
 
 </details>
 
-## Soru 9
+## Soru 12
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Farklılaştırma stratejisinin temel amacı aşağıdakilerden hangisidir?
 
@@ -195,7 +283,9 @@ Kaynak: kitap metni s. 343; görüldüğü yer: derleme.
 
 </details>
 
-## Soru 10
+## Soru 13
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde yaşadığı kriz aşamalarından biri değildir?
 
@@ -213,69 +303,5 @@ Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde ya
 Greiner'in büyüme modelinde işletme sırasıyla liderlik, otonomi, kontrol ve bürokrasi krizlerinden geçer. İnovasyon krizi bunlardan biri değildir.
 
 Kaynak: kitap s. 354, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: derleme.
-
-</details>
-
-## Soru 11
-
-X işletmesinin resmi bir örgüt yapısının ve pek çok örgütsel sistemlerin de oluşturulmaya başlandığı bilinmektedir. ayrıca işletmenin, muhasebe, üretim, insan kaynakları, satın alma ve pazarlama sistemlerinin de kurulmaya başlandığı bilinmektedir. diğer taraftan iletişimin resmileşmeye ve kurumsallaşmaya başlamıştır.  
-Bu ifadelerden hareketle ilgili işletme için aşağıdakilerden hangisi söylenebilir?
-
-- a) yetki devri aşamasındadır
-- b) yönelme aşamasındadır
-- c) işbirliği aşamasındadır
-- d) yaratıcılık aşamasındadır
-- e) fikir aşamasındadır
-
-<details>
-<summary>Cevap</summary>
-
-**b) yönelme aşamasındadır**
-
-Resmî örgüt yapısının ve muhasebe, üretim, insan kaynakları gibi sistemlerin kurulması, iletişimin resmîleşmesi büyümenin ikinci aşaması olan yönelmeyi anlatır. Bu aşamanın krizi otonomi krizidir.
-
-Kaynak: kitap metni s. 345; görüldüğü yer: deneme 3.
-
-</details>
-
-## Soru 12
-
-Firmaların gelişmiş ülkedeki teknolojisi ve yetkinlikleri daha gelişmiş bir firmanın, iş gücü ve diğer kaynakların daha ucuz olduğu gelişmekte olan bir ülkede faaliyet gösteren bir firma ile üretim yapmak üzere yeteneklerini birleştirme yoluyla uluslararası pazarlara açılma stratejisi hangisidir?
-
-- a) ortak girişim
-- b) üretimi paylaşma
-- c) şirket birleşmeleri ve satın almaları
-- d) yönetim sözleşmeleri
-- e) lisans sözleşmeleri
-
-<details>
-<summary>Cevap</summary>
-
-**b) üretimi paylaşma**
-
-Gelişmiş ülkedeki teknolojisi güçlü firma ile iş gücü ucuz olan ülkedeki firmanın üretim için yeteneklerini birleştirmesi üretimi paylaşmadır. Ortak girişimde ise ayrı, bağımsız bir işletme kurulur.
-
-Kaynak: kitap metni s. 352; LMS sınavında da var: Bölüm 15 S2; görüldüğü yer: deneme 3.
-
-</details>
-
-## Soru 13
-
-Uluslararası pazarlara ilk defa girecek hızla büyüyen şirket için en az riskli ve maliyetli metod aşağıdakilerden hangisidir?
-
-- a) Ortak girişim
-- b) Satın alma
-- c) İhracat
-- d) Şirket birleşmesi
-- e) Doğrudan yatırım
-
-<details>
-<summary>Cevap</summary>
-
-**c) İhracat**
-
-İhracat yabancı ülkede tesis veya ortaklık gerektirmez, bu yüzden ilk adım için en az riskli ve maliyetli yoldur. Doğrudan yatırım ise en riskli ve maliyetli olandır.
-
-Kaynak: kitap s. 355, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü yer: deneme 3.
 
 </details>

@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
 Aşağıdaki bireylerin yenilik sürecinde üstlendikleri rollerden hangisi yenilikleri destekleme ve yeni fikirlerin ortaya çıkması için zemin hazırlama faaliyetlerini içermektedir?
 
 - a) Denetleyiciler
@@ -24,6 +26,31 @@ Kaynak: kitap s. 295, Kendimizi Sınayalım S8 (anahtarla aynı); LMS sınavınd
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 1/3 deneme
+
+“Daha önce olmayan bir ürün/hizmet, süreç veya yöntemin geliştirilmesi ile faydaya dönüşen değişiklik” şeklinde tanımlanan yenilik türü aşağıdakilerden hangisidir?
+
+- a) Teknolojik yenilik
+- b) Radikal yenilik
+- c) Aşamalı yenilik
+- d) Ürün/hizmet yeniliği
+- e) Süreç yeniliği
+
+<details>
+<summary>Cevap</summary>
+
+**b) Radikal yenilik**
+
+Daha önce olmayan bir şey geliştirmek radikal yeniliktir; aşamalı yenilik var olanı kademeli olarak iyileştirir.
+
+Kaynak: kitap s. 294, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavında da var: Bölüm 12 S4; görüldüğü yer: deneme 2.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 0/3 deneme
 
 I. Yenilik; sürdürülebilir ekonomik büyüme için bir itici güçtür.  
 II. Yenilik, rekabet gücünün temel dinamiğidir.  
@@ -48,7 +75,9 @@ Kaynak: kitap s. 294, Kendimizi Sınayalım S1 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 3
+## Soru 4
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi başarılı bir yeniliğin özelliklerinde biri olarak ifade edilemez?
 
@@ -69,7 +98,9 @@ Kaynak: kitap s. 295, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 4
+## Soru 5
+
+**Kaç kez soruldu:** 0/3 deneme
 
 “Yeniliğin ortaya çıkması için işletmenin tüm birimlerinin birlikte ve uyumlu bir şekilde çalışması gerekir.” cümlesi ile yeniliğin aşağıdaki özelliklerinden hangisine vurgu yapılmaktadır?
 
@@ -90,7 +121,9 @@ Kaynak: kitap s. 294, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 5
+## Soru 6
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi yenilikçi bir örgüt kültürü inşa etmek için yapılması gerekenlerden biri değildir?
 
@@ -111,7 +144,9 @@ Kaynak: kitap s. 295, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 6
+## Soru 7
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerin hangisi yeniliğin içsel kaynaklarından biridir?
 
@@ -129,26 +164,5 @@ Aşağıdakilerin hangisi yeniliğin içsel kaynaklarından biridir?
 İçsel kaynak işletmenin kendi içindedir; seçeneklerden yalnızca pazarlama birimi böyledir. Tedarikçiler, üniversiteler, müşteriler ve yenilik toplulukları dışsal kaynaklardır.
 
 Kaynak: kitap s. 295, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
-
-</details>
-
-## Soru 7
-
-“Daha önce olmayan bir ürün/hizmet, süreç veya yöntemin geliştirilmesi ile faydaya dönüşen değişiklik” şeklinde tanımlanan yenilik türü aşağıdakilerden hangisidir?
-
-- a) Teknolojik yenilik
-- b) Radikal yenilik
-- c) Aşamalı yenilik
-- d) Ürün/hizmet yeniliği
-- e) Süreç yeniliği
-
-<details>
-<summary>Cevap</summary>
-
-**b) Radikal yenilik**
-
-Daha önce olmayan bir şey geliştirmek radikal yeniliktir; aşamalı yenilik var olanı kademeli olarak iyileştirir.
-
-Kaynak: kitap s. 294, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavında da var: Bölüm 12 S4; görüldüğü yer: deneme 2.
 
 </details>

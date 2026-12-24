@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 2/3 deneme
+
 After several rounds of pivoting based on talks with real-life examples of its persona, a team notices that the persona's needs no longer represent the beachhead market as a whole. What risk does the lecture warn about?
 
 - a) The product has become too cheap to cover its own production cost
@@ -25,6 +27,8 @@ Kaynak: video 5; görüldüğü yer: derleme, deneme 1, deneme 2.
 
 ## Soru 2
 
+**Kaç kez soruldu:** 1/3 deneme
+
 A replacement rubber ring for a dripping faucet costs about one euro cent to make, yet a customer kept awake at night will gladly pay one euro fifty for it. Which pricing principle does the lecture use this example to illustrate?
 
 - a) Price follows the pain relieved or gain provided, not the cost price
@@ -45,6 +49,8 @@ Kaynak: video 5; görüldüğü yer: derleme, deneme 3.
 </details>
 
 ## Soru 3
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Holland Container Innovations, a TU Delft start-up with a foldable 40-foot cargo container, quantified its customers' financial gain in a business case before re-engineering the folding process. Why does the lecture say this order matters?
 

@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 3/3 deneme
+
 The lecture advises defining key performance indicators already in the proposition phase, before a prototype exists. Why do they matter at this point?
 
 - a) They are a legal requirement before a start-up can register a company
@@ -24,6 +26,8 @@ Kaynak: video 11; görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 1/3 deneme
 
 A founder with only an early idea and no customers asks a venture capitalist for the first money to get started. Why is this unlikely to succeed, according to the lecture?
 
@@ -46,6 +50,8 @@ Kaynak: video 11; görüldüğü yer: derleme, deneme 3.
 
 ## Soru 3
 
+**Kaç kez soruldu:** 1/3 deneme
+
 A student has a new technology idea but no customers or prototype yet. According to the lecture on funding, where does money at this idea stage typically come from, and what is it meant to achieve?
 
 - a) University or public grants, to reach a proof of principle
@@ -66,6 +72,8 @@ Kaynak: video 11; görüldüğü yer: derleme, deneme 1.
 </details>
 
 ## Soru 4
+
+**Kaç kez soruldu:** 1/3 deneme
 
 Banks provide most of the capital that businesses borrow, yet a young start-up often struggles to get a bank loan. What reason does the lecture give?
 

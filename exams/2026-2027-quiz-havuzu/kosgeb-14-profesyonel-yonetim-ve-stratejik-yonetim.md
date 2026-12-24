@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi biçimselleşmenin üstünlükleri arasında yer almaz?
 
 - a) Girişimin genelindeki maliyetlerin kontrolünde kolaylık sağlama
@@ -24,6 +26,8 @@ Kaynak: kitap s. 334, Kendimizi Sınayalım S2 (anahtarla aynı); LMS sınavınd
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Karar alma sürecinde yeni fikirlere en fazla ihtiyaç duyulan aşama aşağıdakilerden hangisidir?
 
@@ -46,6 +50,8 @@ Kaynak: kitap s. 334, Kendimizi Sınayalım S5 (anahtarla aynı); LMS sınavınd
 
 ## Soru 3
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi işlevsel yapının üstünlükleri arasında yer alır?
 
 - a) Müşteri ihtiyaçlarını daha iyi karşılama
@@ -67,6 +73,8 @@ Kaynak: kitap s. 334, Kendimizi Sınayalım S3 (anahtarla aynı); görüldüğü
 
 ## Soru 4
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi özendirici bir ücret sistemidir?
 
 - a) Geleneksel ücret sistemi
@@ -87,6 +95,8 @@ Kaynak: kitap s. 335, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü
 </details>
 
 ## Soru 5
+
+**Kaç kez soruldu:** 0/3 deneme
 
 İşlevsel ve çok bölümlü yapıları bir arada uygulama olanağı sağlayan yapı aşağıdakilerden hangisidir?
 

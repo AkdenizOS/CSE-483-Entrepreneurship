@@ -4,6 +4,31 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
+Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
+
+- a) Sosyal sorumluluklar
+- b) Örnek olma sorumluluğu
+- c) Ahlaki sorumluluklar
+- d) Bireysel sorumluluklar
+- e) Yasal sorumluluklar
+
+<details>
+<summary>Cevap</summary>
+
+**a) Sosyal sorumluluklar**
+
+Bireysel sorumluluk (ürün, üretim, tedarik, satış sonrası) yerine getirilmezse zararı toplum da görür; bu toplumsal maliyetler sosyal sorumluluk alanına girer.
+
+Kaynak: kitap s. 152, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: deneme 1.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın düzenlenmesine yönelik kurallara işaret etmektedir?
 
 - a) Gelenek
@@ -23,7 +48,9 @@ Kaynak: kitap s. 152, Kendimizi Sınayalım S1 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 2
+## Soru 3
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
 
@@ -44,7 +71,9 @@ Kaynak: kitap s. 152, Kendimizi Sınayalım S5 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 3
+## Soru 4
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zamanında ödeme sorumluluğu aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 
@@ -65,7 +94,9 @@ Kaynak: kitap s. 153, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 4
+## Soru 5
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim, tedarik pazarlama ve satış sonrası hizmetleri hangi sorumluluk alanı içerisinde yer almaktadır?
 
@@ -83,26 +114,5 @@ Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim,
 Bunlar girişimin kendi iş konusu için yürüttüğü görevlerdir, bu yüzden bireysel sorumluluk sayılır. Sosyal sorumluluk toplumun geneline, yasal sorumluluk ise yasalara uymaya ilişkindir.
 
 Kaynak: kitap s. 152, Kendimizi Sınayalım S3 (anahtarla aynı); görüldüğü yer: derleme.
-
-</details>
-
-## Soru 5
-
-Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
-
-- a) Sosyal sorumluluklar
-- b) Örnek olma sorumluluğu
-- c) Ahlaki sorumluluklar
-- d) Bireysel sorumluluklar
-- e) Yasal sorumluluklar
-
-<details>
-<summary>Cevap</summary>
-
-**a) Sosyal sorumluluklar**
-
-Bireysel sorumluluk (ürün, üretim, tedarik, satış sonrası) yerine getirilmezse zararı toplum da görür; bu toplumsal maliyetler sosyal sorumluluk alanına girer.
-
-Kaynak: kitap s. 152, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: deneme 1.
 
 </details>

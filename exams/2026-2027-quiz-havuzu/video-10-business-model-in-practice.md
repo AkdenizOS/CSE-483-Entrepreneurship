@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 2/3 deneme
+
 In the United States, snow-clearing contractors are paid per inch of snow they remove. Why did the founder of the snow-clearing start-up reject this performance-based model?
 
 - a) It would turn a technology firm into a contractor with crews
@@ -24,6 +26,8 @@ Kaynak: video 10; görüldüğü yer: derleme, deneme 1, deneme 2.
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 1/3 deneme
 
 Nowi Energy weighs two options: selling its sensors to customers in bulk, or offering the sensor data as a subscription at, for example, two euros per room. How does the lecture classify these two options?
 

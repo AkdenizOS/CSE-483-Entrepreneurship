@@ -4,6 +4,31 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
+Girişimcilerin ilk heyecan aşamasından sonra vardıkları yerin adı hangisidir?
+
+- a) Umutsuzluk köprüsü
+- b) Ölüm vadisi
+- c) Yenilik çeşmesi
+- d) Heyecan vadisi
+- e) Başarı platosu
+
+<details>
+<summary>Cevap</summary>
+
+**b) Ölüm vadisi**
+
+Ölüm vadisi, ilk heyecandan sonra girişimin gelirinin giderini henüz karşılamadığı, nakit yönünden en kırılgan dönemdir.
+
+Kaynak: kitap s. 82, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: deneme 1.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 0/3 deneme
+
 İhtiyaç tiplerinden hangisi yenilikçi ürünler geliştirmek için en büyük fırsatı sunar?
 
 - a) Doğrusal ihtiyaçlar
@@ -23,7 +48,9 @@ Kaynak: kitap s. 82, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü 
 
 </details>
 
-## Soru 2
+## Soru 3
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Hangisi vizyoner kişilerin en belirgin ortak özelliğidir?
 
@@ -44,7 +71,9 @@ Kaynak: kitap s. 81, Kendimizi Sınayalım S3 (anahtarla aynı); görüldüğü 
 
 </details>
 
-## Soru 3
+## Soru 4
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Hangisi iş fikrinin finansal olarak değerlendirilmesi ile ilgili söylenemez?
 
@@ -67,7 +96,9 @@ Kaynak: kitap s. 82, Kendimizi Sınayalım S5 (anahtarla aynı); görüldüğü 
 
 </details>
 
-## Soru 4
+## Soru 5
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Hangisi yapılabilirlik analizinin bileşenlerinden değildir?
 
@@ -88,7 +119,9 @@ Kaynak: kitap s. 81, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü 
 
 </details>
 
-## Soru 5
+## Soru 6
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi iş fikrinin başarısız olmasının sebeplerinden biri değildir?
 
@@ -106,26 +139,5 @@ Aşağıdakilerden hangisi iş fikrinin başarısız olmasının sebeplerinden b
 Tüm kaynaklar hazır olmadan harekete geçmek girişimciliğin doğal parçasıdır. Yanlış ekip, zayıf iş modeli, fazla sermaye yatırmak ve çok geniş hedef kitle ise başarısızlık nedenleridir.
 
 Kaynak: kitap s. 81, Kendimizi Sınayalım S1 (anahtarla aynı); LMS sınavında da var: Bölüm 3 S10; görüldüğü yer: derleme.
-
-</details>
-
-## Soru 6
-
-Girişimcilerin ilk heyecan aşamasından sonra vardıkları yerin adı hangisidir?
-
-- a) Umutsuzluk köprüsü
-- b) Ölüm vadisi
-- c) Yenilik çeşmesi
-- d) Heyecan vadisi
-- e) Başarı platosu
-
-<details>
-<summary>Cevap</summary>
-
-**b) Ölüm vadisi**
-
-Ölüm vadisi, ilk heyecandan sonra girişimin gelirinin giderini henüz karşılamadığı, nakit yönünden en kırılgan dönemdir.
-
-Kaynak: kitap s. 82, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: deneme 1.
 
 </details>

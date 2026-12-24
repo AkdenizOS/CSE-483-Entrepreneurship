@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 3/3 deneme
+
 Amsterdam Airport Schiphol told the founder of a snow-compressing machine that the technology was good but the runway machine in the first sketch was not. What distinction does the interview draw from this?
 
 - a) A good product always proves that its underlying technology is good too
@@ -24,6 +26,8 @@ Kaynak: video 6; görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
 </details>
 
 ## Soru 2
+
+**Kaç kez soruldu:** 0/3 deneme
 
 A ticketing start-up serves theatre, business events, festivals and sports, and all four use the same basic ticketing and registration product. Why does it still treat them as four separate segments?
 

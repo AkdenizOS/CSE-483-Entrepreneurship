@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
 Aşağıdakilerden hangisi başarılı bir girişimcinin sahip olması gereken en temel özelliklerinden biri değildir?
 
 - a) Liderlik
@@ -25,26 +27,7 @@ Kaynak: kitap s. 45, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü 
 
 ## Soru 2
 
-Aşağıdakilerden hangisi girişimcilik sürecinin aşamaları arasında yer almamaktadır?
-
-- a) İş planının oluşturulması
-- b) Büyüme ve çıkış
-- c) Kaynakların bulunması
-- d) Örgütleme
-- e) Fırsatların tespiti
-
-<details>
-<summary>Cevap</summary>
-
-**d) Örgütleme**
-
-Süreç fırsatların tespiti, iş planının oluşturulması, kaynakların bulunması ile büyüme ve çıkış aşamalarından oluşur. Örgütleme ise bu sürecin aşaması değil, bir yönetim fonksiyonudur.
-
-Kaynak: kitap s. 45, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
-
-</details>
-
-## Soru 3
+**Kaç kez soruldu:** 1/3 deneme
 
 Kişinin kendisinin ve ailesinin geleceğini güvence altına almak amacıyla girişimci olmaya karar vermesi hangi tür girişimcilik motivasyonunun kapsamına girmektedir?
 
@@ -62,5 +45,28 @@ Kişinin kendisinin ve ailesinin geleceğini güvence altına almak amacıyla gi
 Kendisinin ve ailesinin geleceğini güvence altına alma isteği güvenliğe yönelik motivasyondur. "Çevresel motivasyonlar" kitaptaki dört grup arasında yoktur.
 
 Kaynak: kitap s. 45, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: deneme 3.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 0/3 deneme
+
+Aşağıdakilerden hangisi girişimcilik sürecinin aşamaları arasında yer almamaktadır?
+
+- a) İş planının oluşturulması
+- b) Büyüme ve çıkış
+- c) Kaynakların bulunması
+- d) Örgütleme
+- e) Fırsatların tespiti
+
+<details>
+<summary>Cevap</summary>
+
+**d) Örgütleme**
+
+Süreç fırsatların tespiti, iş planının oluşturulması, kaynakların bulunması ile büyüme ve çıkış aşamalarından oluşur. Örgütleme ise bu sürecin aşaması değil, bir yönetim fonksiyonudur.
+
+Kaynak: kitap s. 45, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
 
 </details>

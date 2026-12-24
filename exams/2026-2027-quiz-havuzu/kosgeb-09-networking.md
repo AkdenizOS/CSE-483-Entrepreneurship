@@ -4,6 +4,8 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
 Aşağıdakilerden hangisi girişimcinin iki kişiyi tanıştırmasıyla ilgili doğru değildir?
 
 - a) Tanıştırırken iki taraf hakkında kısa bilgi vermek faydalıdır.
@@ -25,6 +27,8 @@ Kaynak: kitap s. 217, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü
 
 ## Soru 2
 
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi girişimcinin sosyal ağlarda etkili bir çevre oluşturmasıyla ilgili doğru değildir?
 
 - a) Farklı sosyal ağlarda nasıl bir duruş sergileyeceğine karar verir.
@@ -45,6 +49,8 @@ Kaynak: kitap s. 217, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü
 </details>
 
 ## Soru 3
+
+**Kaç kez soruldu:** 0/3 deneme
 
 I- Tanınmak  
 II- Zaman kazanmak  
@@ -71,6 +77,8 @@ Kaynak: kitap s. 216, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavınd
 </details>
 
 ## Soru 4
+
+**Kaç kez soruldu:** 0/3 deneme
 
 “Paydaşların hepsi önemlidir. Ancak bir tanesi, girişimin geleceğini daha çok etkiler.” Bu paydaş, aşağıdakilerden hangisidir?
 

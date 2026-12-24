@@ -4,6 +4,31 @@
 
 ## Soru 1
 
+**Kaç kez soruldu:** 1/3 deneme
+
+Döviz kurları, faiz, kredi, enflasyon oranları, büyüme verileri gibi makroekonomik göstergeler hangi çevre faktörünün kapsamına girmektedir?
+
+- a) Sosyal faktörler
+- b) Teknolojik faktörler
+- c) Ürün faktörü
+- d) Politik faktörler
+- e) Ekonomik faktörler
+
+<details>
+<summary>Cevap</summary>
+
+**e) Ekonomik faktörler**
+
+Kur, faiz, kredi, enflasyon ve büyüme verileri PEST analizinin ekonomik başlığına girer.
+
+Kaynak: kitap s. 185, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: deneme 2.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 0/3 deneme
+
 Aşağıdakilerden hangisi pazarlama yönetimi sürecinin aşamalarından biri değildir?
 
 - a) Uygulama
@@ -23,7 +48,9 @@ Kaynak: kitap s. 185, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 2
+## Soru 3
+
+**Kaç kez soruldu:** 0/3 deneme
 
 İşletmenin sadece pazarın bir bölümüne yönelerek orada üstünlüğü ele geçirmeye yönelmesi hangi hedef pazar stratejisini ifade etmektedir?
 
@@ -44,7 +71,9 @@ Kaynak: kitap s. 186, Kendimizi Sınayalım S7 (anahtarla aynı); LMS sınavınd
 
 </details>
 
-## Soru 3
+## Soru 4
+
+**Kaç kez soruldu:** 0/3 deneme
 
 Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildir?
 
@@ -62,26 +91,5 @@ Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildi
 Satış geliştirme daha çok ve daha hızlı satmayı amaçlar, yani stokları arttırmaz, eritir. Diğer seçenekler satış geliştirmenin gerçek avantajlarıdır.
 
 Kaynak: kitap s. 186, Kendimizi Sınayalım S10 (anahtarla aynı); görüldüğü yer: derleme.
-
-</details>
-
-## Soru 4
-
-Döviz kurları, faiz, kredi, enflasyon oranları, büyüme verileri gibi makroekonomik göstergeler hangi çevre faktörünün kapsamına girmektedir?
-
-- a) Sosyal faktörler
-- b) Teknolojik faktörler
-- c) Ürün faktörü
-- d) Politik faktörler
-- e) Ekonomik faktörler
-
-<details>
-<summary>Cevap</summary>
-
-**e) Ekonomik faktörler**
-
-Kur, faiz, kredi, enflasyon ve büyüme verileri PEST analizinin ekonomik başlığına girer.
-
-Kaynak: kitap s. 185, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: deneme 2.
 
 </details>
