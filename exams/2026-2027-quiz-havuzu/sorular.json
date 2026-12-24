@@ -1,6 +1,6 @@
 {
  "sources": {
-  "derleme": "127 soruluk HTML çalışma sayfası; açıklamaların çoğu buradan",
+  "derleme": "HTML çalışma sayfası; açıklamaların çoğu buradan",
   "deneme 1": "25 soruluk Moodle denemesi, doğru cevapları görünür",
   "deneme 2": "25 soruluk Moodle denemesi, doğru cevapları görünür",
   "deneme 3": "25 soruluk Moodle denemesi, doğru cevapları işaretli",
@@ -15,8 +15,7 @@
   "deneme 12": "25 soruluk denemenin metin dökümü, cevap anahtarı sonunda",
   "deneme 13": "25 soruluk denemenin metin dökümü, doğru cevapları işaretli",
   "deneme 14": "25 soruluk denemenin metin dökümü, doğru cevapları yeşil renkle işaretli",
-  "csehavuz": "csehavuz.vercel.app \"Çıkmış quiz\" grubunun kalan 13 sorusu; hangi denemede çıktıkları belli değil, sayıma girmiyor",
-  "kitap": "kitabın \"Kendimizi Sınayalım\" testlerinden doğrudan eklenen 51 soru; cevapları kitabın anahtarından"
+  "csehavuz": "csehavuz.vercel.app \"Çıkmış quiz\" grubunun kalan 13 sorusu; hangi denemede çıktıkları belli değil, sayıma girmiyor"
  },
  "topics": [
   {
@@ -102,6 +101,20 @@
    "title": "Video 12: Funding in practice",
    "file": "video-12-funding-in-practice.md",
    "note": "resources/videos/12-funding-in-practice.html"
+  },
+  {
+   "id": "video-13",
+   "group": "video",
+   "title": "Video 13: Innovation ecosystem",
+   "file": "video-13-innovation-ecosystem.md",
+   "note": "resources/videos/13-innovation-ecosystem.html"
+  },
+  {
+   "id": "video-14",
+   "group": "video",
+   "title": "Video 14: Ecosystem in practice",
+   "file": "video-14-ecosystem-in-practice.md",
+   "note": "resources/videos/14-ecosystem-in-practice.html"
   },
   {
    "id": "video-15",
@@ -1283,101 +1296,6 @@
    ]
   },
   {
-   "id": "q043",
-   "topic": "kosgeb-02",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi müşterilerin “Yapılacak İşler Yönetimine” uygundur?",
-   "options": [
-    "Radyo dinlemek",
-    "Mobil uygulamadan şarkı dinlemek",
-    "CD dinlemek",
-    "MP3 dinlemek",
-    "Müzik dinlemek"
-   ],
-   "answer": 4,
-   "why": "Yapılacak iş, müşterinin aracını değil amacını anlatır. Amaç müzik dinlemektir; radyo, CD, MP3 ve mobil uygulama bunun farklı çözümleridir.",
-   "ref": "Kitap s. 59, Kendimizi Sınayalım S4",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q044",
-   "topic": "kosgeb-02",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi teknolojinin gelişmesi ile ortaya çıkmış bir inovasyondur?",
-   "options": [
-    "Arama motorları",
-    "Haber siteleri",
-    "Teknoloji siteleri",
-    "3 boyutlu yazıcılar",
-    "Sosyal ağlar"
-   ],
-   "answer": 3,
-   "why": "Cevap anahtarına göre cevap 3 boyutlu yazıcıdır: teknolojinin ilerlemesiyle mümkün olan yeni bir fiziksel üründür. Diğer seçenekler internet sitesi veya çevrim içi hizmet türleridir.",
-   "ref": "Kitap s. 60, Kendimizi Sınayalım S10; LMS Bölüm 2 S8",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q045",
-   "topic": "kosgeb-02",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi doğrudur?",
-   "options": [
-    "Girişimcilikte ilk adım böyle bir ihtiyaç ve pazar olup olmadığını test etmektir.",
-    "Girişimcinin kendisi iyiyse girişim zaten başarılı olur.",
-    "Girişimcilik tamamen finansman bulmakla ilgilidir.",
-    "Girişimcilikte başarısızlığın ana sebebi iyi bir ürün yapamamakla ilgilidir.",
-    "Girişimcinin bulduğu fikir iyiyse zaten başarılı olur."
-   ],
-   "answer": 0,
-   "why": "Gerçek bir ihtiyaç ve pazar yoksa iyi girişimci, iyi fikir, iyi ürün veya para tek başına yetmez. Bu yüzden önce ihtiyaç ve pazar test edilir.",
-   "ref": "Kitap s. 60, Kendimizi Sınayalım S9; LMS Bölüm 2 S5",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q046",
-   "topic": "kosgeb-02",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi temel bir inovasyon kaynağı değildir?",
-   "options": [
-    "Pazar Trendleri",
-    "Teknoloji",
-    "Müşteri",
-    "Regülasyonlar",
-    "Aileniz"
-   ],
-   "answer": 4,
-   "why": "Pazar trendleri, teknoloji, müşteri ve regülasyonlar yeniliğe yol açan yeni ihtiyaçlar veya imkânlar doğurur. Aile girişimciye destek olabilir, ancak temel bir inovasyon kaynağı sayılmaz.",
-   "ref": "Kitap s. 59, Kendimizi Sınayalım S5",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q047",
-   "topic": "kosgeb-02",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi inovasyon çeşidi değildir?",
-   "options": [
-    "Organizasyonel",
-    "İş Modeli",
-    "Müşteri Deneyimi",
-    "Fiyat Değişikliği",
-    "Satış Kanalı"
-   ],
-   "answer": 3,
-   "why": "İnovasyon bir şeyi yeni bir yolla yapmaktır: organizasyonda, iş modelinde, müşteri deneyiminde veya satış kanalında. Yalnızca fiyatı artırmak veya düşürmek yeni bir şey ortaya koymaz.",
-   "ref": "Kitap s. 59, Kendimizi Sınayalım S6",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q048",
    "topic": "kosgeb-03",
    "lang": "tr",
@@ -1418,45 +1336,6 @@
    ]
   },
   {
-   "id": "q050",
-   "topic": "kosgeb-03",
-   "lang": "tr",
-   "stem": "Hangisi vizyoner kişilerin en belirgin ortak özelliğidir?",
-   "options": [
-    "İyi bir finansal geliri ne pahasına olsun reddetmemeleri",
-    "Planlı olmaları",
-    "Akla yatan projeler ve fikirler üretmeleri",
-    "Deli, çatlak veya çılgın olarak nitelendirilmeleri",
-    "Vizyona nasıl ulaşacaklarına dair somut bir planlarının olması"
-   ],
-   "answer": 3,
-   "why": "Vizyonerler başkalarının henüz göremediği bir geleceği anlatır, bu yüzden çevreleri onları sık sık deli veya çılgın diye niteler. Somut plan ya da akla yatan projeler onları ayıran özellik değildir.",
-   "ref": "Kitap s. 81, Kendimizi Sınayalım S3",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q051",
-   "topic": "kosgeb-03",
-   "lang": "tr",
-   "stem": "Hangisi iş fikrinin finansal olarak değerlendirilmesi ile ilgili söylenemez?",
-   "options": [
-    "Başabaş noktası gelirlerin giderlere eşit olması için gereken noktayı ifade eder",
-    "Yatırım geri dönüş süreci, ilk yatırım tutarının ne zaman yatırılacağını ifade eder",
-    "Yatırım geri dönüş süresi, elde edilen net kârın ilk yatırım tutarını ne zaman karşılayacağını ifade eder",
-    "Gelir gider tablosu geleceğe dair varsayımlardan oluşur",
-    "İlk yatırım tutarına aynı zamanda başlangıç sermayesi adı verilir"
-   ],
-   "answer": 4,
-   "why": "Cevap anahtarına göre söylenemeyecek ifade, ilk yatırım tutarına başlangıç sermayesi de denildiğidir; anahtar bu iki kavramı aynı saymaz.",
-   "ref": "Kitap s. 82, Kendimizi Sınayalım S5",
-   "sources": [
-    "derleme"
-   ],
-   "note": "Kitaptaki \"geri dönüş süreci, ilk yatırım tutarının ne zaman yatırılacağını ifade eder\" cümlesi de hatalı görünüyor, ama kitabın anahtarı başlangıç sermayesi şıkkını istiyor. Sınavda anahtarı esas al."
-  },
-  {
    "id": "q052",
    "topic": "kosgeb-03",
    "lang": "tr",
@@ -1474,44 +1353,6 @@
    "sources": [
     "derleme",
     "csehavuz"
-   ]
-  },
-  {
-   "id": "q053",
-   "topic": "kosgeb-03",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi iş fikrinin başarısız olmasının sebeplerinden biri değildir?",
-   "options": [
-    "Doğru ekibi kuramamak",
-    "Rekabetçi bir iş modeli kurgulamamak",
-    "Kaynak eksikliğine rağmen harekete geçmek",
-    "Gereğinden fazla sermayeyi işe yatırmak",
-    "Hedef müşteri kitlesini çok geniş tutmak"
-   ],
-   "answer": 2,
-   "why": "Tüm kaynaklar hazır olmadan harekete geçmek girişimciliğin doğal parçasıdır. Yanlış ekip, zayıf iş modeli, fazla sermaye yatırmak ve çok geniş hedef kitle ise başarısızlık nedenleridir.",
-   "ref": "Kitap s. 81, Kendimizi Sınayalım S1; LMS Bölüm 3 S10",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q054",
-   "topic": "kosgeb-04",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi Kanvas İş Modelinin yapıtaşlarından değildir?",
-   "options": [
-    "Kilit Etkinlikler",
-    "Maliyet Yapısı",
-    "Gelir Kaynakları",
-    "Pazarlama Yapısı",
-    "Kilit Kaynaklar"
-   ],
-   "answer": 3,
-   "why": "Dokuz yapıtaşı şunlardır: müşteri kesitleri, değer önerileri, kanallar, müşteri ilişkileri, gelir kaynakları, kilit kaynaklar, kilit etkinlikler, kilit ortaklar ve maliyet yapısı. \"Pazarlama yapısı\" bunlardan biri değildir.",
-   "ref": "Kitap s. 98, Kendimizi Sınayalım S2",
-   "sources": [
-    "derleme"
    ]
   },
   {
@@ -1535,25 +1376,6 @@
    ]
   },
   {
-   "id": "q056",
-   "topic": "kosgeb-04",
-   "lang": "tr",
-   "stem": "“Alıcı ve satıcıları bir araya getirerek gerçekleşen işlemlerden komisyon almak.”\nAşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?",
-   "options": [
-    "Doğrudan satış",
-    "Bedelsiz ve Primli",
-    "Yem ve Olta",
-    "Pazar yeri",
-    "Hizmet Olarak Yazılım (SaaS)"
-   ],
-   "answer": 3,
-   "why": "Alıcı ile satıcıyı buluşturup gerçekleşen işlemlerden komisyon almak pazar yeri modelidir.",
-   "ref": "Kitap s. 99, Kendimizi Sınayalım S7",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q057",
    "topic": "kosgeb-04",
    "lang": "tr",
@@ -1571,25 +1393,6 @@
    "sources": [
     "derleme",
     "deneme 12"
-   ]
-  },
-  {
-   "id": "q058",
-   "topic": "kosgeb-04",
-   "lang": "tr",
-   "stem": "Kullanıcılardan ücret almak yerine onlara ürünlerini tanıtmak isteyen başkalarından gelir elde etmek.\nAşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?",
-   "options": [
-    "Reklam Destekli",
-    "Bedelsiz ve Primli",
-    "Yem ve Olta",
-    "Pazar yeri",
-    "Hizmet Olarak Yazılım (SaaS)"
-   ],
-   "answer": 0,
-   "why": "Kullanıcı ödeme yapmaz; gelir, ona ürününü tanıtmak isteyen başkalarından gelir. Bu, reklam destekli modeldir.",
-   "ref": "Kitap s. 99, Kendimizi Sınayalım S8; LMS Bölüm 4 S10",
-   "sources": [
-    "derleme"
    ]
   },
   {
@@ -1671,25 +1474,6 @@
    ]
   },
   {
-   "id": "q063",
-   "topic": "kosgeb-05",
-   "lang": "tr",
-   "stem": "Rekabetle ilgili hangi ifade yanlıştır?",
-   "options": [
-    "Fırsatçı ve uyanık davranan girişimciler her zaman kazanırlar.",
-    "Özünde bir öğrenme sürecidir.",
-    "En önemlisi sürdürülebilir avantajlara sahip olmaktır.",
-    "Daha etkin operasyonel süreçleri olan firmalar avantajlıdır.",
-    "Daha yüksek müşteri değeri sunan firmalar avantajlıdır."
-   ],
-   "answer": 0,
-   "why": "Hiçbir davranış her zaman kazanmayı garanti etmez; \"her zaman\" ifadesi bu cümleyi yanlış yapar. Kalıcı başarı sürdürülebilir avantajlardan gelir.",
-   "ref": "Kitap s. 120, Kendimizi Sınayalım S3",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q064",
    "topic": "kosgeb-05",
    "lang": "tr",
@@ -1710,44 +1494,6 @@
    ]
   },
   {
-   "id": "q065",
-   "topic": "kosgeb-05",
-   "lang": "tr",
-   "stem": "Hangisi müşteriyi anlama yönünde en önemli beş temel sorudan biri değildir?",
-   "options": [
-    "Ne zaman satın alıyorlar, ne zaman kullanıyorlar?",
-    "Kim satın alıyor, kim kullanıyor?",
-    "Nereden ve nasıl satın alıyorlar?",
-    "Seçim kriterleri neler?",
-    "Başka neler alıyorlar?"
-   ],
-   "answer": 4,
-   "why": "Temel sorular, sunduğunuz türden ürünün satın alınması ve kullanımıyla ilgilidir: kim, ne zaman, nereden ve nasıl, hangi kriterlerle. Müşterinin başka neler aldığı bunlardan biri değildir.",
-   "ref": "Kitap s. 121, Kendimizi Sınayalım S9",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q066",
-   "topic": "kosgeb-05",
-   "lang": "tr",
-   "stem": "Endüstri analizinde hangisi beş önemli analiz unsurundan biri değildir?",
-   "options": [
-    "Tedarikçiler",
-    "Çalışanlar",
-    "Rakipler",
-    "Müşteriler",
-    "Dağıtım kanalı elemanları"
-   ],
-   "answer": 1,
-   "why": "Endüstri analizi firmanın çevresindeki aktörlere bakar: tedarikçiler, rakipler, müşteriler ve dağıtım kanalı elemanları gibi. Çalışanlar firmanın kendi içindedir, yani iç analizin konusudur.",
-   "ref": "Kitap s. 120, Kendimizi Sınayalım S4; LMS Bölüm 5 S6",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q067",
    "topic": "kosgeb-06",
    "lang": "tr",
@@ -1765,25 +1511,6 @@
    "sources": [
     "derleme",
     "deneme 1"
-   ]
-  },
-  {
-   "id": "q068",
-   "topic": "kosgeb-06",
-   "lang": "tr",
-   "stem": "Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?",
-   "options": [
-    "maddi varlıklarla taahhüt yerine getirilebilir",
-    "taahhüt edilenin ödenmemesi çıkma nedeni olabilir",
-    "sermayenin tamamının taahhüt edilmesi gerekir",
-    "taahütle sorumluluk sona erer",
-    "sorumluluk miktarı taahhüt edilen miktarkadardır"
-   ],
-   "answer": 2,
-   "why": "Cevap anahtarına göre \"sermayenin tamamının taahhüt edilmesi gerekir\" anlamı, sermaye taahhüdünden çıkarılamaz. Taahhüt, belirli bir tutarı koyma sözüdür ve sorumluluk bu tutarla ilişkilendirilir.",
-   "ref": "Kitap s. 138, Kendimizi Sınayalım S8",
-   "sources": [
-    "derleme"
    ]
   },
   {
@@ -1910,44 +1637,6 @@
    ]
   },
   {
-   "id": "q075",
-   "topic": "kosgeb-07",
-   "lang": "tr",
-   "stem": "Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zamanında ödeme sorumluluğu aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?",
-   "options": [
-    "Adil olma",
-    "Dürüstlük",
-    "Sorumluluk bilinci",
-    "Kaynakları etkin kullanma",
-    "Güvenilirlik"
-   ],
-   "answer": 0,
-   "why": "İnsanlara emeğinin karşılığını zamanında vermek hakkaniyetle, yani adil olmakla ilgilidir. Soruda geçen \"sorumluluk\" kelimesi yüzünden \"Sorumluluk bilinci\" şıkkı kolayca karıştırılır.",
-   "ref": "Kitap s. 153, Kendimizi Sınayalım S8",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q076",
-   "topic": "kosgeb-07",
-   "lang": "tr",
-   "stem": "Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim, tedarik pazarlama ve satış sonrası hizmetleri hangi sorumluluk alanı içerisinde yer almaktadır?",
-   "options": [
-    "Sosyal sorumluluklar",
-    "Yasal sorumluluklar",
-    "Ahlaki sorumluluklar",
-    "Örnek olma sorumluluğu",
-    "Bireysel sorumluluklar"
-   ],
-   "answer": 4,
-   "why": "Bunlar girişimin kendi iş konusu için yürüttüğü görevlerdir, bu yüzden bireysel sorumluluk sayılır. Sosyal sorumluluk toplumun geneline, yasal sorumluluk ise yasalara uymaya ilişkindir.",
-   "ref": "Kitap s. 152, Kendimizi Sınayalım S3",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q077",
    "topic": "kosgeb-08",
    "lang": "tr",
@@ -1990,44 +1679,6 @@
    ]
   },
   {
-   "id": "q079",
-   "topic": "kosgeb-08",
-   "lang": "tr",
-   "stem": "İşletmenin sadece pazarın bir bölümüne yönelerek orada üstünlüğü ele geçirmeye yönelmesi hangi hedef pazar stratejisini ifade etmektedir?",
-   "options": [
-    "Makro pazarlama",
-    "Farklılaştırılmış pazarlama",
-    "Farklılaştırılmamış pazarlama",
-    "Mikro pazarlama",
-    "Yoğunlaştırılmış pazarlama"
-   ],
-   "answer": 4,
-   "why": "Tüm gücü pazarın tek bir bölümüne verip orada üstün olmaya çalışmak yoğunlaştırılmış pazarlamadır. Farklılaştırılmış pazarlama birkaç bölüme ayrı tekliflerle, farklılaştırılmamış pazarlama ise tüm pazara tek teklifle gider.",
-   "ref": "Kitap s. 186, Kendimizi Sınayalım S7; LMS Bölüm 8 S10",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q080",
-   "topic": "kosgeb-08",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildir?",
-   "options": [
-    "Rakip markaların müşterilerini ikna etme",
-    "Tekrarlı satış yaparak marka bağlılığı yaratma",
-    "Stokları arttırma",
-    "Müşteri tatminini artırma",
-    "Mevsimlik satış dengesizliklerini giderme"
-   ],
-   "answer": 2,
-   "why": "Satış geliştirme daha çok ve daha hızlı satmayı amaçlar, yani stokları arttırmaz, eritir. Diğer seçenekler satış geliştirmenin gerçek avantajlarıdır.",
-   "ref": "Kitap s. 186, Kendimizi Sınayalım S10",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q081",
    "topic": "kosgeb-09",
    "lang": "tr",
@@ -2046,63 +1697,6 @@
     "derleme",
     "deneme 2",
     "deneme 13"
-   ]
-  },
-  {
-   "id": "q082",
-   "topic": "kosgeb-09",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi girişimcinin sosyal ağlarda etkili bir çevre oluşturmasıyla ilgili doğru değildir?",
-   "options": [
-    "Farklı sosyal ağlarda nasıl bir duruş sergileyeceğine karar verir.",
-    "Girişimiyle ilgili güzel gelişmeleri dönemsel paylaşır.",
-    "Yazım hatalarına dikkat ederek profilini hazırlar.",
-    "Profilinde resmi olmasa da olur.",
-    "Hiçbir zaman sosyal ağlardaki kaba tartışmalara dahil olmaz."
-   ],
-   "answer": 3,
-   "why": "Profil fotoğrafı, girişimcinin tanınmasını ve güven vermesini sağlar; bu yüzden eksik olmamalıdır. Diğer seçeneklerin hepsi doğru uygulamalardır.",
-   "ref": "Kitap s. 217, Kendimizi Sınayalım S8",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q083",
-   "topic": "kosgeb-09",
-   "lang": "tr",
-   "stem": "I- Tanınmak\nII- Zaman kazanmak\nIII- Kaliteli hayata sahip olmak\nIV- Bayramlaşmak\nV- Hemen para kazanmak\nYukarıdakilerden hangisi networking’in öncelikli faydaları arasında sayılabilir?",
-   "options": [
-    "I, II ve III",
-    "Hepsi",
-    "IV ve V",
-    "I ve III",
-    "I, II ve V"
-   ],
-   "answer": 0,
-   "why": "Networking zamanla tanınma, zaman kazanma ve daha kaliteli bir hayat sağlar. Hemen para kazanmak ve bayramlaşmak öncelikli faydaları değildir.",
-   "ref": "Kitap s. 216, Kendimizi Sınayalım S3; LMS Bölüm 9 S9",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q084",
-   "topic": "kosgeb-09",
-   "lang": "tr",
-   "stem": "“Paydaşların hepsi önemlidir. Ancak bir tanesi, girişimin geleceğini daha çok etkiler.” Bu paydaş, aşağıdakilerden hangisidir?",
-   "options": [
-    "Ekip",
-    "Aile",
-    "Ortak(lar)",
-    "Finansal Kuruluşlar",
-    "Yatırımcı"
-   ],
-   "answer": 2,
-   "why": "Ortaklar mülkiyeti, kararları ve riski baştan itibaren paylaşır. Bu yüzden ortak seçimi girişimin geleceğini diğer paydaşlardan daha çok etkiler.",
-   "ref": "Kitap s. 217, Kendimizi Sınayalım S10; LMS Bölüm 9 S1",
-   "sources": [
-    "derleme"
    ]
   },
   {
@@ -2206,25 +1800,6 @@
    ]
   },
   {
-   "id": "q090",
-   "topic": "kosgeb-10",
-   "lang": "tr",
-   "stem": "Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.\nDgn işletmesinin ekonomik sipariş miktarı için toplam stok maliyeti aşağıdakilerden hangisidir?",
-   "options": [
-    "6110",
-    "2683",
-    "1341",
-    "6705",
-    "1342"
-   ],
-   "answer": 1,
-   "why": "447 birimde sipariş maliyeti 3000 ÷ 447 × 200 ≈ 1.342, bulundurma maliyeti 447 ÷ 2 × 6 ≈ 1.342 TL'dir. Toplam yaklaşık 2.683 TL'dir; 1.342 yalnızca iki kalemden biridir.",
-   "ref": "Kitap metni s. 228; LMS Bölüm 10 S2",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q091",
    "topic": "kosgeb-10",
    "lang": "tr",
@@ -2264,25 +1839,6 @@
    "sources": [
     "derleme",
     "deneme 8"
-   ]
-  },
-  {
-   "id": "q093",
-   "topic": "kosgeb-10",
-   "lang": "tr",
-   "stem": "Bütçelerin oluşturulmasında başlangıç noktası aşağıdakilerden hangisidir?",
-   "options": [
-    "yatırım bütçelerinin hazırlanması",
-    "nakit bütçelerinin hazırlanması",
-    "satışların maliyeti bütçelerinin hazırlanması",
-    "gider bütçelerinin hazırlanması",
-    "satış bütçelerinin hazırlanması"
-   ],
-   "answer": 4,
-   "why": "Bütçeleme satış bütçesiyle başlar, çünkü ne kadar üretileceğini veya satın alınacağını beklenen satışlar belirler. Satışların maliyeti, gider ve nakit bütçeleri bunun üzerine kurulur.",
-   "ref": "Kitap s. 237, Kendimizi Sınayalım S5",
-   "sources": [
-    "derleme"
    ]
   },
   {
@@ -2326,63 +1882,6 @@
    ]
   },
   {
-   "id": "q096",
-   "topic": "kosgeb-11",
-   "lang": "tr",
-   "stem": "Kısa vadeli krediler daha çok hangi amaçla kullanılmalıdır?",
-   "options": [
-    "Yatırımları finanse etmek",
-    "İşletme sermayesini finanse etmek",
-    "Borçları çevirmek",
-    "Ortaklara para aktarmak",
-    "Duran varlık yatırımlarını finanse etmek"
-   ],
-   "answer": 1,
-   "why": "Kısa vadeli kredi, stok ve alacak gibi kısa vadeli ihtiyaçları, yani işletme sermayesini finanse etmelidir. Uzun ömürlü varlıklar uzun vadeli kaynakla finanse edilmelidir.",
-   "ref": "Kitap s. 269, Kendimizi Sınayalım S6",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q097",
-   "topic": "kosgeb-11",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi özsermaye ile finansman çeşitlerindendir?",
-   "options": [
-    "Forfaiting",
-    "Banka kredisi",
-    "İş meleği",
-    "Finansal kiralama",
-    "Faktoring"
-   ],
-   "answer": 2,
-   "why": "İş meleği, şirketten pay karşılığında para koyar; bu özsermayedir. Banka kredisi, finansal kiralama, faktoring ve forfaiting özsermaye finansmanı değildir.",
-   "ref": "Kitap s. 269, Kendimizi Sınayalım S2",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q098",
-   "topic": "kosgeb-11",
-   "lang": "tr",
-   "stem": "İlgili şirketin, girişimcinin ihtiyaç duyduğu bir makine, techizat veya gayrimenkulü satın alıp kullanımını dönemlik kira ödemeleri karşılığında girişimciye vermesi ve sözleşme dönemi sonunda mülkiyetin sembolik bir bedelle veya bedelsiz olarak girişimciye devredilmesi işlemini ifade eden finansman türü aşağıdakilerden hangisidir?",
-   "options": [
-    "finansal kiralama",
-    "iskonto ettirme",
-    "spontan finansman",
-    "faktoring",
-    "forfaiting"
-   ],
-   "answer": 0,
-   "why": "Kiralama şirketi varlığı satın alır, girişimci kira ödeyerek kullanır ve sözleşme sonunda mülkiyet sembolik bedelle veya bedelsiz ona geçer. Bu, finansal kiralamadır (leasing).",
-   "ref": "Kitap metni s. 262",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q099",
    "topic": "kosgeb-11",
    "lang": "tr",
@@ -2400,44 +1899,6 @@
    "sources": [
     "derleme",
     "deneme 5"
-   ]
-  },
-  {
-   "id": "q100",
-   "topic": "kosgeb-11",
-   "lang": "tr",
-   "stem": "Nakit girişi düzenli olan işletmeler, ne tür banka kredisi kullanmalıdır?",
-   "options": [
-    "Kredili mevduat",
-    "Taksit ödemeli",
-    "Iskonto (iştira)",
-    "Borçlu cari hesap",
-    "Spot kredi"
-   ],
-   "answer": 4,
-   "why": "Cevap anahtarına göre cevap spot kredidir: kısa vadelidir ve genellikle vade sonunda toplu ödenir. Nakit girişi düzenli olan işletme bu tutarı vadesinde hazır edecek şekilde plan yapabilir.",
-   "ref": "Kitap s. 269, Kendimizi Sınayalım S4",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q101",
-   "topic": "kosgeb-11",
-   "lang": "tr",
-   "stem": "Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?",
-   "options": [
-    "İşletme sermayesi",
-    "Kuruluş sermayesi",
-    "Çekirdek sermaye",
-    "Halka arz",
-    "Büyüme"
-   ],
-   "answer": 4,
-   "why": "Risk (girişim) sermayesi ağırlıklı olarak büyümeyi finanse eder: talebi kanıtlanmış ve ölçeklenmek için paraya ihtiyaç duyan firmaları. Çekirdek ve kuruluş sermayesi genellikle daha önce kuruculardan, aileden, hibelerden veya iş meleklerinden gelir; halka arz ise çoğunlukla bir çıkış yoludur.",
-   "ref": "Kitap s. 270, Kendimizi Sınayalım S10; LMS Bölüm 11 S1",
-   "sources": [
-    "derleme"
    ]
   },
   {
@@ -2521,82 +1982,6 @@
    ]
   },
   {
-   "id": "q106",
-   "topic": "kosgeb-12",
-   "lang": "tr",
-   "stem": "I. Yenilik; sürdürülebilir ekonomik büyüme için bir itici güçtür.\nII. Yenilik, rekabet gücünün temel dinamiğidir.\nIII. Yaratıcılık ve yenilik girişimciliğin iki temel dinamiğidir.\nIV. Yeniliğin girişimciye veya işletmeye fayda yaratması yeterlidir\nYenilik ve girişimcilik ile ilgili yukarıda yer alan ifadelerden hangisi veya hangileri doğrudur?",
-   "options": [
-    "III ve IV",
-    "II ve IV",
-    "Yalnız I",
-    "I, II ve III",
-    "I ve II"
-   ],
-   "answer": 3,
-   "why": "I, II ve III doğrudur. IV yanlıştır, çünkü yeniliğin yalnızca girişimciye veya işletmeye değil, müşteriye ve topluma da fayda sağlaması beklenir.",
-   "ref": "Kitap s. 294, Kendimizi Sınayalım S1",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q107",
-   "topic": "kosgeb-12",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi başarılı bir yeniliğin özelliklerinde biri olarak ifade edilemez?",
-   "options": [
-    "Başarılı bir yenilik, strateji temellidir.",
-    "Başarılı bir yenilik, etkili iç ve dış bağlantılar üzerine kurulur.",
-    "Başarılı bir yenilik, ancak onu destekleyen örgütsel bir ortamda meydana gelecektir.",
-    "Başarılı bir yenilik için teknoloji odaklı olmak pazardaki durumu takip etmekten daha önemlidir.",
-    "Başarılı bir yenilik, değişimleri gerçekleştirmeye imkân veren bir mekanizmayı gerektirir."
-   ],
-   "answer": 3,
-   "why": "Başarılı yenilik hem teknolojiyi hem pazarı gözetir. Teknolojiyi pazarı takip etmekten üstün tutmak sık görülen bir başarısızlık nedenidir; bu yüzden bu ifade özellik sayılamaz.",
-   "ref": "Kitap s. 295, Kendimizi Sınayalım S6",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q108",
-   "topic": "kosgeb-12",
-   "lang": "tr",
-   "stem": "“Yeniliğin ortaya çıkması için işletmenin tüm birimlerinin birlikte ve uyumlu bir şekilde çalışması gerekir.” cümlesi ile yeniliğin aşağıdaki özelliklerinden hangisine vurgu yapılmaktadır?",
-   "options": [
-    "Yenilik, bir süreçtir ve süreklidir.",
-    "Yenilik, çevreye adapte olmanın ve çevreyle bütünleşmenin bir aracıdır.",
-    "Yenilik, fonksiyonlar arası bütünleşmenin bir ürünüdür.",
-    "Yenilik, ülkeler ve işletmeler için en önemli rekabet araçlarından biridir.",
-    "Yenilik, bir problem çözme sürecidir."
-   ],
-   "answer": 2,
-   "why": "Tüm birimlerin birlikte ve uyumlu çalışması, fonksiyonlar arası bütünleşme demektir. Cümle rekabeti, çevreyi veya problem çözmeyi vurgulamaz.",
-   "ref": "Kitap s. 294, Kendimizi Sınayalım S2",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q109",
-   "topic": "kosgeb-12",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi yenilikçi bir örgüt kültürü inşa etmek için yapılması gerekenlerden biri değildir?",
-   "options": [
-    "İşletme içinden gelen bilgileri değerlendirmek",
-    "İşletmenin çevresinden gelen bilgileri takip etmek",
-    "Örgüt üyelerinin katılımını sağlamak",
-    "Kapsamlı bir cezalandırma sistemi kurmak",
-    "Değişimi destekleyen bir yönetim anlayışı geliştirmek"
-   ],
-   "answer": 3,
-   "why": "Yenilik, denemekten ve bazen başarısız olmaktan çekinmeyen insanlar ister. Kapsamlı cezalandırma, çalışanların riskten kaçmasına ve hatalarını saklamasına yol açar; bilgi akışı, katılım ve değişime destek ise yeni fikirleri teşvik eder.",
-   "ref": "Kitap s. 295, Kendimizi Sınayalım S7",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q110",
    "topic": "kosgeb-12",
    "lang": "tr",
@@ -2657,25 +2042,6 @@
    ]
   },
   {
-   "id": "q113",
-   "topic": "kosgeb-13",
-   "lang": "tr",
-   "stem": "Aşağıda bazı geleneksel ürün adları ve bunlara ilişkin Coğrafi İşaret tescil başvurusunda bulunan gerçek/tüzel kişiler verilmiştir. Buna göre hangi geleneksel ürün için başvuru, yetkili olmayan gerçek/tüzel kişi tarafından yapılmıştır?",
-   "options": [
-    "Trabzon Kazaziyesi – Trabzon Kuyumcular ve Saatçılar Odası",
-    "Milas Tepsi Böreği – Milas Börekçilik Ltd. Şti.",
-    "Amasya Beji Mermeri – Amasya Sanayi ve Teknoloji İl Müdürlüğü",
-    "Tosya Bıçkısı – Tosya Kaymakamlığı",
-    "Nazilli Kâr Helvası – Nazilli Ticaret Odası"
-   ],
-   "answer": 1,
-   "why": "Coğrafi işaret bir yörenin üreticilerine ortak olarak aittir; başvuruyu üretici grupları, kamu kurumları ve meslek kuruluşları yapar. Tek bir özel şirket, ürünün tek üreticisi olmadıkça başvuramaz.",
-   "ref": "Kitap s. 313, Kendimizi Sınayalım S6; LMS Bölüm 13 S9",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q114",
    "topic": "kosgeb-13",
    "lang": "tr",
@@ -2693,25 +2059,6 @@
    "sources": [
     "derleme",
     "deneme 12"
-   ]
-  },
-  {
-   "id": "q115",
-   "topic": "kosgeb-13",
-   "lang": "tr",
-   "stem": "Telif Hakları’na ilişkin olarak aşağıdaki ifadelerden hangisi yanlıştır?",
-   "options": [
-    "Koruma, eser sahibi yaşadığı sürece geçerlidir.",
-    "Eserin tescil edilmesi ile ortaya çıkar.",
-    "Koruma, eser sahibinin ölümünden itibaren 70 yıl boyunca devam etmektedir.",
-    "Tescil işlemi, isteğe bağlıdır.",
-    "Telif Hakkı başvurusu ile ilgili idari süreçler Kültür ve Turizm Bakanlığı Telif Hakları Genel Müdürlüğü tarafından yürütülür."
-   ],
-   "answer": 1,
-   "why": "Telif hakkı, eser yaratıldığı anda kendiliğinden doğar. Tescil isteğe bağlıdır ve hakkı doğurmaz; bu yüzden yanlış ifade budur.",
-   "ref": "Kitap s. 312, Kendimizi Sınayalım S5",
-   "sources": [
-    "derleme"
    ]
   },
   {
@@ -2733,139 +2080,6 @@
     "derleme",
     "deneme 8",
     "deneme 14"
-   ]
-  },
-  {
-   "id": "q117",
-   "topic": "kosgeb-13",
-   "lang": "tr",
-   "stem": "Türkiye’de Sınai Hakların (Patent, Faydalı Model, Marka, Tasarım, Coğrafi İşaret, Entegre Devre Topoğrafyası) ulusal tescili konusunda yetkili kuruluş aşağıdakilerden hangisidir?",
-   "options": [
-    "Kültür ve Turizm Bakanlığı",
-    "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK)",
-    "Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı (KOSGEB)",
-    "Türk Patent ve Marka Kurumu (TÜRKPATENT)",
-    "İçişleri Bakanlığı"
-   ],
-   "answer": 3,
-   "why": "Türkiye'de sınai hakları TÜRKPATENT tescil eder. Kültür ve Turizm Bakanlığı telif haklarıyla ilgilenir; TÜBİTAK ve KOSGEB ise tescil değil, destek sağlar.",
-   "ref": "Kitap s. 313, Kendimizi Sınayalım S7",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q118",
-   "topic": "kosgeb-13",
-   "lang": "tr",
-   "stem": "Bir buluşun kime ait olduğunu gösteren ve buluş sahibine çeşitli haklar sağlayarak buluşa iktisadi bir değer katan belge aşağıdakilerden hangisidir?",
-   "options": [
-    "Patent",
-    "Coğrafi İşaret",
-    "Tasarım",
-    "Telif",
-    "Marka"
-   ],
-   "answer": 0,
-   "why": "Patent, buluşun kime ait olduğunu gösterir ve sahibine haklar sağlar. Marka işaretleri, tasarım görünümü, telif ise fikir ve sanat eserlerini korur.",
-   "ref": "Kitap s. 312, Kendimizi Sınayalım S1",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q119",
-   "topic": "kosgeb-13",
-   "lang": "tr",
-   "stem": "Tescilli tasarımların koruma süresine ilişkin olarak aşağıdaki ifadelerden hangisi doğrudur?",
-   "options": [
-    "Başvuru tarihinden itibaren 10 yıldır. Sonrasında uzatılamaz.",
-    "Başvuru tarihinden itibaren 30 yıldır. Sonrasında uzatılamaz.",
-    "Başvuru tarihinden itibaren 25 yıldır. Sonrasında uzatılamaz.",
-    "Başvuru tarihinden itibaren 5 yıldır. Bu süre, beşer yıllık dönemler halinde yenilenmek suretiyle 25 yıla kadar uzatılabilir.",
-    "Başvuru tarihinden itibaren 10 yıldır. Bu süre, onar yıllık dönemler halinde yenilenmek suretiyle 30 yıla kadar uzatılabilir."
-   ],
-   "answer": 3,
-   "why": "Türkiye'de tescilli tasarım, başvuru tarihinden itibaren 5 yıl korunur ve beşer yıllık yenilemelerle toplam 25 yıla kadar uzatılabilir. 10 yılda bir yenilenen marka ile karıştırmayın.",
-   "ref": "Kitap s. 313, Kendimizi Sınayalım S10; LMS Bölüm 13 S8",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q120",
-   "topic": "kosgeb-14",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi biçimselleşmenin üstünlükleri arasında yer almaz?",
-   "options": [
-    "Girişimin genelindeki maliyetlerin kontrolünde kolaylık sağlama",
-    "Düşük becerili çalışanları etkili biçimde kontrol edebilme",
-    "Rol ve yetki netliği sağlama",
-    "Yeniliği ve yaratıcılığı teşvik etme",
-    "Koordinasyonu görece düşük maliyetle sağlama"
-   ],
-   "answer": 3,
-   "why": "Biçimselleşme, kurallara ve prosedürlere bağlanmaktır. Kontrol, netlik ve ucuz koordinasyon sağlar; ancak esnekliği azalttığı için yaratıcılığı teşvik etmez, genellikle sınırlar.",
-   "ref": "Kitap s. 334, Kendimizi Sınayalım S2; LMS Bölüm 14 S9",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q121",
-   "topic": "kosgeb-14",
-   "lang": "tr",
-   "stem": "Karar alma sürecinde yeni fikirlere en fazla ihtiyaç duyulan aşama aşağıdakilerden hangisidir?",
-   "options": [
-    "Seçeneklerin belirlenmesi",
-    "Amaç belirleme ya da sorun tanımlama",
-    "Amaç ya da sorunları irdeleme",
-    "Öncelikleri belirleme",
-    "Seçim yapma"
-   ],
-   "answer": 0,
-   "why": "Seçeneklerin belirlenmesi, alternatiflerin üretildiği aşamadır; bu yüzden yeni fikirlere en çok burada ihtiyaç duyulur. Sonraki aşamalar var olan seçenekleri sıralar ve seçer.",
-   "ref": "Kitap s. 334, Kendimizi Sınayalım S5; LMS Bölüm 14 S6",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q122",
-   "topic": "kosgeb-14",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi işlevsel yapının üstünlükleri arasında yer alır?",
-   "options": [
-    "Müşteri ihtiyaçlarını daha iyi karşılama",
-    "Geleceğin yöneticilerini daha iyi yetiştirme",
-    "Hızlı karar alabilme ve esneklik",
-    "Birimlerin kâr temelli hesap verebilme olanağı",
-    "İletişim ve koordinasyon kolaylığı"
-   ],
-   "answer": 4,
-   "why": "İşlevsel yapı benzer işi yapanları bir araya toplar; bu da birim içinde iletişimi ve koordinasyonu kolaylaştırır. Kâr temelli hesap verebilirlik ve müşteriye yakınlık bölümsel yapının üstünlükleridir.",
-   "ref": "Kitap s. 334, Kendimizi Sınayalım S3",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q123",
-   "topic": "kosgeb-14",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi özendirici bir ücret sistemidir?",
-   "options": [
-    "Geleneksel ücret sistemi",
-    "Kritik olay ücret sistemi",
-    "Ölçülmüş iş miktarına göre ücret sistemi",
-    "İkili karşılaştırma ücret sistemi",
-    "Primli ücret sistemi"
-   ],
-   "answer": 4,
-   "why": "Primli sistem yüksek performansa ek ödeme yapar, bu yüzden çalışanı özendirir. Kritik olay ve ikili karşılaştırma ise ücret sistemi değil, performans değerlendirme yöntemleridir.",
-   "ref": "Kitap s. 335, Kendimizi Sınayalım S7",
-   "sources": [
-    "derleme"
    ]
   },
   {
@@ -3031,25 +2245,6 @@
    ]
   },
   {
-   "id": "q132",
-   "topic": "kosgeb-15",
-   "lang": "tr",
-   "stem": "Yeni ve küçük işletmelerin büyümesinde etkili olan girişimcilik yönelimini oluşturan unsurlar hangileridir?",
-   "options": [
-    "İnovasyon, risk alma, proaktif olma",
-    "Risk alma, inovasyon, odaklanma",
-    "İnovasyon, proaktif olma, odaklanma",
-    "İnovasyon, farklılaştırma, proaktif olma",
-    "Proaktif olma, odaklanma, farklılaştırma"
-   ],
-   "answer": 0,
-   "why": "Girişimcilik yönelimi inovasyon, risk alma ve proaktif olmadan oluşur. Odaklanma ve farklılaştırma ise rekabet stratejileridir.",
-   "ref": "Kitap s. 354, Kendimizi Sınayalım S2",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q133",
    "topic": "kosgeb-15",
    "lang": "tr",
@@ -3090,63 +2285,6 @@
    ]
   },
   {
-   "id": "q135",
-   "topic": "kosgeb-15",
-   "lang": "tr",
-   "stem": "Porter'a göre bir sektörde beş unsur, firmalar tarafından dikkate alınmalı ve analiz edilmelidir; aşağıdakilerden hangisi bunlardan biri değildir?",
-   "options": [
-    "ikame malların varlığı ve mevcut işletmeler arasındaki rekabetin yoğunluğudur",
-    "pazara giriş kolaylığı",
-    "tedarikçilerin pazarlık gücü",
-    "işletmenin örgüt yapısı",
-    "müşterilerin pazarlık gücü"
-   ],
-   "answer": 3,
-   "why": "Porter'ın beş gücü mevcut işletmeler arası rekabet, pazara yeni girenler, ikame mallar, tedarikçilerin ve müşterilerin pazarlık gücüdür. Bunlar firmanın çevresindeki sektörü anlatır; örgüt yapısı ise firmanın içindedir.",
-   "ref": "Kitap metni s. 342; LMS Bölüm 15 S9",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q136",
-   "topic": "kosgeb-15",
-   "lang": "tr",
-   "stem": "Farklılaştırma stratejisinin temel amacı aşağıdakilerden hangisidir?",
-   "options": [
-    "maliyet kontrolü ve verimlilik sağlamak",
-    "müşteri sadakati yaratarak satışları arttırmak",
-    "pazarlamaya yoğunluk vermek",
-    "farklılaştırmayı belirli bir bölgeye yaymak",
-    "düşük maliyet sağlamak"
-   ],
-   "answer": 1,
-   "why": "Farklılaştırma, müşterinin benzersiz gördüğü bir şey sunar; böylece müşteri sadık kalır ve satışlar artar. Maliyet kontrolü, verimlilik ve düşük maliyet ise maliyet liderliğinin amaçlarıdır.",
-   "ref": "Kitap metni s. 343",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q137",
-   "topic": "kosgeb-15",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde yaşadığı kriz aşamalarından biri değildir?",
-   "options": [
-    "Kontrol krizi",
-    "Bürokrasi krizi",
-    "Otonomi krizi",
-    "İnovasyon krizi",
-    "Liderlik krizi"
-   ],
-   "answer": 3,
-   "why": "Greiner'in büyüme modelinde işletme sırasıyla liderlik, otonomi, kontrol ve bürokrasi krizlerinden geçer. İnovasyon krizi bunlardan biri değildir.",
-   "ref": "Kitap s. 354, Kendimizi Sınayalım S4",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q138",
    "topic": "kosgeb-16",
    "lang": "tr",
@@ -3163,44 +2301,6 @@
    "ref": "Kitap s. 369, Kendimizi Sınayalım S3",
    "sources": [
     "deneme 3"
-   ]
-  },
-  {
-   "id": "q139",
-   "topic": "kosgeb-16",
-   "lang": "tr",
-   "stem": "Finansal projeksiyonlar için elde edilebilecek en kolay bilgi aşağıdakilerden hangisidir?",
-   "options": [
-    "Makina-teçhizat ihtiyacı",
-    "Birim maliyetler",
-    "Kârlılık oranları",
-    "Başvuru masrafları",
-    "Satış tahminleri"
-   ],
-   "answer": 3,
-   "why": "Başvuru masrafları bellidir ve ilan edilir, yani doğrudan öğrenilebilir. Satışlar, birim maliyetler ve kârlılık ise tahmin gerektirir.",
-   "ref": "Kitap s. 371, Kendimizi Sınayalım S10; LMS Bölüm 16 S3",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q140",
-   "topic": "kosgeb-16",
-   "lang": "tr",
-   "stem": "İş Planının hangi bölümü en önemsiz bölümdür?",
-   "options": [
-    "Finansal Plan",
-    "Girişim Ekibi",
-    "Uygulama Unsurları",
-    "Hiçbiri. Bütün bölümler yerine göre önem içerebilir.",
-    "İş Fikri ve Fırsatlar"
-   ],
-   "answer": 3,
-   "why": "İş planında baştan önemsiz sayılabilecek bir bölüm yoktur. Hangisinin öne çıkacağı girişime ve okuyana göre değişir: yatırımcı önce ekibe, banka önce finansal plana bakabilir.",
-   "ref": "Kitap s. 370, Kendimizi Sınayalım S9",
-   "sources": [
-    "derleme"
    ]
   },
   {
@@ -3663,405 +2763,6 @@
    ]
   },
   {
-   "id": "q165",
-   "topic": "kosgeb-01",
-   "lang": "tr",
-   "stem": "Bir ürün/hizmet üretmek için gerek duyduğu kaynakları en yüksek değeri yaratacak şekilde bir araya getirerek değer yaratan kişiye ne ad verilir?",
-   "options": [
-    "Yönetici",
-    "Lider",
-    "Girişimci",
-    "Çalışan",
-    "Tedarikçi"
-   ],
-   "answer": 2,
-   "why": "Girişimci, kaynakları en yüksek değeri yaratacak şekilde bir araya getiren kişidir.",
-   "ref": "Kitap s. 44, Kendimizi Sınayalım S1",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q166",
-   "topic": "kosgeb-01",
-   "lang": "tr",
-   "stem": "I. Kâr elde etme\nII. Sosyal fayda yaratmak\nIII. Büyüme\nIV. Hayatta kalma\nV. Vergi vermek\nYukarıdakilerden hangisi ticari amaçla kurulan girişimlerin içsel amaçları arasında yer almaz?",
-   "options": [
-    "I - V",
-    "II - IV",
-    "I - III",
-    "II - V",
-    "III - IV"
-   ],
-   "answer": 3,
-   "why": "Ticari girişimin içsel amaçları kâr, büyüme ve hayatta kalmadır. Sosyal fayda ticari olmayan işletmelerin amacıdır, vergi ise devletin beklentisidir.",
-   "ref": "Kitap s. 44, Kendimizi Sınayalım S2",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q167",
-   "topic": "kosgeb-01",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi girişimcilik ile ilgili doğru bilinen yanlışlardan biri değildir?",
-   "options": [
-    "İş fikri çok karmaşık ise başarı garantidir",
-    "Başarısız girişimciye güvenilmez",
-    "Girişimciler risk almayı sever",
-    "Ne kadar kıymetli olursa olsun tek başına iş fikrinin herhangi bir değeri yoktur",
-    "Girişimcilik parası olanların işidir"
-   ],
-   "answer": 3,
-   "why": "Diğer şıklar girişimcilik efsanesidir. İş fikrinin tek başına değer taşımadığı ise kitabın bu efsanelere verdiği doğru cevaplardan biridir.",
-   "ref": "Kitap s. 46, Kendimizi Sınayalım S10",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q168",
-   "topic": "kosgeb-02",
-   "lang": "tr",
-   "stem": "Fırsat hangisiyle ilgilidir?",
-   "options": [
-    "Uygun şartların oluşması",
-    "Fikir bulma",
-    "Problem bulma",
-    "Yetiştirecek tohum bulma",
-    "Tohum ekecek aletleri bulma"
-   ],
-   "answer": 0,
-   "why": "Fırsat, pazar, ortam, zaman ve finans gibi koşulların uygun hale gelmesidir.",
-   "ref": "Kitap s. 58, Kendimizi Sınayalım S1",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q169",
-   "topic": "kosgeb-02",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi yanlıştır?",
-   "options": [
-    "Dünyada çözülmeyi bekleyen binlerce problem var.",
-    "Bulunacak her türlü icat bulundu",
-    "Fikir uygun ortamda büyür.",
-    "Problem çözmek girişimcinin önceliğidir.",
-    "Probleme çözüm üretmek girişimciliğin sadece ilk adımıdır."
-   ],
-   "answer": 1,
-   "why": "Dünyada çözülmeyi bekleyen binlerce problem vardır, yani her icadın bulunduğu doğru değildir.",
-   "ref": "Kitap s. 58, Kendimizi Sınayalım S2",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q170",
-   "topic": "kosgeb-02",
-   "lang": "tr",
-   "stem": "Müşteri keşfi sırasında aşağıdakilerden hangisi asla sorulmaz?",
-   "options": [
-    "Köpeğinizle yaşamanın ne gibi sıkıntıları var?",
-    "Köpeğiniz olması nasıl bir duygu?",
-    "Köpeğiniz kötü kokuyorsa ne yapıyorsunuz?",
-    "Köpeğinizin kötü kokmaması için şampuan çıkardık, alır mıydınız?",
-    "Köpeğiniz tüy döküyor mu?"
-   ],
-   "answer": 3,
-   "why": "Müşteri keşfinde amaç müşterinin sorununu anlamaktır. Bu soru ise ürünü doğrudan satmaya çalışır.",
-   "ref": "Kitap s. 59, Kendimizi Sınayalım S3",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q171",
-   "topic": "kosgeb-02",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi girişimci için bir fırsat olabilir?",
-   "options": [
-    "Güneş enerjisi cihaz maliyetlerinin düşmesi",
-    "İyi bir fikir bulmak",
-    "İyi bir ihtiyaç görmek",
-    "İyi bir ortak bulmak",
-    "İyi bir girişim adı bulmak"
-   ],
-   "answer": 0,
-   "why": "Fırsat, dış koşulların uygun hale gelmesidir; maliyetlerin düşmesi buna örnektir. Fikir, ortak veya isim bulmak fırsat değildir.",
-   "ref": "Kitap s. 59, Kendimizi Sınayalım S8",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q172",
-   "topic": "kosgeb-03",
-   "lang": "tr",
-   "stem": "\"Müşteriler, bir ürünü satın almazlar, ancak o ürünün sağladığı faydayı satın alırlar.\" Değer yaratmanın ve pazarlama bakışının temelini oluşturan bu görüşün eksikliğine ne isim verilir?",
-   "options": [
-    "Ürün geliştirme",
-    "Pazarlama körlüğü",
-    "Ürün körlüğü",
-    "Müşteri değeri",
-    "Üretim körlüğü"
-   ],
-   "answer": 1,
-   "why": "Müşterinin aradığı faydayı değil yalnızca ürünü görmeye pazarlama körlüğü (pazarlama miyopluğu) denir.",
-   "ref": "Kitap s. 82, Kendimizi Sınayalım S4",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q173",
-   "topic": "kosgeb-03",
-   "lang": "tr",
-   "stem": "Henüz hayata geçmemiş bir iş fikri için pazar tiplerinden hangisinin ilk olarak hedeflenmesi gerekir?",
-   "options": [
-    "Toplam mevcut pazar",
-    "Erişilebilir mevcut pazar",
-    "İlk hedef pazar",
-    "Yeni pazar",
-    "Yeniden incelenmiş pazar"
-   ],
-   "answer": 2,
-   "why": "Yeni bir iş fikrinde önce ulaşılacak ilk müşteri grubu, yani ilk hedef pazar seçilir.",
-   "ref": "Kitap s. 82, Kendimizi Sınayalım S7",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q174",
-   "topic": "kosgeb-03",
-   "lang": "tr",
-   "stem": "Çoğunluk müşterileri ilk müşterilerden ayıran en önemli fark hangisidir?",
-   "options": [
-    "Sürüyü takip etmeleri",
-    "Yenilikçi olmaları",
-    "Sürünün önünde gitmeleri",
-    "Sadece gerekli olduğunda hareket etmeleri",
-    "Kuşkucu olmaları"
-   ],
-   "answer": 0,
-   "why": "Çoğunluk müşteriler başkalarının kullandığını görmek ve referans almak ister, yani sürüyü takip eder.",
-   "ref": "Kitap s. 82, Kendimizi Sınayalım S8",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q175",
-   "topic": "kosgeb-03",
-   "lang": "tr",
-   "stem": "Gelecek trendlerinin zamana göre talebi nasıl değişir?",
-   "options": [
-    "Bir anda talep artar sonra birden düşer",
-    "Talep hızlı artar, yavaş düşer",
-    "Talep önce hiç yoktur, sonra biraz olur ve orada kalır",
-    "Talep yavaş yavaş ve zamana yayılarak artar",
-    "Talep yavaş artar, hızlı düşer"
-   ],
-   "answer": 3,
-   "why": "Trendlerde talep zamana yayılarak artar. Birden yükselip düşen talep hevestir.",
-   "ref": "Kitap s. 83, Kendimizi Sınayalım S10",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q176",
-   "topic": "kosgeb-04",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi Kanvas İş Modelinin yapıtaşlarından değildir?",
-   "options": [
-    "Müşteri Kesitleri",
-    "Müşteri Kârlılığı",
-    "Müşteri İlişkileri",
-    "Değer Önerileri",
-    "Kanallar"
-   ],
-   "answer": 1,
-   "why": "Kanvasın 9 yapı taşı arasında müşteri kârlılığı yoktur; müşteri kesitleri, müşteri ilişkileri, değer önerileri ve kanallar vardır.",
-   "ref": "Kitap s. 98, Kendimizi Sınayalım S1",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q177",
-   "topic": "kosgeb-04",
-   "lang": "tr",
-   "stem": "Satın alma süreci, özellikle kurumsal müşterilerde oldukça karmaşıktır. Aşağıdakilerden hangisi bu süreçte rastlanan rollerden değildir?",
-   "options": [
-    "Güç simsarları",
-    "Son kullanıcılar",
-    "Karar vericiler",
-    "Etkileyenler",
-    "Faturayı ödeyenler"
-   ],
-   "answer": 0,
-   "why": "Satın alma sürecindeki roller etkileyenler, tavsiye verenler, faturayı ödeyenler, karar vericiler ve son kullanıcılardır.",
-   "ref": "Kitap s. 99, Kendimizi Sınayalım S5",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q178",
-   "topic": "kosgeb-04",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi iş modelleri kullanmanın faydalarından değildir?",
-   "options": [
-    "Havada uçuşan iş fikirlerinin kağıda dökülmesini sağlamak.",
-    "İş fikirlerinin önemli noktalar atlanmadan detaylandırılması.",
-    "Uzun vadeli, kapsamlı ve detaylı bir plan hazırlanması.",
-    "İş fikrinin başarılı olabilmesi için gerekli olan varsayımların belirlenmesi.",
-    "İş fikrinin ne tür alternatifleri olabileceğini görebilmek."
-   ],
-   "answer": 2,
-   "why": "Uzun vadeli ve detaylı plan hazırlamak iş planının işidir. İş modeli fikri kısa ve bütün olarak gösterir.",
-   "ref": "Kitap s. 99, Kendimizi Sınayalım S6",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q179",
-   "topic": "kosgeb-04",
-   "lang": "tr",
-   "stem": "Kullanıcılara temel bir ürünü karşılıksız olarak vererek daha özellikli bir ürüne bazı müşterileri yönlendirmek ve oradan para kazanmak.\nAşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?",
-   "options": [
-    "Bedelsiz ve Primli",
-    "Hizmet Olarak Yazılım (SaaS)",
-    "Reklam Destekli",
-    "Pazar yeri",
-    "Yem ve Olta"
-   ],
-   "answer": 0,
-   "why": "Temel ürünü bedava verip özellikli sürümden para kazanmak bedelsiz ve primli (freemium) modeldir.",
-   "ref": "Kitap s. 100, Kendimizi Sınayalım S10",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q180",
-   "topic": "kosgeb-05",
-   "lang": "tr",
-   "stem": "Ekonomik koşulların iş girişimlerinin başarısı üzerindeki etkisi aşağıdaki hangi süreçlerle ilgilidir?",
-   "options": [
-    "Hammadde maliyetleri",
-    "Talep miktarı",
-    "Müşterilerde fiyat duyarlılığı",
-    "Kredi ve benzer kaynaklara ulaşımda kısıtlar",
-    "Hepsi"
-   ],
-   "answer": 4,
-   "why": "Ekonomik koşullar hem maliyetleri hem talebi ve fiyat duyarlılığını hem de krediye erişimi etkiler.",
-   "ref": "Kitap s. 119, Kendimizi Sınayalım S1",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q181",
-   "topic": "kosgeb-05",
-   "lang": "tr",
-   "stem": "Girişimciler için en az güvenilir veri kaynağı hangisi olacaktır?",
-   "options": [
-    "Özgün pazar araştırmaları.",
-    "Bankaların sektör raporları.",
-    "Sektör aktörleriyle yapılan görüşmeler.",
-    "Diğer firmaların yaptırdıkları pazar araştırmaları.",
-    "Müşterilerle yapılan görüşmeler."
-   ],
-   "answer": 3,
-   "why": "Başka firmaların araştırmaları kendi pazarları ve amaçları için yapılmıştır. Girişimin özgün pazarını en az yansıtan kaynak budur.",
-   "ref": "Kitap s. 120, Kendimizi Sınayalım S7",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q182",
-   "topic": "kosgeb-05",
-   "lang": "tr",
-   "stem": "Hangisi güvenilir talep tahmini için yanlış bir yaklaşımdır?",
-   "options": [
-    "Toplam müşteri sayısı tespit edilmelidir.",
-    "Geçmiş talep verileri hiçbir şekilde dikkate alınmamalıdır.",
-    "Benzer ürünlerin talepleri dikkate alınabilir.",
-    "İstatistiksel tahmin yöntemlerine başvurulabilir.",
-    "Sektör uzmanlarının görüşlerine başvurulabilir."
-   ],
-   "answer": 1,
-   "why": "Geçmiş talep verileri tahminde kullanılır; tamamen yok saymak yanlıştır.",
-   "ref": "Kitap s. 120, Kendimizi Sınayalım S8",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q183",
-   "topic": "kosgeb-06",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi girişimci değildir?",
-   "options": [
-    "Esnaf",
-    "Sanatkar",
-    "Tacir",
-    "Tüccar",
-    "Memur"
-   ],
-   "answer": 4,
-   "why": "Esnaf, sanatkâr, tacir ve tüccar kendi adına iş yapar. Memur ise kamu görevlisidir.",
-   "ref": "Kitap s. 137, Kendimizi Sınayalım S1",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q184",
-   "topic": "kosgeb-06",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi sermaye olarak konulamaz?",
-   "options": [
-    "Marka",
-    "Para",
-    "Kişisel itibar",
-    "Araba",
-    "El arabası"
-   ],
-   "answer": 2,
-   "why": "Sermaye olarak konulacak değer devredilebilir ve parayla ölçülebilir olmalıdır. Kişisel itibar böyle değildir; kanun ticari itibarı sayar.",
-   "ref": "Kitap s. 137, Kendimizi Sınayalım S3",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q185",
-   "topic": "kosgeb-06",
-   "lang": "tr",
-   "stem": "Tüzel kişilik hangi anda kazanılır?",
-   "options": [
-    "Şirket sözleşmesi imzalandığında",
-    "Sözleşmedeki imzaların noterde tasdik edildiği anda",
-    "Ticaret Müdürlüğüne tescil edildiği anda",
-    "Türkiye Ticaret Sicili Gazetesinde ilan edildiği anda",
-    "Hiçbiri"
-   ],
-   "answer": 2,
-   "why": "Tüzel kişilik ticaret siciline tescille kazanılır. İmza, noter tasdiki veya ilan bu sonucu doğurmaz.",
-   "ref": "Kitap s. 137, Kendimizi Sınayalım S6",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
    "id": "q186",
    "topic": "kosgeb-07",
    "lang": "tr",
@@ -4082,101 +2783,6 @@
    ]
   },
   {
-   "id": "q187",
-   "topic": "kosgeb-07",
-   "lang": "tr",
-   "stem": "Her türlü girdi özelliği olan hammadde, mamul, yarı mamul, insan kaynağı ve zamanın verimli kullanılması aşağıdaki etik ilkelerden hangisinin kapsamındadır?",
-   "options": [
-    "Adil olma",
-    "Güvenilirlik",
-    "Sorumluluk bilinci",
-    "Kaynakları etkin kullanma",
-    "Dürüstlük"
-   ],
-   "answer": 3,
-   "why": "Hammadde, insan kaynağı ve zaman gibi girdileri verimli kullanmak, kaynakları etkin kullanma ilkesidir.",
-   "ref": "Kitap s. 153, Kendimizi Sınayalım S9",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q188",
-   "topic": "kosgeb-07",
-   "lang": "tr",
-   "stem": "Etik öğrenmenin bir parçası olan, işletme içi ve dışına yönelik her türlü ilişkiye yol göstermesi beklenen rehbere ne ad verilir?",
-   "options": [
-    "Örgüt kültürü",
-    "Sosyal sorumluluk",
-    "Ahlaki bilinç",
-    "İşletme kuralları",
-    "Etik rehber"
-   ],
-   "answer": 4,
-   "why": "Etik rehber, işletmenin etik değerlerinin yazılı hale getirilmiş biçimidir ve iç ve dış ilişkilere yol gösterir.",
-   "ref": "Kitap s. 153, Kendimizi Sınayalım S10",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q189",
-   "topic": "kosgeb-08",
-   "lang": "tr",
-   "stem": "Bir ürünü kullanan veya tüketen kişi ……, satın alma kararını veren kişi ……., satın alma gücü ile desteklediği isteği ise …… olarak ifade edilir. Boşluklara sırasıyla hangi kavramlar gelmelidir?",
-   "options": [
-    "Tüketici - Girişimci - İhtiyaç",
-    "Tüketici - Müşteri - Talep",
-    "Müşteri - Tüketici - Talep",
-    "Tüketici – Girişimci - Tatmin",
-    "Müşteri – Tüketici - İhtiyaç"
-   ],
-   "answer": 1,
-   "why": "Tüketici ürünü kullanır, müşteri satın alma kararını verir, talep ise satın alma gücüyle desteklenen istektir.",
-   "ref": "Kitap s. 185, Kendimizi Sınayalım S1",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q190",
-   "topic": "kosgeb-08",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi işletmeyi etkileyen dış çevre faktörlerinden biri değildir?",
-   "options": [
-    "Ürün faktörü",
-    "Ekonomik faktörler",
-    "Teknolojik faktörler",
-    "Sosyal faktörler",
-    "Politik faktörler"
-   ],
-   "answer": 0,
-   "why": "Dış çevre politik, ekonomik, sosyal ve teknolojik faktörlerden oluşur (PEST). Ürün işletmenin kendi kararıdır.",
-   "ref": "Kitap s. 185, Kendimizi Sınayalım S3",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q191",
-   "topic": "kosgeb-08",
-   "lang": "tr",
-   "stem": "Tüketicilerin sosyal sınıf, yaşam tarzı veya kişilik yapılarına göre gruplandırıldığı pazar bölümlendirmesi aşağıdakilerden hangisidir?",
-   "options": [
-    "Davranışsal bölümlendirme",
-    "Durumsal bölümlendirme",
-    "Demografik bölümlendirme",
-    "Psikografik bölümlendirme",
-    "Coğrafik bölümlendirme"
-   ],
-   "answer": 3,
-   "why": "Sosyal sınıf, yaşam tarzı ve kişilik psikografik bölümlendirmenin değişkenleridir.",
-   "ref": "Kitap s. 186, Kendimizi Sınayalım S6",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
    "id": "q192",
    "topic": "kosgeb-09",
    "lang": "tr",
@@ -4193,443 +2799,6 @@
    "ref": "Kitap s. 216, Kendimizi Sınayalım S1",
    "sources": [
     "deneme 14",
-    "kitap"
-   ]
-  },
-  {
-   "id": "q193",
-   "topic": "kosgeb-09",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi networking değildir?",
-   "options": [
-    "Bilgi paylaşmaktır.",
-    "Etkinliklere katılmaktır.",
-    "İnsan kullanmaktır.",
-    "Sohbet etmektir.",
-    "Güncel kalmaktır."
-   ],
-   "answer": 2,
-   "why": "Networking karşılıklı güvene dayanır, insan kullanmak değildir. Diğer şıklar networking eylemleridir.",
-   "ref": "Kitap s. 216, Kendimizi Sınayalım S2",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q194",
-   "topic": "kosgeb-09",
-   "lang": "tr",
-   "stem": "Girişimci hedeflerini aşağıdaki hangi kriterlerle belirlemelidir?",
-   "options": [
-    "Zaman",
-    "Satış miktarı",
-    "Kazanç",
-    "Çevre",
-    "Hepsi"
-   ],
-   "answer": 4,
-   "why": "Hedefler zaman, satış miktarı ve kazanç yanında çevre boyutuyla da belirlenir.",
-   "ref": "Kitap s. 216, Kendimizi Sınayalım S4",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q195",
-   "topic": "kosgeb-09",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi girişimcinin bir buluşma öncesi networking hazırlığında önemlidir?",
-   "options": [
-    "Tanışma ve asansör cümlesini önceden çalışması gerekir.",
-    "Sohbetini destekleyen soru bankasını incelemelidir.",
-    "Katılacağı ortama göre giyimini planlamalıdır.",
-    "Geç kalkmamak ve girişimini anlatmak için ne kadar süre verildiğini öğrenmesi yani zamanlamayı iyi planlaması gerekir.",
-    "Hepsi"
-   ],
-   "answer": 4,
-   "why": "Asansör cümlesi, soru bankası, giyim ve zamanlama buluşma öncesi hazırlığın parçalarıdır.",
-   "ref": "Kitap s. 217, Kendimizi Sınayalım S6",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q196",
-   "topic": "kosgeb-09",
-   "lang": "tr",
-   "stem": "Paydaş yönetim stratejisine göre girişimcinin çevresinde kaç networking halkası vardır?",
-   "options": [
-    "1",
-    "3",
-    "5",
-    "8",
-    "12"
-   ],
-   "answer": 1,
-   "why": "Girişimcinin çevresinde birinci, ikinci ve üçüncü olmak üzere 3 halka vardır.",
-   "ref": "Kitap s. 217, Kendimizi Sınayalım S9",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q197",
-   "topic": "kosgeb-10",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi işletmelerin günlük işletme faaliyetlerini yürütebilmeleri için gerekli olan nakit ve nakit benzeri varlıklar ile bir yıl içerisinde nakde dönüştürülebilecek varlıkların tümünü ifade etmektedir?",
-   "options": [
-    "Sabit Sermaye",
-    "Değişken Sermaye",
-    "İşletme Sermayesi",
-    "Yarı Değişken Sermaye",
-    "Yarı Sabit Sermaye"
-   ],
-   "answer": 2,
-   "why": "Günlük faaliyetler için gereken nakit ile bir yıl içinde nakde dönecek varlıkların tümü işletme sermayesidir.",
-   "ref": "Kitap s. 236, Kendimizi Sınayalım S2",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q198",
-   "topic": "kosgeb-10",
-   "lang": "tr",
-   "stem": "Muhasebenin temel eşitliği aşağıdakilerden hangisidir?",
-   "options": [
-    "Dönen Varlıklar = Borçlar",
-    "Duran Varlıklar+Borçlar = Özkaynaklar",
-    "Dönen Varlıklar + Duran Varlıklar = Özkaynaklar",
-    "Dönen Varlıklar + Duran Varlıklar = Kısa ve Uzun Vadeli Yabancı Kaynaklar + Özkaynaklar",
-    "Dönen Varlıklar + Duran Varlıklar =Kısa ve Uzun Vadeli Yabancı Kaynaklar"
-   ],
-   "answer": 3,
-   "why": "Bilançoda aktif pasife eşittir: varlıkların toplamı, yabancı kaynaklar ile özkaynakların toplamını verir.",
-   "ref": "Kitap s. 236, Kendimizi Sınayalım S3",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q199",
-   "topic": "kosgeb-10",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi birbirini izleyen iki dönem arasındaki nakit ve nakit benzerlerinin tutarlarındaki değişimi açıklamayı amaçlayan bir finansal tablodur?",
-   "options": [
-    "Bilanço",
-    "Gelir Tablosu",
-    "Nakit Akış Tablosu",
-    "Özkaynak Değişim Tablosu",
-    "Dipnotlar"
-   ],
-   "answer": 2,
-   "why": "İki dönem arasındaki nakit ve nakit benzeri değişimini nakit akış tablosu açıklar.",
-   "ref": "Kitap s. 237, Kendimizi Sınayalım S6",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q200",
-   "topic": "kosgeb-11",
-   "lang": "tr",
-   "stem": "Ticari borçlar, ne tür bir finansman kaynağıdır?",
-   "options": [
-    "Kredi",
-    "Özsermaye",
-    "Spontan",
-    "Genel",
-    "Sabit"
-   ],
-   "answer": 2,
-   "why": "Ticari borç, vadeli alımla birlikte kendiliğinden oluştuğu için spontan finansman kaynağıdır.",
-   "ref": "Kitap s. 269, Kendimizi Sınayalım S3",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q201",
-   "topic": "kosgeb-11",
-   "lang": "tr",
-   "stem": "Faktoring şirketinin sadece tahsilat hizmeti sunduğu faktoring türü aşağıdakilerden hangisidir?",
-   "options": [
-    "Vade faktoringi",
-    "Tam hizmet faktoringi",
-    "Fatura ıskontosu",
-    "Genel faktoring",
-    "Özel faktoring"
-   ],
-   "answer": 0,
-   "why": "Vade faktoringinde ön ödeme yoktur, yalnızca tahsilat hizmeti verilir. Fatura ıskontosu yalnızca finansman sağlar, tam hizmet faktoringi ikisini de kapsar.",
-   "ref": "Kitap s. 270, Kendimizi Sınayalım S7",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q202",
-   "topic": "kosgeb-11",
-   "lang": "tr",
-   "stem": "Hangi şirket türü borçlanma aracı ihraç ederek fon sağlamaya imkân verir?",
-   "options": [
-    "Limited",
-    "Anonim",
-    "Kollektif",
-    "Sermayesi paylara bölünmüş komandit şirket",
-    "Adi şirket"
-   ],
-   "answer": 1,
-   "why": "Kitaba göre borçlanma aracı ihraç ederek fon sağlamak anonim şirketlere özgüdür.",
-   "ref": "Kitap s. 270, Kendimizi Sınayalım S9",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q203",
-   "topic": "kosgeb-13",
-   "lang": "tr",
-   "stem": "“Tasarım tescili ile bir ürünün veya nesnenin görünüm özellikleri koruma altına alınmaktadır”. Buna göre aşağıdaki konularda yapılan başvuruların hangisi için Tasarım tescili söz konusu olabilir?",
-   "options": [
-    "Ayırt edici niteliğe sahip tasarımlar.",
-    "Ürünün teknik özelliklerinin gerektirdiği tasarımlar.",
-    "Rekabet avantajı sağlayan tasarımlar.",
-    "Daha önce koruması (tescili) alınmamış tasarımlar.",
-    "Ürünün fonksiyonel özelliklerine ilişkin tasarımlar."
-   ],
-   "answer": 0,
-   "why": "Ayırt edici nitelik tasarım tescilinin kriterlerindendir. Teknik veya fonksiyonel özelliğin zorunlu kıldığı tasarımlar tescil edilmez.",
-   "ref": "Kitap s. 312, Kendimizi Sınayalım S4",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q204",
-   "topic": "kosgeb-14",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi profesyonel yönetimin boyutları arasında yer alır?",
-   "options": [
-    "Planlama ve yöneltme",
-    "Liderlik ve güdüleme",
-    "Müzakere ve bilgi yönetimi",
-    "Kaynak dağıtma ve sorun çözme",
-    "Biçimselleşme ve bölümlendirme"
-   ],
-   "answer": 4,
-   "why": "Biçimselleşme ve bölümlendirme profesyonel yönetimin boyutlarındandır. Diğer şıklar genel yönetim işlevleridir.",
-   "ref": "Kitap s. 334, Kendimizi Sınayalım S1",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q205",
-   "topic": "kosgeb-14",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi iş analizinin doğrudan sonuçlarıdır?",
-   "options": [
-    "Çalışanların bulunması ve işe alım",
-    "İş tanımı ve iş şartnamesi",
-    "Eğitim ve geliştirme",
-    "Ücret yönetimi",
-    "Performans yönetimi"
-   ],
-   "answer": 1,
-   "why": "İş analizinden doğrudan iş tanımı ve iş şartnamesi çıkar. Diğer şıklar bu bilgilerin kullanıldığı uygulamalardır.",
-   "ref": "Kitap s. 334, Kendimizi Sınayalım S6",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q206",
-   "topic": "kosgeb-14",
-   "lang": "tr",
-   "stem": "Girişimin içerisine derinlemesine yerleşik durumdaki girişime özgü güçlü yönlere ne ad verilmektedir?",
-   "options": [
-    "Kaynaklar",
-    "Temel yetenekler",
-    "Beceriler",
-    "Değer zinciri",
-    "İş modeli"
-   ],
-   "answer": 1,
-   "why": "Girişime özgü ve derinlemesine yerleşmiş güçlü yönlere temel yetenek denir.",
-   "ref": "Kitap s. 335, Kendimizi Sınayalım S9",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q207",
-   "topic": "kosgeb-15",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi yeni işletme kurucusunun faaliyette bulunduğu sektör hakkında dikkat etmesi gereken öncelikli unsurlardan biri değildir?",
-   "options": [
-    "İkame malların varlığı",
-    "Müşterilerin pazarlık gücü",
-    "Tedarikçilerin pazarlık gücü",
-    "Pazara giriş kolaylığı",
-    "Firmanın hammaddeye yakınlığı"
-   ],
-   "answer": 4,
-   "why": "Diğer şıklar sektördeki rekabeti belirleyen unsurlardır (Porter'ın 5 gücü). Hammaddeye yakınlık bunlardan biri değildir.",
-   "ref": "Kitap s. 354, Kendimizi Sınayalım S1",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q208",
-   "topic": "kosgeb-15",
-   "lang": "tr",
-   "stem": "“Bu aşamada üst düzey yöneticiler işletmenin faaliyetleri ve süreçleri üzerinde sahip oldukları gücü ve kontrolü kaybettiklerini düşünebilirler. Dolayısıyla merkezci bir yaklaşımla yönetme eğiliminde olabilirler. Böyle bir eğilim bu kadar büyümüş bir işletme için hayati sonuçlar doğurabilir.” Bu hangi büyüme krizinin belirtileridir?",
-   "options": [
-    "Otonomi krizi",
-    "Liderlik krizi",
-    "Kontrol krizi",
-    "Yönetim Krizi",
-    "Bürokrasi krizi"
-   ],
-   "answer": 2,
-   "why": "Yöneticilerin gücü kaybettiklerini düşünüp yeniden merkezileşmeye yönelmesi kontrol krizinin belirtisidir.",
-   "ref": "Kitap s. 354, Kendimizi Sınayalım S5",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q209",
-   "topic": "kosgeb-16",
-   "lang": "tr",
-   "stem": "İş planları aşağıda listelenen hedeflerden hangisi için hazırlanmaz?",
-   "options": [
-    "Girişimcilerin kendi gelişimleri",
-    "Kredi verenler",
-    "Yatırımcılar",
-    "Destekler sağlayan kamu kuruluşları",
-    "Rakipler"
-   ],
-   "answer": 4,
-   "why": "İş planı girişimcinin kendisi, kredi verenler, yatırımcılar ve destek veren kamu kuruluşları için hazırlanır, rakipler için değil.",
-   "ref": "Kitap s. 369, Kendimizi Sınayalım S1",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q210",
-   "topic": "kosgeb-16",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi başarılı iş planlarının özelliklerinden biridir?",
-   "options": [
-    "Kısa ve öz olması",
-    "Bütün detayları eksiksiz sunması",
-    "Tablo ve görsellerden çok metin ağırlıklı olması",
-    "Standart formatta olması",
-    "Küçük punto ile yazılmış olması"
-   ],
-   "answer": 0,
-   "why": "Başarılı iş planı kısa ve özdür. Bütün detayları vermek veya standart formata uymak başarı özelliği değildir.",
-   "ref": "Kitap s. 369, Kendimizi Sınayalım S2",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q211",
-   "topic": "kosgeb-16",
-   "lang": "tr",
-   "stem": "“İş Fikri ve Fırsatlar” bölümünde mutlaka olması gerekmez diyebileceğiniz bilgi aşağıdakilerden hangisidir?",
-   "options": [
-    "İş fikrinin etraflı anlatımı",
-    "Değer önerisi",
-    "Gelir tablosu",
-    "Hedef müşteriler",
-    "Ürün ve hizmetlerin müşteriye faydaları"
-   ],
-   "answer": 2,
-   "why": "Gelir tablosu iş planının finansal plan bölümüne aittir.",
-   "ref": "Kitap s. 370, Kendimizi Sınayalım S4",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q212",
-   "topic": "kosgeb-16",
-   "lang": "tr",
-   "stem": "Finansal projeksiyonlar, genelde hangi zaman aralığı için yapılır?",
-   "options": [
-    "10 yıl",
-    "3 ay",
-    "5 yıl",
-    "2-4 yıl",
-    "10 yıldan uzun"
-   ],
-   "answer": 3,
-   "why": "Finansal projeksiyonlar genelde 2-4 yıl için yapılır.",
-   "ref": "Kitap s. 370, Kendimizi Sınayalım S5",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q213",
-   "topic": "kosgeb-16",
-   "lang": "tr",
-   "stem": "İş planının “Finansal Plan” bölümünde hangi finansal bilgilerin olması şart değildir?",
-   "options": [
-    "Gelir tablosu",
-    "Bilanço",
-    "Nakit akış tablosu",
-    "İhtiyaç duyulan dış sermaye miktarı",
-    "Müşterilerin ortalama gelir seviyesi"
-   ],
-   "answer": 4,
-   "why": "Finansal planda üç finansal tablo ve gereken dış sermaye bulunur. Müşterilerin gelir seviyesi pazar bilgisidir.",
-   "ref": "Kitap s. 370, Kendimizi Sınayalım S6",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q214",
-   "topic": "kosgeb-16",
-   "lang": "tr",
-   "stem": "İş planının uygulama unsurları arasında aşağıdakilerden hangisinin yer alması şart değildir?",
-   "options": [
-    "Girişimci ekip bilgisi",
-    "Pazar bilgisi",
-    "Rakip analizleri",
-    "Dağıtım stratejisi",
-    "Fiyatlama yaklaşımları"
-   ],
-   "answer": 0,
-   "why": "Girişimci ekip, iş planında ayrı bir bölümde anlatılır.",
-   "ref": "Kitap s. 370, Kendimizi Sınayalım S7",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q215",
-   "topic": "kosgeb-16",
-   "lang": "tr",
-   "stem": "İş planının uygulama unsurları arasında üretim ve tedarik süreçleriyle ilgili olarak aşağıdaki sorulardan hangisi yanıtlanmak durumundadır?",
-   "options": [
-    "Ürün ve hizmetlerin üretilmesi için gerekli kritik tedarik gereksinimleri (mamül, yarı mamül, hammadde, enerji, işgücü, vs.) nelerdir?",
-    "Tedarik unsurları arasında kıt olanlar ya da tedariğinde zorluk yaşanabilecek olanlar hangileridir?",
-    "Gerekli unsurlar nerelerden tedarik edilecektir?",
-    "Tedarik unsurlarının maliyetleri nedir?",
-    "Hepsi."
-   ],
-   "answer": 4,
-   "why": "Dört sorunun hepsi tedarik ve üretim başlığında yanıtlanır.",
-   "ref": "Kitap s. 370, Kendimizi Sınayalım S8",
-   "sources": [
     "kitap"
    ]
   }

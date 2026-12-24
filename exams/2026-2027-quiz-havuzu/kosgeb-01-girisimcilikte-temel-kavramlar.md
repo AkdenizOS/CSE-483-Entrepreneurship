@@ -1,6 +1,6 @@
 # Bölüm 1: Girişimcilikte Temel Kavramlar
 
-10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Havuzun geneli: [README](README.md).
+7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -160,79 +160,5 @@ Yönetici ve lider ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 Yönetsel makamı ifade eden yöneticiliktir. Liderlik makama değil, insanları etkileme ve harekete geçirme gücüne dayanır.
 
 Kaynak: Kitap s. 45, Kendimizi Sınayalım S5. Görüldüğü yer: deneme 11.
-
-</details>
-
-## Soru 8
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Bir ürün/hizmet üretmek için gerek duyduğu kaynakları en yüksek değeri yaratacak şekilde bir araya getirerek değer yaratan kişiye ne ad verilir?
-
-- a) Yönetici
-- b) Lider
-- c) Girişimci
-- d) Çalışan
-- e) Tedarikçi
-
-<details>
-<summary>Cevap</summary>
-
-**c) Girişimci**
-
-Girişimci, kaynakları en yüksek değeri yaratacak şekilde bir araya getiren kişidir.
-
-Kaynak: Kitap s. 44, Kendimizi Sınayalım S1. Görüldüğü yer: kitap.
-
-</details>
-
-## Soru 9
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-I. Kâr elde etme  
-II. Sosyal fayda yaratmak  
-III. Büyüme  
-IV. Hayatta kalma  
-V. Vergi vermek  
-Yukarıdakilerden hangisi ticari amaçla kurulan girişimlerin içsel amaçları arasında yer almaz?
-
-- a) I - V
-- b) II - IV
-- c) I - III
-- d) II - V
-- e) III - IV
-
-<details>
-<summary>Cevap</summary>
-
-**d) II - V**
-
-Ticari girişimin içsel amaçları kâr, büyüme ve hayatta kalmadır. Sosyal fayda ticari olmayan işletmelerin amacıdır, vergi ise devletin beklentisidir.
-
-Kaynak: Kitap s. 44, Kendimizi Sınayalım S2. Görüldüğü yer: kitap.
-
-</details>
-
-## Soru 10
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Aşağıdakilerden hangisi girişimcilik ile ilgili doğru bilinen yanlışlardan biri değildir?
-
-- a) İş fikri çok karmaşık ise başarı garantidir
-- b) Başarısız girişimciye güvenilmez
-- c) Girişimciler risk almayı sever
-- d) Ne kadar kıymetli olursa olsun tek başına iş fikrinin herhangi bir değeri yoktur
-- e) Girişimcilik parası olanların işidir
-
-<details>
-<summary>Cevap</summary>
-
-**d) Ne kadar kıymetli olursa olsun tek başına iş fikrinin herhangi bir değeri yoktur**
-
-Diğer şıklar girişimcilik efsanesidir. İş fikrinin tek başına değer taşımadığı ise kitabın bu efsanelere verdiği doğru cevaplardan biridir.
-
-Kaynak: Kitap s. 46, Kendimizi Sınayalım S10. Görüldüğü yer: kitap.
 
 </details>

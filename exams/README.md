@@ -6,13 +6,14 @@ holds so far and how to add a paper.
 ## Past Exams
 
 Empty of midterm and final papers: none from previous cohorts have been collected for
-this course yet. The exam material is the quiz question pool and the KOSGEB set below.
+this course yet. The exam material is the quiz question pool, the practice questions and the KOSGEB set below.
 
 ## The archive
 
 | File | Term | What it is |
 |------|------|------------|
 | [2026-2027-quiz-havuzu/](./2026-2027-quiz-havuzu/) | Fall 2026-2027 | Moodle quiz questions with answers, one file per video or KOSGEB chapter |
+| [2026-2027-ek-sorular/](./2026-2027-ek-sorular/) | Fall 2026-2027 | Practice questions with answers that have not appeared in a quiz: handbook tests, KOSGEB's online course, student-written ones |
 | [undated-kosgeb-sinav3/](./undated-kosgeb-sinav3/) | undated | KOSGEB exam material collected by a previous student |
 
 ### `undated-kosgeb-sinav3/`

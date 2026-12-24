@@ -1,6 +1,6 @@
 # Bölüm 12: Yenilik Yönetimi
 
-10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/12-yenilik-yonetimi.md). Havuzun geneli: [README](README.md).
+6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/12-yenilik-yonetimi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -137,101 +137,5 @@ Aşağıdaki yenilik yönetimi sürecinin hangi aşamasında girişimci, yenili�
 Yeniliği benimseme veya reddetme karar aşamasında olur. İkna aşamasında yalnızca lehte veya aleyhte bir tutum oluşur, onaylama aşamasında ise verilen karar pekiştirilir ya da ondan vazgeçilir.
 
 Kaynak: Kitap s. 294, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 12.
-
-</details>
-
-## Soru 7
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-I. Yenilik; sürdürülebilir ekonomik büyüme için bir itici güçtür.  
-II. Yenilik, rekabet gücünün temel dinamiğidir.  
-III. Yaratıcılık ve yenilik girişimciliğin iki temel dinamiğidir.  
-IV. Yeniliğin girişimciye veya işletmeye fayda yaratması yeterlidir  
-Yenilik ve girişimcilik ile ilgili yukarıda yer alan ifadelerden hangisi veya hangileri doğrudur?
-
-- a) III ve IV
-- b) II ve IV
-- c) Yalnız I
-- d) I, II ve III
-- e) I ve II
-
-<details>
-<summary>Cevap</summary>
-
-**d) I, II ve III**
-
-I, II ve III doğrudur. IV yanlıştır, çünkü yeniliğin yalnızca girişimciye veya işletmeye değil, müşteriye ve topluma da fayda sağlaması beklenir.
-
-Kaynak: Kitap s. 294, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 8
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Aşağıdakilerden hangisi başarılı bir yeniliğin özelliklerinde biri olarak ifade edilemez?
-
-- a) Başarılı bir yenilik, strateji temellidir.
-- b) Başarılı bir yenilik, etkili iç ve dış bağlantılar üzerine kurulur.
-- c) Başarılı bir yenilik, ancak onu destekleyen örgütsel bir ortamda meydana gelecektir.
-- d) Başarılı bir yenilik için teknoloji odaklı olmak pazardaki durumu takip etmekten daha önemlidir.
-- e) Başarılı bir yenilik, değişimleri gerçekleştirmeye imkân veren bir mekanizmayı gerektirir.
-
-<details>
-<summary>Cevap</summary>
-
-**d) Başarılı bir yenilik için teknoloji odaklı olmak pazardaki durumu takip etmekten daha önemlidir.**
-
-Başarılı yenilik hem teknolojiyi hem pazarı gözetir. Teknolojiyi pazarı takip etmekten üstün tutmak sık görülen bir başarısızlık nedenidir; bu yüzden bu ifade özellik sayılamaz.
-
-Kaynak: Kitap s. 295, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 9
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-“Yeniliğin ortaya çıkması için işletmenin tüm birimlerinin birlikte ve uyumlu bir şekilde çalışması gerekir.” cümlesi ile yeniliğin aşağıdaki özelliklerinden hangisine vurgu yapılmaktadır?
-
-- a) Yenilik, bir süreçtir ve süreklidir.
-- b) Yenilik, çevreye adapte olmanın ve çevreyle bütünleşmenin bir aracıdır.
-- c) Yenilik, fonksiyonlar arası bütünleşmenin bir ürünüdür.
-- d) Yenilik, ülkeler ve işletmeler için en önemli rekabet araçlarından biridir.
-- e) Yenilik, bir problem çözme sürecidir.
-
-<details>
-<summary>Cevap</summary>
-
-**c) Yenilik, fonksiyonlar arası bütünleşmenin bir ürünüdür.**
-
-Tüm birimlerin birlikte ve uyumlu çalışması, fonksiyonlar arası bütünleşme demektir. Cümle rekabeti, çevreyi veya problem çözmeyi vurgulamaz.
-
-Kaynak: Kitap s. 294, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 10
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Aşağıdakilerden hangisi yenilikçi bir örgüt kültürü inşa etmek için yapılması gerekenlerden biri değildir?
-
-- a) İşletme içinden gelen bilgileri değerlendirmek
-- b) İşletmenin çevresinden gelen bilgileri takip etmek
-- c) Örgüt üyelerinin katılımını sağlamak
-- d) Kapsamlı bir cezalandırma sistemi kurmak
-- e) Değişimi destekleyen bir yönetim anlayışı geliştirmek
-
-<details>
-<summary>Cevap</summary>
-
-**d) Kapsamlı bir cezalandırma sistemi kurmak**
-
-Yenilik, denemekten ve bazen başarısız olmaktan çekinmeyen insanlar ister. Kapsamlı cezalandırma, çalışanların riskten kaçmasına ve hatalarını saklamasına yol açar; bilgi akışı, katılım ve değişime destek ise yeni fikirleri teşvik eder.
-
-Kaynak: Kitap s. 295, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 </details>

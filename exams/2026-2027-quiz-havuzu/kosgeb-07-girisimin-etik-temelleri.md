@@ -1,6 +1,6 @@
 # Bölüm 7: Girişimin Etik Temelleri
 
-10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/07-girisimin-etik-temelleri.md). Havuzun geneli: [README](README.md).
+6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/07-girisimin-etik-temelleri.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -137,97 +137,5 @@ Ahlaki problemler ve bunlara ilişkin yargıların yorumlanmasına yönelik fels
 Etik, ahlaki problemleri ve yargıları inceleyen felsefe alanıdır. Ahlak ise toplumda yaşanan kurallar ve değerlerdir.
 
 Kaynak: Kitap s. 152, Kendimizi Sınayalım S2. Görüldüğü yer: deneme 14, kitap.
-
-</details>
-
-## Soru 7
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zamanında ödeme sorumluluğu aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
-
-- a) Adil olma
-- b) Dürüstlük
-- c) Sorumluluk bilinci
-- d) Kaynakları etkin kullanma
-- e) Güvenilirlik
-
-<details>
-<summary>Cevap</summary>
-
-**a) Adil olma**
-
-İnsanlara emeğinin karşılığını zamanında vermek hakkaniyetle, yani adil olmakla ilgilidir. Soruda geçen "sorumluluk" kelimesi yüzünden "Sorumluluk bilinci" şıkkı kolayca karıştırılır.
-
-Kaynak: Kitap s. 153, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 8
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim, tedarik pazarlama ve satış sonrası hizmetleri hangi sorumluluk alanı içerisinde yer almaktadır?
-
-- a) Sosyal sorumluluklar
-- b) Yasal sorumluluklar
-- c) Ahlaki sorumluluklar
-- d) Örnek olma sorumluluğu
-- e) Bireysel sorumluluklar
-
-<details>
-<summary>Cevap</summary>
-
-**e) Bireysel sorumluluklar**
-
-Bunlar girişimin kendi iş konusu için yürüttüğü görevlerdir, bu yüzden bireysel sorumluluk sayılır. Sosyal sorumluluk toplumun geneline, yasal sorumluluk ise yasalara uymaya ilişkindir.
-
-Kaynak: Kitap s. 152, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 9
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Her türlü girdi özelliği olan hammadde, mamul, yarı mamul, insan kaynağı ve zamanın verimli kullanılması aşağıdaki etik ilkelerden hangisinin kapsamındadır?
-
-- a) Adil olma
-- b) Güvenilirlik
-- c) Sorumluluk bilinci
-- d) Kaynakları etkin kullanma
-- e) Dürüstlük
-
-<details>
-<summary>Cevap</summary>
-
-**d) Kaynakları etkin kullanma**
-
-Hammadde, insan kaynağı ve zaman gibi girdileri verimli kullanmak, kaynakları etkin kullanma ilkesidir.
-
-Kaynak: Kitap s. 153, Kendimizi Sınayalım S9. Görüldüğü yer: kitap.
-
-</details>
-
-## Soru 10
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Etik öğrenmenin bir parçası olan, işletme içi ve dışına yönelik her türlü ilişkiye yol göstermesi beklenen rehbere ne ad verilir?
-
-- a) Örgüt kültürü
-- b) Sosyal sorumluluk
-- c) Ahlaki bilinç
-- d) İşletme kuralları
-- e) Etik rehber
-
-<details>
-<summary>Cevap</summary>
-
-**e) Etik rehber**
-
-Etik rehber, işletmenin etik değerlerinin yazılı hale getirilmiş biçimidir ve iç ve dış ilişkilere yol gösterir.
-
-Kaynak: Kitap s. 153, Kendimizi Sınayalım S10. Görüldüğü yer: kitap.
 
 </details>

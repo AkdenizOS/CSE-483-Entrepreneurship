@@ -1,6 +1,6 @@
 # Bölüm 6: Hukuki Altyapı
 
-10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Havuzun geneli: [README](README.md).
+6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -137,97 +137,5 @@ Aşağıdakilerden hangisinde ortağın sorumluluğu sınırlıdır?
 Limited şirkette ortak yalnızca koymayı taahhüt ettiği sermayeyle sorumludur. Adi ortaklıkta, kollektif şirkette ve gerçek kişi tacirde sorumluluk sınırsızdır; komandit şirkette ise ortaklardan en az biri sınırsız sorumludur.
 
 Kaynak: Kitap s. 137, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 11.
-
-</details>
-
-## Soru 7
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?
-
-- a) maddi varlıklarla taahhüt yerine getirilebilir
-- b) taahhüt edilenin ödenmemesi çıkma nedeni olabilir
-- c) sermayenin tamamının taahhüt edilmesi gerekir
-- d) taahütle sorumluluk sona erer
-- e) sorumluluk miktarı taahhüt edilen miktarkadardır
-
-<details>
-<summary>Cevap</summary>
-
-**c) sermayenin tamamının taahhüt edilmesi gerekir**
-
-Cevap anahtarına göre "sermayenin tamamının taahhüt edilmesi gerekir" anlamı, sermaye taahhüdünden çıkarılamaz. Taahhüt, belirli bir tutarı koyma sözüdür ve sorumluluk bu tutarla ilişkilendirilir.
-
-Kaynak: Kitap s. 138, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 8
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Aşağıdakilerden hangisi girişimci değildir?
-
-- a) Esnaf
-- b) Sanatkar
-- c) Tacir
-- d) Tüccar
-- e) Memur
-
-<details>
-<summary>Cevap</summary>
-
-**e) Memur**
-
-Esnaf, sanatkâr, tacir ve tüccar kendi adına iş yapar. Memur ise kamu görevlisidir.
-
-Kaynak: Kitap s. 137, Kendimizi Sınayalım S1. Görüldüğü yer: kitap.
-
-</details>
-
-## Soru 9
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Aşağıdakilerden hangisi sermaye olarak konulamaz?
-
-- a) Marka
-- b) Para
-- c) Kişisel itibar
-- d) Araba
-- e) El arabası
-
-<details>
-<summary>Cevap</summary>
-
-**c) Kişisel itibar**
-
-Sermaye olarak konulacak değer devredilebilir ve parayla ölçülebilir olmalıdır. Kişisel itibar böyle değildir; kanun ticari itibarı sayar.
-
-Kaynak: Kitap s. 137, Kendimizi Sınayalım S3. Görüldüğü yer: kitap.
-
-</details>
-
-## Soru 10
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Tüzel kişilik hangi anda kazanılır?
-
-- a) Şirket sözleşmesi imzalandığında
-- b) Sözleşmedeki imzaların noterde tasdik edildiği anda
-- c) Ticaret Müdürlüğüne tescil edildiği anda
-- d) Türkiye Ticaret Sicili Gazetesinde ilan edildiği anda
-- e) Hiçbiri
-
-<details>
-<summary>Cevap</summary>
-
-**c) Ticaret Müdürlüğüne tescil edildiği anda**
-
-Tüzel kişilik ticaret siciline tescille kazanılır. İmza, noter tasdiki veya ilan bu sonucu doğurmaz.
-
-Kaynak: Kitap s. 137, Kendimizi Sınayalım S6. Görüldüğü yer: kitap.
 
 </details>
