@@ -21,7 +21,7 @@ After several rounds of pivoting based on talks with real-life examples of its p
 
 Her pivot, ürünü birkaç kişiye daha çok uydurmuştur. Bu kişiler artık hedeflenen ilk pazarı (beachhead) temsil etmiyorsa ekip ana pazardan küçük bir nişe kaymış olabilir.
 
-Kaynak: video 5; görüldüğü yer: derleme, deneme 1, deneme 2.
+Kaynak: Video 5. Görüldüğü yer: derleme, deneme 1, deneme 2.
 
 </details>
 
@@ -44,7 +44,7 @@ A replacement rubber ring for a dripping faucet costs about one euro cent to mak
 
 Müşteri bir sentlik lastiğe değil, rahat bir uykuya para öder. Bu yüzden fiyat maliyeti değil, giderilen sıkıntının değerini izleyebilir.
 
-Kaynak: video 5; görüldüğü yer: derleme, deneme 3.
+Kaynak: Video 5. Görüldüğü yer: derleme, deneme 3.
 
 </details>
 
@@ -67,6 +67,6 @@ Holland Container Innovations, a TU Delft start-up with a foldable 40-foot cargo
 
 İş gerekçesi (business case), müşterinin satın almaya değecek kadar kazanıp kazanmadığını gösterir. Kazanç çok küçükse zekice bir katlama tasarımına harcanan para boşa gider.
 
-Kaynak: video 5; görüldüğü yer: derleme.
+Kaynak: Video 5. Görüldüğü yer: derleme.
 
 </details>

@@ -21,7 +21,7 @@ A founder got stuck in a Dutch train because of a few centimetres of snow, then 
 
 Kurucu trende bizzat mahsur kalmıştır, yani fikir ilk elden yaşanan bir sorundan doğmuştur. Pist videosu yalnızca çözümün şekillenmesine yardım etmiştir.
 
-Kaynak: video 2; görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 2. Görüldüğü yer: derleme, deneme 1.
 
 </details>
 
@@ -44,7 +44,7 @@ The snow-clearing founder argues that being a student while starting a company i
 
 Öğrencinin işlerin nasıl "yapılması gerektiğine" dair yerleşik kalıpları ve kaybedecek şeyi azdır. Bu da alışılmadık çözümleri düşünmeyi ve denemeyi kolaylaştırır.
 
-Kaynak: video 2; görüldüğü yer: derleme, deneme 2.
+Kaynak: Video 2. Görüldüğü yer: derleme, deneme 2.
 
 </details>
 
@@ -67,6 +67,6 @@ The founder of Tide Microfluidics developed a technology for making small partic
 
 Dışarıdan kurulan temaslar ihtiyacı netleştirmemişti. Bir ilaç şirketinin içinde danışman olarak çalışmak, kurucunun sorunu müşterinin gözünden görmesini sağladı.
 
-Kaynak: video 2; görüldüğü yer: derleme, deneme 3.
+Kaynak: Video 2. Görüldüğü yer: derleme, deneme 3.
 
 </details>

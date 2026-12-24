@@ -21,7 +21,7 @@ A car wash at a Shell station and the audit services of the big four firms deliv
 
 Yapıyı belirleyen, sunulanın fiziksel olup olmaması değil, değişimin nasıl gerçekleştiğidir. Firma hizmeti kendisi üretip doğrudan müşteriye satar, bu yüzden model yine üret-sat (make-sell) modelidir.
 
-Kaynak: video 9; görüldüğü yer: derleme, deneme 1, deneme 3.
+Kaynak: Video 9. Görüldüğü yer: derleme, deneme 1, deneme 3.
 
 </details>
 
@@ -44,7 +44,7 @@ Flow2 connects owners of expensive industrial equipment with companies that want
 
 Flow2 iki tarafı doğrudan buluşturur: sahipler kullanıcılara kiralar. Waze'de ise sürücüler ile yol idareleri birbiriyle etkileşmez; sürücülerin verisi idareler için değer yaratmakta kullanılır.
 
-Kaynak: video 9; görüldüğü yer: derleme, deneme 1, deneme 3.
+Kaynak: Video 9. Görüldüğü yer: derleme, deneme 1, deneme 3.
 
 </details>
 
@@ -67,7 +67,7 @@ A Netflix customer pays every month and may watch as much as they like. Which of
 
 Her ay ödeme yapmak tekrarlanan ödemedir (abonelik); istediği kadar izlemek ise sınırsız miktardır. Müşteri sahiplik değil, erişim satın alır.
 
-Kaynak: video 9; görüldüğü yer: derleme, deneme 2.
+Kaynak: Video 9. Görüldüğü yer: derleme, deneme 2.
 
 </details>
 
@@ -90,6 +90,6 @@ McDonald's and Repair Café both use the licensing or franchising business model
 
 Merkez markayı, konsepti ve kuralları sağlar; temel faaliyetleri yerel taraflar yürütür. Böylece her noktayı kendisi işletmeden coğrafi olarak yayılabilir.
 
-Kaynak: video 9; görüldüğü yer: derleme, deneme 2.
+Kaynak: Video 9. Görüldüğü yer: derleme, deneme 2.
 
 </details>

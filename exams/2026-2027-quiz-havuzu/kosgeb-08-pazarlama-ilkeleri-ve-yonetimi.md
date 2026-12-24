@@ -1,4 +1,4 @@
-# Bölüm 8 — Pazarlama İlkeleri ve Yönetimi
+# Bölüm 8: Pazarlama İlkeleri ve Yönetimi
 
 4 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Döviz kurları, faiz, kredi, enflasyon oranları, büyüme verileri gibi makroe
 
 Kur, faiz, kredi, enflasyon ve büyüme verileri PEST analizinin ekonomik başlığına girer.
 
-Kaynak: kitap s. 185, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: deneme 2.
+Kaynak: Kitap s. 185, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 2.
 
 </details>
 
@@ -44,7 +44,7 @@ Aşağıdakilerden hangisi pazarlama yönetimi sürecinin aşamalarından biri d
 
 Pazarlama yönetimi süreci analiz, planlama, uygulama ve kontrol aşamalarından oluşur. Tasarım bu aşamalardan biri değildir.
 
-Kaynak: kitap s. 185, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 185, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
@@ -67,7 +67,7 @@ Kaynak: kitap s. 185, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü
 
 Tüm gücü pazarın tek bir bölümüne verip orada üstün olmaya çalışmak yoğunlaştırılmış pazarlamadır. Farklılaştırılmış pazarlama birkaç bölüme ayrı tekliflerle, farklılaştırılmamış pazarlama ise tüm pazara tek teklifle gider.
 
-Kaynak: kitap s. 186, Kendimizi Sınayalım S7 (anahtarla aynı); LMS sınavında da var: Bölüm 8 S10; görüldüğü yer: derleme.
+Kaynak: Kitap s. 186, Kendimizi Sınayalım S7; LMS Bölüm 8 S10. Görüldüğü yer: derleme.
 
 </details>
 
@@ -90,6 +90,6 @@ Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildi
 
 Satış geliştirme daha çok ve daha hızlı satmayı amaçlar, yani stokları arttırmaz, eritir. Diğer seçenekler satış geliştirmenin gerçek avantajlarıdır.
 
-Kaynak: kitap s. 186, Kendimizi Sınayalım S10 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 186, Kendimizi Sınayalım S10. Görüldüğü yer: derleme.
 
 </details>

@@ -1,4 +1,4 @@
-# Bölüm 11 — Yeni Girişimler için Finansal Kaynaklara Erişim
+# Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim
 
 9 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/11-finansal-kaynaklara-erisim.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Girişimcinin sattığı mal veya hizmetin bedelinin ödeme vadesinin, girişimc
 
 Müşteriler size, sizin tedarikçiye ödeme yaptığınızdan daha geç ödüyorsa paranız alacaklarda bağlı kalır. Bu açığı finanse etmeye alacaklara yatırım yapma denir.
 
-Kaynak: kitap metni s. 252; LMS sınavında da var: Bölüm 11 S6; görüldüğü yer: derleme.
+Kaynak: Kitap metni s. 252; LMS Bölüm 11 S6. Görüldüğü yer: derleme.
 
 </details>
 
@@ -44,7 +44,7 @@ Kısa vadeli krediler daha çok hangi amaçla kullanılmalıdır?
 
 Kısa vadeli kredi, stok ve alacak gibi kısa vadeli ihtiyaçları, yani işletme sermayesini finanse etmelidir. Uzun ömürlü varlıklar uzun vadeli kaynakla finanse edilmelidir.
 
-Kaynak: kitap s. 269, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 269, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 </details>
 
@@ -67,7 +67,7 @@ Aşağıdakilerden hangisi özsermaye ile finansman çeşitlerindendir?
 
 İş meleği, şirketten pay karşılığında para koyar; bu özsermayedir. Banka kredisi, finansal kiralama, faktoring ve forfaiting özsermaye finansmanı değildir.
 
-Kaynak: kitap s. 269, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 269, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
@@ -90,7 +90,7 @@ Kaynak: kitap s. 269, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü
 
 Kiralama şirketi varlığı satın alır, girişimci kira ödeyerek kullanır ve sözleşme sonunda mülkiyet sembolik bedelle veya bedelsiz ona geçer. Bu, finansal kiralamadır (leasing).
 
-Kaynak: kitap metni s. 262; görüldüğü yer: derleme.
+Kaynak: Kitap metni s. 262. Görüldüğü yer: derleme.
 
 </details>
 
@@ -113,7 +113,7 @@ Girişimcinin bir grup insan tarafından internet aracılığıyla finanse edilm
 
 İnternet üzerinden çok sayıda kişiden para toplamak kitle fonlamasıdır. İş meleği bireysel yatırımcıdır, girişim sermayesi ise profesyonel fonlardan gelir.
 
-Kaynak: kitap s. 270, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 270, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
@@ -136,7 +136,7 @@ Nakit girişi düzenli olan işletmeler, ne tür banka kredisi kullanmalıdır?
 
 Cevap anahtarına göre cevap spot kredidir: kısa vadelidir ve genellikle vade sonunda toplu ödenir. Nakit girişi düzenli olan işletme bu tutarı vadesinde hazır edecek şekilde plan yapabilir.
 
-Kaynak: kitap s. 269, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 269, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 </details>
 
@@ -159,7 +159,7 @@ Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 
 Risk (girişim) sermayesi ağırlıklı olarak büyümeyi finanse eder: talebi kanıtlanmış ve ölçeklenmek için paraya ihtiyaç duyan firmaları. Çekirdek ve kuruluş sermayesi genellikle daha önce kuruculardan, aileden, hibelerden veya iş meleklerinden gelir; halka arz ise çoğunlukla bir çıkış yoludur.
 
-Kaynak: kitap s. 270, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavında da var: Bölüm 11 S1; görüldüğü yer: derleme.
+Kaynak: Kitap s. 270, Kendimizi Sınayalım S10; LMS Bölüm 11 S1. Görüldüğü yer: derleme.
 
 </details>
 
@@ -182,7 +182,7 @@ Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değ
 
 Borç arttıkça riskin artması doğru bir ifadedir, ancak fayda değil sakıncadır: işler kötü gitse de faiz ve anapara ödenmek zorundadır. Diğer seçenekler borçla finansmanın avantajlarıdır.
 
-Kaynak: kitap s. 269, Kendimizi Sınayalım S1 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 269, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 </details>
 
@@ -205,6 +205,6 @@ Aşağıdakilerden hangisi özsermaye bulmaya yönelik finansman türlerindendir
 
 Melek yatırımcılar şirketten pay karşılığında para verir; bu özsermayedir. Banka kredisi, finansal kiralama ve spontan finansman (ör. satıcı kredisi) borç doğurur, faktoring ise alacakları nakde çevirir.
 
-Kaynak: kitap metni s. 255; görüldüğü yer: derleme.
+Kaynak: Kitap metni s. 255. Görüldüğü yer: derleme.
 
 </details>

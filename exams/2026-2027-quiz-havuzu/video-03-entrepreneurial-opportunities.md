@@ -21,7 +21,7 @@ A founder finds potential customers who clearly suffer from a pain, yet they hes
 
 Sorun gerçek olsa bile değişimin kendi maliyeti vardır: belirsizlik, risk, zaman, para ve öğrenme. Müşterinin değişmesi için teklifin bu maliyeti aşması gerekir.
 
-Kaynak: video 3; görüldüğü yer: derleme, deneme 1, deneme 3.
+Kaynak: Video 3. Görüldüğü yer: derleme, deneme 1, deneme 3.
 
 </details>
 
@@ -44,7 +44,7 @@ Suppose travel to Mars becomes possible and many companies start offering trips 
 
 Fırsat zamana bağlıdır. Çok sayıda rakip girince çekiciliği azalır, fikrin kendisi ise aynı kalır.
 
-Kaynak: video 3; görüldüğü yer: derleme, deneme 1, deneme 2.
+Kaynak: Video 3. Görüldüğü yer: derleme, deneme 1, deneme 2.
 
 </details>
 
@@ -67,7 +67,7 @@ A student says that a hotel on Mars is already an entrepreneurial opportunity, b
 
 Bir fikir heyecan verici ve yaygın olsa da tek başına fırsat değildir. Fırsat olması için ödeme yapmaya istekli müşteriler ile değeri sunacak emek ve bilgi birikimi gerekir.
 
-Kaynak: video 3; görüldüğü yer: derleme, deneme 2.
+Kaynak: Video 3. Görüldüğü yer: derleme, deneme 2.
 
 </details>
 
@@ -90,6 +90,6 @@ The lecture stresses maintaining an information asymmetry: keeping hidden the sp
 
 Müşteri maliyeti bilirse fiyatı aşağı çeker; rakip işin nasıl yapıldığını bilirse kopyalar. Bu bilgiyi saklı tutmak fırsatı korur.
 
-Kaynak: video 3; görüldüğü yer: derleme, deneme 3.
+Kaynak: Video 3. Görüldüğü yer: derleme, deneme 3.
 
 </details>

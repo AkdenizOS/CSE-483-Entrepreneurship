@@ -3,57 +3,59 @@
 CSE 483 Moodle quizlerinden sınıfça toplanan **140 benzersiz soru**. Hoca quiz sorularını havuzdan seçiyor,
 final için aynı havuzdan soru gelebilir. Soruların paylaşılmasına hoca izin verdi.
 
+**[Quiz olarak çöz](https://akdenizos.org/lab/cse-483/quiz-havuzu.html)** (lab sayfası soruları bu klasördeki `sorular.json` dosyasından okur).
+
 Sorular iki kaynaktan geliyor: *Entrepreneurship for Engineers* videoları (İngilizce) ve *KOSGEB Girişimcilik
 El Kitabı* (Türkçe). Her video ve bölüm ayrı dosyada. Cevaplar kapalı durur; önce çöz, sonra "Cevap"a tıkla.
 
 **Şık harfini değil, şıkkın metnini öğren.** Moodle şıkları her denemede karıştırıyor.
 
+Tablolarda D1, D2… o denemede konudan kaç soru çıktığını gösterir.
+
 ## Video soruları (İngilizce)
 
-| Konu | Soru |
-|------|------|
-| [Video 1: Tech heroes](video-01-tech-heroes.md) | 3 |
-| [Video 2: How entrepreneurs started](video-02-how-entrepreneurs-started.md) | 3 |
-| [Video 3: Entrepreneurial opportunities](video-03-entrepreneurial-opportunities.md) | 4 |
-| [Video 4: Getting the idea](video-04-getting-the-idea.md) | 2 |
-| [Video 5: Solution development](video-05-solution-development.md) | 3 |
-| [Video 6: Customer discovery and validation](video-06-customer-discovery-and-validation.md) | 2 |
-| [Video 7: Minimum viable product](video-07-minimum-viable-product.md) | 2 |
-| [Video 8: Customer involvement](video-08-customer-involvement.md) | 4 |
-| [Video 9: The business model](video-09-business-model.md) | 4 |
-| [Video 10: Business models in practice](video-10-business-model-in-practice.md) | 2 |
-| [Video 11: Acquiring funding](video-11-funding.md) | 4 |
-| [Video 12: Funding in practice](video-12-funding-in-practice.md) | 2 |
-| [Video 15: Finalize the ideas in a business plan](video-15-wrapping-up.md) | 4 |
-| **Toplam** | **39** |
+| Konu | Havuzda | D1 | D2 | D3 |
+|------|---|---|---|---|
+| [Video 1: Tech heroes](video-01-tech-heroes.md) | 3 | 1 | 1 | 1 |
+| [Video 2: How entrepreneurs started](video-02-how-entrepreneurs-started.md) | 3 | 1 | 1 | 1 |
+| [Video 3: Entrepreneurial opportunities](video-03-entrepreneurial-opportunities.md) | 4 | 2 | 2 | 2 |
+| [Video 4: Getting the idea](video-04-getting-the-idea.md) | 2 | 1 | 1 | 1 |
+| [Video 5: Solution development](video-05-solution-development.md) | 3 | 1 | 1 | 1 |
+| [Video 6: Customer discovery and validation](video-06-customer-discovery-and-validation.md) | 2 | 1 | 1 | 1 |
+| [Video 7: Minimum viable product](video-07-minimum-viable-product.md) | 2 | 1 | 1 | 1 |
+| [Video 8: Customer involvement](video-08-customer-involvement.md) | 4 | 2 | 2 | 2 |
+| [Video 9: The business model](video-09-business-model.md) | 4 | 2 | 2 | 2 |
+| [Video 10: Business models in practice](video-10-business-model-in-practice.md) | 2 | 1 | 1 | 1 |
+| [Video 11: Acquiring funding](video-11-funding.md) | 4 | 2 | 2 | 2 |
+| [Video 12: Funding in practice](video-12-funding-in-practice.md) | 2 | 1 | 1 | 1 |
+| [Video 15: Finalize the ideas in a business plan](video-15-wrapping-up.md) | 4 | 2 | 2 | 2 |
+| **Toplam** | **39** | **18** | **18** | **18** |
 
 ## KOSGEB soruları (Türkçe)
 
-| Konu | Soru |
-|------|------|
-| [Bölüm 1 — Girişimcilikte Temel Kavramlar](kosgeb-01-girisimcilikte-temel-kavramlar.md) | 3 |
-| [Bölüm 2 — Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme](kosgeb-02-firsatlar-ve-fikir-gelistirme.md) | 5 |
-| [Bölüm 3 — Yapılabilirlik Analizi](kosgeb-03-yapilabilirlik-analizi.md) | 6 |
-| [Bölüm 4 — İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları](kosgeb-04-is-modelleri-musteriler-deger-onerileri.md) | 6 |
-| [Bölüm 5 — Ekonomi, Endüstri, Rekabet ve Müşteri Analizi](kosgeb-05-ekonomi-endustri-rekabet-musteri-analizi.md) | 7 |
-| [Bölüm 6 — Hukuki Altyapı](kosgeb-06-hukuki-altyapi.md) | 5 |
-| [Bölüm 7 — Girişimin Etik Temelleri](kosgeb-07-girisimin-etik-temelleri.md) | 5 |
-| [Bölüm 8 — Pazarlama İlkeleri ve Yönetimi](kosgeb-08-pazarlama-ilkeleri-ve-yonetimi.md) | 4 |
-| [Bölüm 9 — Networking (Ağ Kurma)](kosgeb-09-networking.md) | 4 |
-| [Bölüm 10 — Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi](kosgeb-10-finansal-yapi-ve-yonetim.md) | 10 |
-| [Bölüm 11 — Yeni Girişimler için Finansal Kaynaklara Erişim](kosgeb-11-finansal-kaynaklara-erisim.md) | 9 |
-| [Bölüm 12 — Yenilik Yönetimi](kosgeb-12-yenilik-yonetimi.md) | 7 |
-| [Bölüm 13 — Fikri Mülkiyet Hakları](kosgeb-13-fikri-mulkiyet-haklari.md) | 9 |
-| [Bölüm 14 — Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim](kosgeb-14-profesyonel-yonetim-ve-stratejik-yonetim.md) | 5 |
-| [Bölüm 15 — Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri](kosgeb-15-buyume-sureci-ve-stratejileri.md) | 13 |
-| [Bölüm 16 — İş Planı Geliştirme](kosgeb-16-is-plani-gelistirme.md) | 3 |
-| **Toplam** | **101** |
+| Konu | Havuzda | D1 | D2 | D3 |
+|------|---|---|---|---|
+| [Bölüm 1: Girişimcilikte Temel Kavramlar](kosgeb-01-girisimcilikte-temel-kavramlar.md) | 3 | 0 | 1 | 1 |
+| [Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme](kosgeb-02-firsatlar-ve-fikir-gelistirme.md) | 5 | 0 | 0 | 0 |
+| [Bölüm 3: Yapılabilirlik Analizi](kosgeb-03-yapilabilirlik-analizi.md) | 6 | 1 | 0 | 0 |
+| [Bölüm 4: İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları](kosgeb-04-is-modelleri-musteriler-deger-onerileri.md) | 6 | 0 | 0 | 0 |
+| [Bölüm 5: Ekonomi, Endüstri, Rekabet ve Müşteri Analizi](kosgeb-05-ekonomi-endustri-rekabet-musteri-analizi.md) | 7 | 1 | 1 | 0 |
+| [Bölüm 6: Hukuki Altyapı](kosgeb-06-hukuki-altyapi.md) | 5 | 1 | 0 | 0 |
+| [Bölüm 7: Girişimin Etik Temelleri](kosgeb-07-girisimin-etik-temelleri.md) | 5 | 1 | 0 | 0 |
+| [Bölüm 8: Pazarlama İlkeleri ve Yönetimi](kosgeb-08-pazarlama-ilkeleri-ve-yonetimi.md) | 4 | 0 | 1 | 0 |
+| [Bölüm 9: Networking (Ağ Kurma)](kosgeb-09-networking.md) | 4 | 0 | 1 | 0 |
+| [Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi](kosgeb-10-finansal-yapi-ve-yonetim.md) | 10 | 1 | 1 | 0 |
+| [Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim](kosgeb-11-finansal-kaynaklara-erisim.md) | 9 | 0 | 0 | 0 |
+| [Bölüm 12: Yenilik Yönetimi](kosgeb-12-yenilik-yonetimi.md) | 7 | 1 | 1 | 0 |
+| [Bölüm 13: Fikri Mülkiyet Hakları](kosgeb-13-fikri-mulkiyet-haklari.md) | 9 | 1 | 0 | 1 |
+| [Bölüm 14: Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim](kosgeb-14-profesyonel-yonetim-ve-stratejik-yonetim.md) | 5 | 0 | 0 | 0 |
+| [Bölüm 15: Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri](kosgeb-15-buyume-sureci-ve-stratejileri.md) | 13 | 0 | 1 | 4 |
+| [Bölüm 16: İş Planı Geliştirme](kosgeb-16-is-plani-gelistirme.md) | 3 | 0 | 0 | 1 |
+| **Toplam** | **101** | **7** | **7** | **7** |
 
 ## En çok sorulanlar
 
-Elimizdeki 3 denemede (toplam 75 soru) her sorunun kaç kez çıktığı:
-
-| Kaç kez | Soru sayısı |
+| Kaç denemede çıktı | Soru sayısı |
 |---------|-------------|
 | 3/3 | 3 |
 | 2/3 | 11 |
@@ -81,15 +83,14 @@ Elimizdeki 3 denemede (toplam 75 soru) her sorunun kaç kez çıktığı:
 
 ## Havuz nasıl çalışıyor
 
-3 denemeden çıkan düzen (örnek küçük; finalin aynı düzende olacağı kesin değil):
+3 denemeden çıkanlar (örnek küçük; finalin aynı düzende olacağı kesin değil):
 
-- **Her deneme 25 soru: 18 video + 7 KOSGEB.** Üç denemede de aynı.
-- **Video soruları kotalı.** Her denemede Video 3, 8, 9, 11, 15 için 2'şer, Video 1, 2, 4, 5, 6, 7, 10, 12 için 1'er soru geldi. Video 13 ve 14'ten hiç soru yok.
-- **Video havuzu küçük ve büyük ölçüde elimizde.** Denemelerde görülen 37 farklı video sorusunun hepsi derlemede de vardı; toplam 39 video sorusu biliyoruz. Tekrarların hepsi bu gruptan.
-- **KOSGEB havuzu çok daha büyük.** Denemelerdeki 21 KOSGEB sorusunun hiçbiri tekrar etmedi ve yalnızca 8 tanesi derlemede vardı. Bölüm dağılımında sabit bir düzen görünmüyor, Bölüm 1-8'den de soru geliyor.
-- **KOSGEB sorularının kaynağı büyük ölçüde kitap.** Bu 21 sorunun 19 tanesi kitabın "Kendimizi Sınayalım" testlerinde aynen var.
+- **Video soruları kotalı.** Her denemede her videodan aynı sayıda soru geldi (yukarıdaki tablo). Video 13 ve 14'ten hiç soru yok.
+- **Video:** denemelerde 37 farklı soru görüldü, 37 tanesi derlemede de vardı, 14 tanesi birden çok denemede çıktı.
+- **KOSGEB:** denemelerde 21 farklı soru görüldü, 8 tanesi derlemede de vardı, 0 tanesi birden çok denemede çıktı. 19 tanesi kitabın "Kendimizi Sınayalım" testlerinde aynen var.
+- Tekrar oranı yüksekse havuz küçük ve büyük ölçüde elimizde demektir; düşükse daha görmediğimiz çok soru vardır.
 
-**Çalışma sırası:** önce 39 video sorusunun tamamı (bir denemenin 25 sorusundan 18'i), sonra kitabın 16 bölümündeki "Kendimizi Sınayalım" testleri.
+**Çalışma sırası:** önce video sorularının tamamı, sonra kitabın 16 bölümündeki "Kendimizi Sınayalım" testleri.
 
 ## Kaynaklar ve doğrulama
 
@@ -100,12 +101,15 @@ Elimizdeki 3 denemede (toplam 75 soru) her sorunun kaç kez çıktığı:
 | deneme 2 | 25 soruluk Moodle denemesi, doğru cevapları görünür |
 | deneme 3 | 25 soruluk Moodle denemesi, doğru cevapları işaretli |
 
-- Aynı soru tek kayıtta. 14 soru birden çok denemede çıktı (3 tanesi üçünde de); dosyalarda en çok görülenler üstte.
-- Kaynaklar arasında cevap çelişkisi yok.
 - 101 KOSGEB sorusunun 88 tanesi kitabın "Kendimizi Sınayalım" testlerinde de var ve cevapları kitap anahtarıyla aynı. Kalan 13 sorunun dayanağı kitap metni.
 - Video sorularının resmî bir anahtarı yok. "deneme" etiketi olanların cevabı deneme çıktısında görünüyor; yalnız "derleme" etiketi olanlarınki çalışma sayfasından geliyor.
 
 ## Soru eklemek
 
-Soruyu ait olduğu video veya bölüm dosyasına aynı biçimde ekle, önce soru metnini klasörde aratıp tekrar olmadığını
-kontrol et. Soru zaten varsa yalnızca "Kaç kez soruldu" sayısını artır. Bu sayfadaki sayıları da güncelle. İsim, öğrenci numarası veya not yazma.
+`sorular.json` tek kaynaktır; konu dosyaları ve bu sayfa ondan üretilir, elle düzenleme.
+
+1. Yeni deneme için `sources` altına `deneme N` ekle.
+2. Soru zaten varsa yalnızca `sources` listesine denemeyi ekle. Yoksa sıradaki `id` ile yeni kayıt aç; var olan `id`leri değiştirme, lab'daki ilerleme onlara bağlı. `answer` doğru şıkkın sırasıdır (0 = a).
+3. `python3 olustur.py` çalıştır; tekrar eden soruyu ve eksik alanı yakalar.
+
+Lab sayfası `main` dalını okur, push'tan birkaç dakika sonra güncellenir. İsim, öğrenci numarası veya not yazma.

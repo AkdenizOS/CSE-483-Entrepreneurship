@@ -1,4 +1,4 @@
-# Bölüm 14 — Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim
+# Bölüm 14: Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim
 
 5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Aşağıdakilerden hangisi biçimselleşmenin üstünlükleri arasında yer alma
 
 Biçimselleşme, kurallara ve prosedürlere bağlanmaktır. Kontrol, netlik ve ucuz koordinasyon sağlar; ancak esnekliği azalttığı için yaratıcılığı teşvik etmez, genellikle sınırlar.
 
-Kaynak: kitap s. 334, Kendimizi Sınayalım S2 (anahtarla aynı); LMS sınavında da var: Bölüm 14 S9; görüldüğü yer: derleme.
+Kaynak: Kitap s. 334, Kendimizi Sınayalım S2; LMS Bölüm 14 S9. Görüldüğü yer: derleme.
 
 </details>
 
@@ -44,7 +44,7 @@ Karar alma sürecinde yeni fikirlere en fazla ihtiyaç duyulan aşama aşağıda
 
 Seçeneklerin belirlenmesi, alternatiflerin üretildiği aşamadır; bu yüzden yeni fikirlere en çok burada ihtiyaç duyulur. Sonraki aşamalar var olan seçenekleri sıralar ve seçer.
 
-Kaynak: kitap s. 334, Kendimizi Sınayalım S5 (anahtarla aynı); LMS sınavında da var: Bölüm 14 S6; görüldüğü yer: derleme.
+Kaynak: Kitap s. 334, Kendimizi Sınayalım S5; LMS Bölüm 14 S6. Görüldüğü yer: derleme.
 
 </details>
 
@@ -67,7 +67,7 @@ Aşağıdakilerden hangisi işlevsel yapının üstünlükleri arasında yer al�
 
 İşlevsel yapı benzer işi yapanları bir araya toplar; bu da birim içinde iletişimi ve koordinasyonu kolaylaştırır. Kâr temelli hesap verebilirlik ve müşteriye yakınlık bölümsel yapının üstünlükleridir.
 
-Kaynak: kitap s. 334, Kendimizi Sınayalım S3 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 334, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 </details>
 
@@ -90,7 +90,7 @@ Aşağıdakilerden hangisi özendirici bir ücret sistemidir?
 
 Primli sistem yüksek performansa ek ödeme yapar, bu yüzden çalışanı özendirir. Kritik olay ve ikili karşılaştırma ise ücret sistemi değil, performans değerlendirme yöntemleridir.
 
-Kaynak: kitap s. 335, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 335, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 </details>
 
@@ -113,6 +113,6 @@ Kaynak: kitap s. 335, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü
 
 Matris yapı, işlevsel yapı ile bölümlü yapıyı birleştirir. Çalışan hem bir işlevsel birime bağlıdır hem de bir proje veya ürün yöneticisiyle çalışır.
 
-Kaynak: kitap s. 334, Kendimizi Sınayalım S4 (anahtarla aynı); LMS sınavında da var: Bölüm 14 S7; görüldüğü yer: derleme.
+Kaynak: Kitap s. 334, Kendimizi Sınayalım S4; LMS Bölüm 14 S7. Görüldüğü yer: derleme.
 
 </details>

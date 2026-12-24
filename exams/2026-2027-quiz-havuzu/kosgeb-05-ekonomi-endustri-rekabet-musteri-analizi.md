@@ -1,4 +1,4 @@
-# Bölüm 5 — Ekonomi, Endüstri, Rekabet ve Müşteri Analizi
+# Bölüm 5: Ekonomi, Endüstri, Rekabet ve Müşteri Analizi
 
 7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/05-ekonomi-endustri-rekabet-musteri-analizi.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Yüksek döviz kurları ile ilgili olarak hangi ifade yanlıştır?
 
 Kur yükselince ithal mallar pahalanır, bu yüzden ithalat artmaz, azalma eğilimi gösterir. İhracat ise dövizle satış yapıldığı için artma eğilimindedir.
 
-Kaynak: kitap s. 119, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: deneme 1.
+Kaynak: Kitap s. 119, Kendimizi Sınayalım S2. Görüldüğü yer: deneme 1.
 
 </details>
 
@@ -42,9 +42,9 @@ Sektörler arası farklar incelenirken hangileri daha önemlidir?
 
 **b) a ve c.**
 
-Doğru iki unsur **beklenen teknolojik ilerlemeler** ile **müşterilerin fiyat duyarlılıklarıdır**. "a ve c" ifadesi kitaptaki şık sırasına göredir. Moodle şıkları karıştırdığı için ekrandaki a ve c harflerine bakma, "ikisi birlikte" anlamındaki bu şıkkı seç.
+Doğru iki unsur beklenen teknolojik ilerlemeler ile müşterilerin fiyat duyarlılıklarıdır. "a ve c" ifadesi kitaptaki şık sırasına göredir. Moodle şıkları karıştırdığı için ekrandaki a ve c harflerine bakma, "ikisi birlikte" anlamındaki bu şıkkı seç.
 
-Kaynak: kitap s. 120, Kendimizi Sınayalım S6 (anahtarla aynı); LMS sınavında da var: Bölüm 5 S1; görüldüğü yer: deneme 2.
+Kaynak: Kitap s. 120, Kendimizi Sınayalım S6; LMS Bölüm 5 S1. Görüldüğü yer: deneme 2.
 
 </details>
 
@@ -67,7 +67,7 @@ Hangi sektör döviz kurlarındaki artıştan nispeten olumlu etkilenebilir?
 
 Turizm gelirinin önemli kısmını dövizle elde ederken giderlerinin çoğu TL'dir; bu yüzden kur artışından olumlu etkilenebilir. Diğer sektörler ithal girdiye veya döviz giderine daha bağımlıdır.
 
-Kaynak: kitap s. 121, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavında da var: Bölüm 5 S7; görüldüğü yer: derleme.
+Kaynak: Kitap s. 121, Kendimizi Sınayalım S10; LMS Bölüm 5 S7. Görüldüğü yer: derleme.
 
 </details>
 
@@ -90,7 +90,7 @@ Rekabetle ilgili hangi ifade yanlıştır?
 
 Hiçbir davranış her zaman kazanmayı garanti etmez; "her zaman" ifadesi bu cümleyi yanlış yapar. Kalıcı başarı sürdürülebilir avantajlardan gelir.
 
-Kaynak: kitap s. 120, Kendimizi Sınayalım S3 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 120, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 </details>
 
@@ -113,7 +113,7 @@ Hangisi müşteriler nezdinde pazarlık gücünü artırabilir?
 
 Emsalsiz ürün, yüksek kalite, yüksek tedarikçi değiştirme maliyeti ve müşterinin rekabet gücünü artırmak, firmanın yerine başkasını koymayı zorlaştırır. Yerine başkası ne kadar zor konursa pazarlık gücü o kadar artar.
 
-Kaynak: kitap s. 120, Kendimizi Sınayalım S5 (anahtarla aynı); LMS sınavında da var: Bölüm 5 S3; görüldüğü yer: derleme.
+Kaynak: Kitap s. 120, Kendimizi Sınayalım S5; LMS Bölüm 5 S3. Görüldüğü yer: derleme.
 
 </details>
 
@@ -136,7 +136,7 @@ Hangisi müşteriyi anlama yönünde en önemli beş temel sorudan biri değildi
 
 Temel sorular, sunduğunuz türden ürünün satın alınması ve kullanımıyla ilgilidir: kim, ne zaman, nereden ve nasıl, hangi kriterlerle. Müşterinin başka neler aldığı bunlardan biri değildir.
 
-Kaynak: kitap s. 121, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 121, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>
 
@@ -159,6 +159,6 @@ Endüstri analizinde hangisi beş önemli analiz unsurundan biri değildir?
 
 Endüstri analizi firmanın çevresindeki aktörlere bakar: tedarikçiler, rakipler, müşteriler ve dağıtım kanalı elemanları gibi. Çalışanlar firmanın kendi içindedir, yani iç analizin konusudur.
 
-Kaynak: kitap s. 120, Kendimizi Sınayalım S4 (anahtarla aynı); LMS sınavında da var: Bölüm 5 S6; görüldüğü yer: derleme.
+Kaynak: Kitap s. 120, Kendimizi Sınayalım S4; LMS Bölüm 5 S6. Görüldüğü yer: derleme.
 
 </details>

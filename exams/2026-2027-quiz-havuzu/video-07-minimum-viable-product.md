@@ -21,7 +21,7 @@ At BitSensor, a new feature such as hacker profiles is first released as a very 
 
 Küçük bir ilk sürüm, müşterilerin özelliği kullanıp kullanmadığını ve nasıl kullandığını gösterir. Kararlı hale getirmek için gereken haftalar ancak işe yaradığı görülen özelliğe harcanır.
 
-Kaynak: video 7; görüldüğü yer: derleme, deneme 2, deneme 3.
+Kaynak: Video 7. Görüldüğü yer: derleme, deneme 2, deneme 3.
 
 </details>
 
@@ -44,6 +44,6 @@ A founder took a snow-clearing prototype to the Finnish Arctic Circle for two mo
 
 Hava, buz, kurulum süresi ve fon bitiş tarihi önceden düşünülebilecek risklerdi. Bunlar için plan yapmak, bir şey ters gittiğinde hedefe giden başka bir yol bırakır.
 
-Kaynak: video 7; görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 7. Görüldüğü yer: derleme, deneme 1.
 
 </details>

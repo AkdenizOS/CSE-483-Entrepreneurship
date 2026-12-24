@@ -21,7 +21,7 @@ When presenting a business plan in a pitch, the lecture says two questions need 
 
 Bir sunum, teklifi gerçekten isteyen birilerinin olduğunu (kimin umurunda?) ve bunu sunacak doğru kişinin siz olduğunuzu (neden siz?) göstermelidir. Para, teknoloji ve rakipler bu iki cevabı destekleyen ayrıntılardır.
 
-Kaynak: video 15; görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
 
 </details>
 
@@ -44,7 +44,7 @@ The closing lecture reviews the value proposition, the MVP, the business model, 
 
 Start-up hâlâ işe yarayan şeyi arayan bir yapıdır. Bir adımda öğrenilen, diğerlerini değiştirir; bu yüzden adımlar taşlar yerine oturana kadar tekrarlanır.
 
-Kaynak: video 15; görüldüğü yer: derleme, deneme 2.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 2.
 
 </details>
 
@@ -67,7 +67,7 @@ The lecture describes a paradox in founding a start-up, which also explains why 
 
 Plan yapmak gerekir, ama yeni bir girişim hiçbir zaman plana göre ilerlemez. İyi bir ekip değişime uyum sağlayabilir; jüriler ekibe bu yüzden çok değer verir.
 
-Kaynak: video 15; görüldüğü yer: derleme, deneme 3.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 3.
 
 </details>
 
@@ -90,6 +90,6 @@ A founder lacks some skills the venture needs and plans to develop all of them p
 
 Stevenson girişimciliği, kontrol edilen kaynakların ötesinde fırsat peşinde koşmak olarak tanımlar. Yani eksik beceriler başkalarında bulunabilir; hepsini önce kendinizde geliştirmeniz gerekmez.
 
-Kaynak: video 15; görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1.
 
 </details>

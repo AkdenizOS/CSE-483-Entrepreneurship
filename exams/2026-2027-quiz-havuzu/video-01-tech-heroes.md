@@ -21,7 +21,7 @@ Studies compare how expert entrepreneurs, who have started several businesses, e
 
 Acemiler fikrin ne kadar yeni olduğuna bakar. Deneyimli girişimciler ise fikrin birinin gerçek sorununu çözüp çözmediğine ve ekosistemdeki bir ağa bağlanıp bağlanmadığına bakar.
 
-Kaynak: video 1; görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 1. Görüldüğü yer: derleme, deneme 1.
 
 </details>
 
@@ -44,7 +44,7 @@ The lecture calls the entrepreneur as a heroic individual a myth, and notes that
 
 Beceriler birbirini tamamlasa bile kişiler farklı şeyler isteyebilir. Ekibi ayakta tutan, güdülerin ve değerlerin de daha derin düzeyde birbirini tamamlamasıdır.
 
-Kaynak: video 1; görüldüğü yer: derleme, deneme 3.
+Kaynak: Video 1. Görüldüğü yer: derleme, deneme 3.
 
 </details>
 
@@ -67,6 +67,6 @@ A research group has developed a new nanomaterial that could be used in health, 
 
 Ekibin teknolojisi vardır ama hangi müşteri ihtiyacına hizmet edeceği bilinmez. Bu bilgi laboratuvarda değil, dışarı çıkıp potansiyel müşterilerle konuşarak bulunur.
 
-Kaynak: video 1; görüldüğü yer: derleme, deneme 2.
+Kaynak: Video 1. Görüldüğü yer: derleme, deneme 2.
 
 </details>

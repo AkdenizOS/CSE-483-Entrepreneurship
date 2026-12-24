@@ -21,7 +21,7 @@ The lecture advises defining key performance indicators already in the propositi
 
 Erken belirlenen anahtar performans göstergeleri (KPI, Key Performance Indicators) bir başlangıç noktası sağlar. Zaman içinde izlenmeleri hangi adımların iyileştirileceğini gösterir ve yatırımcıya ilerleme kanıtı sunar.
 
-Kaynak: video 11; görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
 
 </details>
 
@@ -44,7 +44,7 @@ A founder with only an early idea and no customers asks a venture capitalist for
 
 Risk sermayedarları büyüme işaretleri arar: kanıtlanmış talep, rekabet üstünlüğü veya korunabilir bir fikir. Müşterisi olmayan erken bir fikir henüz bunları sunmaz.
 
-Kaynak: video 11; görüldüğü yer: derleme, deneme 3.
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 3.
 
 </details>
 
@@ -67,7 +67,7 @@ A student has a new technology idea but no customers or prototype yet. According
 
 Fikir aşamasında kredi ödeyecek veya yatırımcı çekecek bir şey henüz yoktur. Üniversite veya kamu hibeleri uygundur, çünkü ilkenin çalıştığını göstermeyi (proof of principle) finanse eder.
 
-Kaynak: video 11; görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1.
 
 </details>
 
@@ -90,6 +90,6 @@ Banks provide most of the capital that businesses borrow, yet a young start-up o
 
 Banka faiz kazanır ve kredisinin geri ödenmesini ister, bu yüzden kanıtlanmış nakit akışı arar. Genç bir start-up'ın bunu gösterecek geçmişi azdır.
 
-Kaynak: video 11; görüldüğü yer: derleme, deneme 2.
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 2.
 
 </details>

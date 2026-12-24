@@ -21,7 +21,7 @@ In the United States, snow-clearing contractors are paid per inch of snow they r
 
 İnç başına ücret almak, temizleme işini ekiplerle bizzat yapmak demektir. Kurucu ise müteahhit olmak değil, teknoloji şirketi olarak kalmak istiyordu.
 
-Kaynak: video 10; görüldüğü yer: derleme, deneme 1, deneme 2.
+Kaynak: Video 10. Görüldüğü yer: derleme, deneme 1, deneme 2.
 
 </details>
 
@@ -44,6 +44,6 @@ Nowi Energy weighs two options: selling its sensors to customers in bulk, or off
 
 Her iki durumda da Nowi bir şey üretip kendi müşterisine satar, yani yapı üret-sat (make-sell) modelidir. Toplu satış veya abonelik yalnızca değer yaratma ve değer yakalama eklentilerini değiştirir.
 
-Kaynak: video 10; görüldüğü yer: derleme, deneme 3.
+Kaynak: Video 10. Görüldüğü yer: derleme, deneme 3.
 
 </details>

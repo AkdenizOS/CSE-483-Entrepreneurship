@@ -1,4 +1,4 @@
-# Bölüm 15 — Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri
+# Bölüm 15: Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri
 
 13 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/15-buyume-sureci-ve-stratejileri.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Aşağıdakilerden hangisi imtiyaz verme yönteminin sağlıklı işlemesi için
 
 İmtiyaz (franchising) uzun vadeli bir ortaklıktır ve ancak iki taraf da işbirliğini öne koyarsa yürür. Bireysel çıkarı öne almak ilişkiye zarar verir.
 
-Kaynak: kitap s. 355, Kendimizi Sınayalım S10 (anahtarla aynı); görüldüğü yer: derleme, deneme 2.
+Kaynak: Kitap s. 355, Kendimizi Sınayalım S10. Görüldüğü yer: derleme, deneme 2.
 
 </details>
 
@@ -44,7 +44,7 @@ Firmanın "faaliyette bulunduğu mevcut iş alanları içinde veya benzer konula
 
 Mevcut işe benzer alanlarda yeni işlere girmek ilgili çeşitlendirmedir. Yeni işin mevcut işle bağı olmasaydı ilgisiz çeşitlendirme, tedarikçinin veya dağıtıcının işine girilseydi dikey büyüme olurdu.
 
-Kaynak: kitap s. 355, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme, deneme 3.
+Kaynak: Kitap s. 355, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, deneme 3.
 
 </details>
 
@@ -68,7 +68,7 @@ Bu ifadelerden hareketle ilgili işletme için aşağıdakilerden hangisi söyle
 
 Resmî örgüt yapısının ve muhasebe, üretim, insan kaynakları gibi sistemlerin kurulması, iletişimin resmîleşmesi büyümenin ikinci aşaması olan yönelmeyi anlatır. Bu aşamanın krizi otonomi krizidir.
 
-Kaynak: kitap metni s. 345; görüldüğü yer: deneme 3.
+Kaynak: Kitap metni s. 345. Görüldüğü yer: deneme 3.
 
 </details>
 
@@ -91,7 +91,7 @@ Firmaların gelişmiş ülkedeki teknolojisi ve yetkinlikleri daha gelişmiş bi
 
 Gelişmiş ülkedeki teknolojisi güçlü firma ile iş gücü ucuz olan ülkedeki firmanın üretim için yeteneklerini birleştirmesi üretimi paylaşmadır. Ortak girişimde ise ayrı, bağımsız bir işletme kurulur.
 
-Kaynak: kitap metni s. 352; LMS sınavında da var: Bölüm 15 S2; görüldüğü yer: deneme 3.
+Kaynak: Kitap metni s. 352; LMS Bölüm 15 S2. Görüldüğü yer: deneme 3.
 
 </details>
 
@@ -114,7 +114,7 @@ Uluslararası pazarlara ilk defa girecek hızla büyüyen şirket için en az ri
 
 İhracat yabancı ülkede tesis veya ortaklık gerektirmez, bu yüzden ilk adım için en az riskli ve maliyetli yoldur. Doğrudan yatırım ise en riskli ve maliyetli olandır.
 
-Kaynak: kitap s. 355, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü yer: deneme 3.
+Kaynak: Kitap s. 355, Kendimizi Sınayalım S8. Görüldüğü yer: deneme 3.
 
 </details>
 
@@ -137,7 +137,7 @@ Aşağıdakilerden hangisi büyümenin yönetimi ile ilgili doğru değildir?
 
 Birçok küçük firmanın plan yapmaması, planlamanın onlara faydasız olduğu anlamına gelmez. Planlama yeteneği küçük işletmelerde de daha iyi performansla ilişkilidir; bu yüzden yanlış ifade budur.
 
-Kaynak: kitap s. 355, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 355, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 </details>
 
@@ -160,7 +160,7 @@ Kaynak: kitap s. 355, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü
 
 Ortak girişimde taraflar bağımsız kalır, ancak ayrı bir yeni işletme kurup mülkiyetini, sorumluluklarını, risklerini ve kazancını paylaşır. Birleşme veya satın almada ise özerklik korunmaz.
 
-Kaynak: kitap s. 355, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 355, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>
 
@@ -183,7 +183,7 @@ Yeni ve küçük işletmelerin büyümesinde etkili olan girişimcilik yönelimi
 
 Girişimcilik yönelimi inovasyon, risk alma ve proaktif olmadan oluşur. Odaklanma ve farklılaştırma ise rekabet stratejileridir.
 
-Kaynak: kitap s. 354, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 354, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
@@ -210,7 +210,7 @@ Yukarıda sıralanan ifadelerden hangileri Porter'ın, rekabet avantajına ulaş
 
 Porter'ın jenerik stratejileri maliyet liderliği, farklılaştırma ve odaklanmadır. İletişim ağını genişletme ve teknolojiden yararlanma bunların arasında değildir.
 
-Kaynak: kitap metni s. 343; görüldüğü yer: derleme.
+Kaynak: Kitap metni s. 343. Görüldüğü yer: derleme.
 
 </details>
 
@@ -233,7 +233,7 @@ Aşağıdakilerden hangisi uluslararası pazarlarda faaliyet göstermek için ku
 
 İhracat, lisans sözleşmesi, doğrudan yatırım ile birleşme ve satın alma yabancı pazara giriş yollarıdır. Ürün çeşidini artırmak ise tamamen iç pazarda da yapılabilir; bu yüzden bir giriş yöntemi değildir.
 
-Kaynak: kitap metni s. 352; görüldüğü yer: derleme.
+Kaynak: Kitap metni s. 352. Görüldüğü yer: derleme.
 
 </details>
 
@@ -256,7 +256,7 @@ Porter'a göre bir sektörde beş unsur, firmalar tarafından dikkate alınmalı
 
 Porter'ın beş gücü mevcut işletmeler arası rekabet, pazara yeni girenler, ikame mallar, tedarikçilerin ve müşterilerin pazarlık gücüdür. Bunlar firmanın çevresindeki sektörü anlatır; örgüt yapısı ise firmanın içindedir.
 
-Kaynak: kitap metni s. 342; LMS sınavında da var: Bölüm 15 S9; görüldüğü yer: derleme.
+Kaynak: Kitap metni s. 342; LMS Bölüm 15 S9. Görüldüğü yer: derleme.
 
 </details>
 
@@ -279,7 +279,7 @@ Farklılaştırma stratejisinin temel amacı aşağıdakilerden hangisidir?
 
 Farklılaştırma, müşterinin benzersiz gördüğü bir şey sunar; böylece müşteri sadık kalır ve satışlar artar. Maliyet kontrolü, verimlilik ve düşük maliyet ise maliyet liderliğinin amaçlarıdır.
 
-Kaynak: kitap metni s. 343; görüldüğü yer: derleme.
+Kaynak: Kitap metni s. 343. Görüldüğü yer: derleme.
 
 </details>
 
@@ -302,6 +302,6 @@ Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde ya
 
 Greiner'in büyüme modelinde işletme sırasıyla liderlik, otonomi, kontrol ve bürokrasi krizlerinden geçer. İnovasyon krizi bunlardan biri değildir.
 
-Kaynak: kitap s. 354, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 354, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 </details>

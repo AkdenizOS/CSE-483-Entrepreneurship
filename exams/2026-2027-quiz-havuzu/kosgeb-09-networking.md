@@ -1,4 +1,4 @@
-# Bölüm 9 — Networking (Ağ Kurma)
+# Bölüm 9: Networking (Ağ Kurma)
 
 4 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/09-networking.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Aşağıdakilerden hangisi girişimcinin iki kişiyi tanıştırmasıyla ilgili 
 
 Abartılı övgü beklentiyi yükseltir ve inandırıcılığı zedeler. İyi bir tanıştırma, iki taraf hakkında kısa ve dengeli bilgi verir ve sonrasında geri bildirimle takip edilir.
 
-Kaynak: kitap s. 217, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme, deneme 2.
+Kaynak: Kitap s. 217, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, deneme 2.
 
 </details>
 
@@ -44,7 +44,7 @@ Aşağıdakilerden hangisi girişimcinin sosyal ağlarda etkili bir çevre oluş
 
 Profil fotoğrafı, girişimcinin tanınmasını ve güven vermesini sağlar; bu yüzden eksik olmamalıdır. Diğer seçeneklerin hepsi doğru uygulamalardır.
 
-Kaynak: kitap s. 217, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 217, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
@@ -72,7 +72,7 @@ Yukarıdakilerden hangisi networking’in öncelikli faydaları arasında sayıl
 
 Networking zamanla tanınma, zaman kazanma ve daha kaliteli bir hayat sağlar. Hemen para kazanmak ve bayramlaşmak öncelikli faydaları değildir.
 
-Kaynak: kitap s. 216, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavında da var: Bölüm 9 S9; görüldüğü yer: derleme.
+Kaynak: Kitap s. 216, Kendimizi Sınayalım S3; LMS Bölüm 9 S9. Görüldüğü yer: derleme.
 
 </details>
 
@@ -95,6 +95,6 @@ Kaynak: kitap s. 216, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavınd
 
 Ortaklar mülkiyeti, kararları ve riski baştan itibaren paylaşır. Bu yüzden ortak seçimi girişimin geleceğini diğer paydaşlardan daha çok etkiler.
 
-Kaynak: kitap s. 217, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavında da var: Bölüm 9 S1; görüldüğü yer: derleme.
+Kaynak: Kitap s. 217, Kendimizi Sınayalım S10; LMS Bölüm 9 S1. Görüldüğü yer: derleme.
 
 </details>

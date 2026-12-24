@@ -21,7 +21,7 @@ A building could save about 10% on energy costs by installing many more temperat
 
 Çok sayıda sensör, çok sayıda pil demektir. Pilleri birkaç ayda bir değiştirmek, sağlanan %10 enerji tasarrufundan pahalıya geldiği için iş mantığı çökmüştür.
 
-Kaynak: video 4; görüldüğü yer: derleme, deneme 2, deneme 3.
+Kaynak: Video 4. Görüldüğü yer: derleme, deneme 2, deneme 3.
 
 </details>
 
@@ -44,6 +44,6 @@ BitSensor's technology detects hackers by watching how an application itself is 
 
 Teknoloji müşterinin uygulamasının içinde çalışıyor ve buluttan sunuluyordu. Müşteriler bunu kabul etmezse en iyi dedektör bile satılamazdı; bu yüzden önce bunun doğrulanması gerekiyordu.
 
-Kaynak: video 4; görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 4. Görüldüğü yer: derleme, deneme 1.
 
 </details>

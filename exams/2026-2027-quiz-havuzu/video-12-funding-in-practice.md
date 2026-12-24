@@ -21,7 +21,7 @@ A master's student at Wageningen University with a biotechnology idea for natura
 
 Fikir tez projesine dönüşünce araştırma üniversitenin laboratuvarını, ekipmanını ve malzemesini kullanabilmiştir. Böylece ilkenin kanıtı için önce dışarıdan para bulmak gerekmemiştir.
 
-Kaynak: video 12; görüldüğü yer: derleme, deneme 2, deneme 3.
+Kaynak: Video 12. Görüldüğü yer: derleme, deneme 2, deneme 3.
 
 </details>
 
@@ -44,6 +44,6 @@ The CEO of a company that monitors genetic activity in plants gives advice to fo
 
 Yatırımcı bulmak zaman alır, bu yüzden arayışa paraya acil ihtiyaç duymadan başlanmalıdır. Yatırımcıların kattıkları ve beklentileri de farklıdır, bu nedenle türü dikkatle seçilmelidir.
 
-Kaynak: video 12; görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 12. Görüldüğü yer: derleme, deneme 1.
 
 </details>

@@ -1,4 +1,4 @@
-# Bölüm 16 — İş Planı Geliştirme
+# Bölüm 16: İş Planı Geliştirme
 
 3 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/16-is-plani-gelistirme.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@
 
 Yönetici özeti planın en kısa özetidir: iş fikri, ürün ve hizmetler, hedef müşteriler ve kârlılık hedefleri yer alır. Eğitim bilgisi girişim ekibi bölümünün ayrıntısıdır.
 
-Kaynak: kitap s. 369, Kendimizi Sınayalım S3 (anahtarla aynı); görüldüğü yer: deneme 3.
+Kaynak: Kitap s. 369, Kendimizi Sınayalım S3. Görüldüğü yer: deneme 3.
 
 </details>
 
@@ -44,7 +44,7 @@ Finansal projeksiyonlar için elde edilebilecek en kolay bilgi aşağıdakilerde
 
 Başvuru masrafları bellidir ve ilan edilir, yani doğrudan öğrenilebilir. Satışlar, birim maliyetler ve kârlılık ise tahmin gerektirir.
 
-Kaynak: kitap s. 371, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavında da var: Bölüm 16 S3; görüldüğü yer: derleme.
+Kaynak: Kitap s. 371, Kendimizi Sınayalım S10; LMS Bölüm 16 S3. Görüldüğü yer: derleme.
 
 </details>
 
@@ -67,6 +67,6 @@ Kaynak: kitap s. 371, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavın
 
 İş planında baştan önemsiz sayılabilecek bir bölüm yoktur. Hangisinin öne çıkacağı girişime ve okuyana göre değişir: yatırımcı önce ekibe, banka önce finansal plana bakabilir.
 
-Kaynak: kitap s. 370, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 370, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>

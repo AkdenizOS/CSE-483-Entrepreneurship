@@ -1,4 +1,4 @@
-# Bölüm 3 — Yapılabilirlik Analizi
+# Bölüm 3: Yapılabilirlik Analizi
 
 6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/03-yapilabilirlik-analizi.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Girişimcilerin ilk heyecan aşamasından sonra vardıkları yerin adı hangisid
 
 Ölüm vadisi, ilk heyecandan sonra girişimin gelirinin giderini henüz karşılamadığı, nakit yönünden en kırılgan dönemdir.
 
-Kaynak: kitap s. 82, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: deneme 1.
+Kaynak: Kitap s. 82, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 1.
 
 </details>
 
@@ -44,7 +44,7 @@ Kaynak: kitap s. 82, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü 
 
 Gizli ihtiyaçları müşteri henüz dile getiremez, bu yüzden rakipler de genellikle karşılamamıştır. Yenilikçi ürünler için en geniş alan buradadır.
 
-Kaynak: kitap s. 82, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 82, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>
 
@@ -67,7 +67,7 @@ Hangisi vizyoner kişilerin en belirgin ortak özelliğidir?
 
 Vizyonerler başkalarının henüz göremediği bir geleceği anlatır, bu yüzden çevreleri onları sık sık deli veya çılgın diye niteler. Somut plan ya da akla yatan projeler onları ayıran özellik değildir.
 
-Kaynak: kitap s. 81, Kendimizi Sınayalım S3 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 81, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 </details>
 
@@ -90,9 +90,9 @@ Hangisi iş fikrinin finansal olarak değerlendirilmesi ile ilgili söylenemez?
 
 Cevap anahtarına göre söylenemeyecek ifade, ilk yatırım tutarına başlangıç sermayesi de denildiğidir; anahtar bu iki kavramı aynı saymaz.
 
-**Dikkat:** Kitaptaki "geri dönüş **süreci**, ilk yatırım tutarının ne zaman **yatırılacağını** ifade eder" cümlesi de hatalı görünüyor, ama kitabın anahtarı başlangıç sermayesi şıkkını istiyor. Sınavda anahtarı esas al.
+**Dikkat:** Kitaptaki "geri dönüş süreci, ilk yatırım tutarının ne zaman yatırılacağını ifade eder" cümlesi de hatalı görünüyor, ama kitabın anahtarı başlangıç sermayesi şıkkını istiyor. Sınavda anahtarı esas al.
 
-Kaynak: kitap s. 82, Kendimizi Sınayalım S5 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 82, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 </details>
 
@@ -115,7 +115,7 @@ Hangisi yapılabilirlik analizinin bileşenlerinden değildir?
 
 Yapılabilirlik analizi pazarın ihtiyaç ve talebine, kurucu ekibin geçmişine ve yatırımın geri dönüşüne bakar. Ekip üyelerinin hobileri bunun parçası değildir.
 
-Kaynak: kitap s. 81, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 81, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
@@ -138,6 +138,6 @@ Aşağıdakilerden hangisi iş fikrinin başarısız olmasının sebeplerinden b
 
 Tüm kaynaklar hazır olmadan harekete geçmek girişimciliğin doğal parçasıdır. Yanlış ekip, zayıf iş modeli, fazla sermaye yatırmak ve çok geniş hedef kitle ise başarısızlık nedenleridir.
 
-Kaynak: kitap s. 81, Kendimizi Sınayalım S1 (anahtarla aynı); LMS sınavında da var: Bölüm 3 S10; görüldüğü yer: derleme.
+Kaynak: Kitap s. 81, Kendimizi Sınayalım S1; LMS Bölüm 3 S10. Görüldüğü yer: derleme.
 
 </details>

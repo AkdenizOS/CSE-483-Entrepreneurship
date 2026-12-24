@@ -1,4 +1,4 @@
-# Bölüm 6 — Hukuki Altyapı
+# Bölüm 6: Hukuki Altyapı
 
 5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Limited şirkette yönetim ve temsil yetkisi kime aittir?
 
 Limited şirkette yönetim ve temsil yetkisi müdüre (veya müdürlere) aittir. Ortaklar yalnızca ortak oldukları için bu yetkiye sahip olmaz, ancak bir ortak müdür olarak atanabilir.
 
-Kaynak: kitap s. 138, Kendimizi Sınayalım S7 (anahtarla aynı); LMS sınavında da var: Bölüm 6 S10; görüldüğü yer: derleme, deneme 1.
+Kaynak: Kitap s. 138, Kendimizi Sınayalım S7; LMS Bölüm 6 S10. Görüldüğü yer: derleme, deneme 1.
 
 </details>
 
@@ -44,7 +44,7 @@ Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?
 
 Cevap anahtarına göre "sermayenin tamamının taahhüt edilmesi gerekir" anlamı, sermaye taahhüdünden çıkarılamaz. Taahhüt, belirli bir tutarı koyma sözüdür ve sorumluluk bu tutarla ilişkilendirilir.
 
-Kaynak: kitap s. 138, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 138, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
@@ -67,7 +67,7 @@ Aşağıdakilerden hangisi marka olabilir?
 
 Bir işletmenin mal veya hizmetini diğerlerinden ayırt eden her işaret marka olabilir: sözcükler, sayılar, renkler ve şekiller dahil.
 
-Kaynak: kitap s. 138, Kendimizi Sınayalım S10 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 138, Kendimizi Sınayalım S10. Görüldüğü yer: derleme.
 
 </details>
 
@@ -90,7 +90,7 @@ Aşağıdakilerden hangisi “basiretli davranma” kavramına en yakındır?
 
 Basiretli davranmak öngörülü, dikkatli ve ölçülü olmaktır. Risk almak veya cesur olmak bu kavramın karşılığı değildir.
 
-Kaynak: kitap s. 138, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 138, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>
 
@@ -113,6 +113,6 @@ Aşağıdaki teşebbüslerden hangisini gerçek kişi tacirler kuramaz?
 
 Türkiye'de banka, izin alınarak anonim şirket şeklinde kurulmak zorundadır; bu yüzden gerçek kişi tacir banka kuramaz. Diğer faaliyetler gerçek kişilere açıktır.
 
-Kaynak: kitap s. 137, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 137, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>

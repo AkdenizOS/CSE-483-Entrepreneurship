@@ -1,4 +1,4 @@
-# Bölüm 13 — Fikri Mülkiyet Hakları
+# Bölüm 13: Fikri Mülkiyet Hakları
 
 9 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/13-fikri-mulkiyet-haklari.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Patent tescil süreçlerine başlamadan önce ilgili buluşa ilişkin “Ön Ara
 
 Google Patent ile Türk, ABD ve Avrupa patent ofisleri aranabilir patent kayıtları sunar. Avrupa Birliği ise siyasi bir birliktir, patent araştırma kaynağı değildir.
 
-Kaynak: kitap s. 313, Kendimizi Sınayalım S9 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S7; görüldüğü yer: derleme, deneme 1.
+Kaynak: Kitap s. 313, Kendimizi Sınayalım S9; LMS Bölüm 13 S7. Görüldüğü yer: derleme, deneme 1.
 
 </details>
 
@@ -44,7 +44,7 @@ Buluşları korumak için kullanılan Patent ile Faydalı Model arasındaki teme
 
 Patent yenilik, buluş basamağı ve sanayiye uygulanabilirlik ister; faydalı modelde buluş basamağı aranmaz. Koruma süresi patentte 20, faydalı modelde 10 yıldır, yani patentinki daha uzundur.
 
-Kaynak: kitap s. 312, Kendimizi Sınayalım S2 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S5; görüldüğü yer: deneme 3.
+Kaynak: Kitap s. 312, Kendimizi Sınayalım S2; LMS Bölüm 13 S5. Görüldüğü yer: deneme 3.
 
 </details>
 
@@ -67,7 +67,7 @@ Aşağıda bazı geleneksel ürün adları ve bunlara ilişkin Coğrafi İşaret
 
 Coğrafi işaret bir yörenin üreticilerine ortak olarak aittir; başvuruyu üretici grupları, kamu kurumları ve meslek kuruluşları yapar. Tek bir özel şirket, ürünün tek üreticisi olmadıkça başvuramaz.
 
-Kaynak: kitap s. 313, Kendimizi Sınayalım S6 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S9; görüldüğü yer: derleme.
+Kaynak: Kitap s. 313, Kendimizi Sınayalım S6; LMS Bölüm 13 S9. Görüldüğü yer: derleme.
 
 </details>
 
@@ -90,7 +90,7 @@ Buluşların Patent tescili ile korunması sürecinde incelenen patentlenebilirl
 
 Sanayiye uygulanabilirlik, buluşun sanayinin herhangi bir dalında üretilebilir veya kullanılabilir olmasıdır. Bilinen tekniği aşmak ise yenilik ve buluş basamağı kriterleriyle ilgilidir.
 
-Kaynak: kitap s. 313, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 313, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
@@ -113,7 +113,7 @@ Telif Hakları’na ilişkin olarak aşağıdaki ifadelerden hangisi yanlıştı
 
 Telif hakkı, eser yaratıldığı anda kendiliğinden doğar. Tescil isteğe bağlıdır ve hakkı doğurmaz; bu yüzden yanlış ifade budur.
 
-Kaynak: kitap s. 312, Kendimizi Sınayalım S5 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 312, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 </details>
 
@@ -136,7 +136,7 @@ Bir firmanın mevcut durumda kullandığı Markaya ilişkin koruma süresi sona 
 
 Marka koruması 10 yıldır ve yenilenebilir. Süre dolduktan sonra da altı ay içinde yenileme başvurusu yapılabilir. Marka, patente veya faydalı modele dönüştürülemez.
 
-Kaynak: kitap s. 312, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S2; görüldüğü yer: derleme.
+Kaynak: Kitap s. 312, Kendimizi Sınayalım S3; LMS Bölüm 13 S2. Görüldüğü yer: derleme.
 
 </details>
 
@@ -159,7 +159,7 @@ Türkiye’de Sınai Hakların (Patent, Faydalı Model, Marka, Tasarım, Coğraf
 
 Türkiye'de sınai hakları TÜRKPATENT tescil eder. Kültür ve Turizm Bakanlığı telif haklarıyla ilgilenir; TÜBİTAK ve KOSGEB ise tescil değil, destek sağlar.
 
-Kaynak: kitap s. 313, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 313, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 </details>
 
@@ -182,7 +182,7 @@ Bir buluşun kime ait olduğunu gösteren ve buluş sahibine çeşitli haklar sa
 
 Patent, buluşun kime ait olduğunu gösterir ve sahibine haklar sağlar. Marka işaretleri, tasarım görünümü, telif ise fikir ve sanat eserlerini korur.
 
-Kaynak: kitap s. 312, Kendimizi Sınayalım S1 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 312, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 </details>
 
@@ -205,6 +205,6 @@ Tescilli tasarımların koruma süresine ilişkin olarak aşağıdaki ifadelerde
 
 Türkiye'de tescilli tasarım, başvuru tarihinden itibaren 5 yıl korunur ve beşer yıllık yenilemelerle toplam 25 yıla kadar uzatılabilir. 10 yılda bir yenilenen marka ile karıştırmayın.
 
-Kaynak: kitap s. 313, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S8; görüldüğü yer: derleme.
+Kaynak: Kitap s. 313, Kendimizi Sınayalım S10; LMS Bölüm 13 S8. Görüldüğü yer: derleme.
 
 </details>

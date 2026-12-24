@@ -1,4 +1,4 @@
-# Bölüm 12 — Yenilik Yönetimi
+# Bölüm 12: Yenilik Yönetimi
 
 7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/12-yenilik-yonetimi.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Aşağıdaki bireylerin yenilik sürecinde üstlendikleri rollerden hangisi yeni
 
 Sponsorlar yeniliğe arka çıkar: destek verir ve yeni fikirlerin doğabileceği zemini hazırlar. Fikir üreticileri fikrin kendisini ortaya koyar, proje yöneticileri ise işi yürütür.
 
-Kaynak: kitap s. 295, Kendimizi Sınayalım S8 (anahtarla aynı); LMS sınavında da var: Bölüm 12 S2; görüldüğü yer: derleme, deneme 1.
+Kaynak: Kitap s. 295, Kendimizi Sınayalım S8; LMS Bölüm 12 S2. Görüldüğü yer: derleme, deneme 1.
 
 </details>
 
@@ -44,7 +44,7 @@ Kaynak: kitap s. 295, Kendimizi Sınayalım S8 (anahtarla aynı); LMS sınavınd
 
 Daha önce olmayan bir şey geliştirmek radikal yeniliktir; aşamalı yenilik var olanı kademeli olarak iyileştirir.
 
-Kaynak: kitap s. 294, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavında da var: Bölüm 12 S4; görüldüğü yer: deneme 2.
+Kaynak: Kitap s. 294, Kendimizi Sınayalım S3; LMS Bölüm 12 S4. Görüldüğü yer: deneme 2.
 
 </details>
 
@@ -71,7 +71,7 @@ Yenilik ve girişimcilik ile ilgili yukarıda yer alan ifadelerden hangisi veya 
 
 I, II ve III doğrudur. IV yanlıştır, çünkü yeniliğin yalnızca girişimciye veya işletmeye değil, müşteriye ve topluma da fayda sağlaması beklenir.
 
-Kaynak: kitap s. 294, Kendimizi Sınayalım S1 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 294, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 </details>
 
@@ -94,7 +94,7 @@ Aşağıdakilerden hangisi başarılı bir yeniliğin özelliklerinde biri olara
 
 Başarılı yenilik hem teknolojiyi hem pazarı gözetir. Teknolojiyi pazarı takip etmekten üstün tutmak sık görülen bir başarısızlık nedenidir; bu yüzden bu ifade özellik sayılamaz.
 
-Kaynak: kitap s. 295, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 295, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 </details>
 
@@ -117,7 +117,7 @@ Kaynak: kitap s. 295, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü
 
 Tüm birimlerin birlikte ve uyumlu çalışması, fonksiyonlar arası bütünleşme demektir. Cümle rekabeti, çevreyi veya problem çözmeyi vurgulamaz.
 
-Kaynak: kitap s. 294, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 294, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
@@ -140,7 +140,7 @@ Aşağıdakilerden hangisi yenilikçi bir örgüt kültürü inşa etmek için y
 
 Yenilik, denemekten ve bazen başarısız olmaktan çekinmeyen insanlar ister. Kapsamlı cezalandırma, çalışanların riskten kaçmasına ve hatalarını saklamasına yol açar; bilgi akışı, katılım ve değişime destek ise yeni fikirleri teşvik eder.
 
-Kaynak: kitap s. 295, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 295, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 </details>
 
@@ -163,6 +163,6 @@ Aşağıdakilerin hangisi yeniliğin içsel kaynaklarından biridir?
 
 İçsel kaynak işletmenin kendi içindedir; seçeneklerden yalnızca pazarlama birimi böyledir. Tedarikçiler, üniversiteler, müşteriler ve yenilik toplulukları dışsal kaynaklardır.
 
-Kaynak: kitap s. 295, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 295, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>

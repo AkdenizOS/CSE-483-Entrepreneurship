@@ -1,4 +1,4 @@
-# Bölüm 4 — İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları
+# Bölüm 4: İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları
 
 6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/04-is-modelleri-musteriler-deger-onerileri.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Aşağıdakilerden hangisi Kanvas İş Modelinin yapıtaşlarından değildir?
 
 Dokuz yapıtaşı şunlardır: müşteri kesitleri, değer önerileri, kanallar, müşteri ilişkileri, gelir kaynakları, kilit kaynaklar, kilit etkinlikler, kilit ortaklar ve maliyet yapısı. "Pazarlama yapısı" bunlardan biri değildir.
 
-Kaynak: kitap s. 98, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 98, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
@@ -44,7 +44,7 @@ Aşağıdakilerden hangisi Müşteri Kesitleri tanımlamak için yaygın olarak 
 
 Yaygın kesitleme kriterleri coğrafi, demografik, psikografik ve davranışsaldır. "Bilişsel" bunlardan biri değildir.
 
-Kaynak: kitap s. 98, Kendimizi Sınayalım S3 (anahtarla aynı); LMS sınavında da var: Bölüm 4 S4; görüldüğü yer: derleme.
+Kaynak: Kitap s. 98, Kendimizi Sınayalım S3; LMS Bölüm 4 S4. Görüldüğü yer: derleme.
 
 </details>
 
@@ -68,7 +68,7 @@ Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?
 
 Alıcı ile satıcıyı buluşturup gerçekleşen işlemlerden komisyon almak pazar yeri modelidir.
 
-Kaynak: kitap s. 99, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 99, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 </details>
 
@@ -91,7 +91,7 @@ Kişilik, İlgi alanları, Hobiler, Değerler gibi özelliklere göre yapılan m
 
 Kişilik, ilgi alanları, hobiler ve değerler yaşam tarzını ve psikolojiyi anlatır; bu psikografik kesitlemedir. Demografik kesitleme yaş, cinsiyet ve gelir gibi verilere dayanır.
 
-Kaynak: kitap s. 99, Kendimizi Sınayalım S4 (anahtarla aynı); LMS sınavında da var: Bölüm 4 S2; görüldüğü yer: derleme.
+Kaynak: Kitap s. 99, Kendimizi Sınayalım S4; LMS Bölüm 4 S2. Görüldüğü yer: derleme.
 
 </details>
 
@@ -115,7 +115,7 @@ Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?
 
 Kullanıcı ödeme yapmaz; gelir, ona ürününü tanıtmak isteyen başkalarından gelir. Bu, reklam destekli modeldir.
 
-Kaynak: kitap s. 99, Kendimizi Sınayalım S8 (anahtarla aynı); LMS sınavında da var: Bölüm 4 S10; görüldüğü yer: derleme.
+Kaynak: Kitap s. 99, Kendimizi Sınayalım S8; LMS Bölüm 4 S10. Görüldüğü yer: derleme.
 
 </details>
 
@@ -139,6 +139,6 @@ Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?
 
 Bu, yem ve olta modelidir: ilk ürün ucuza satılır (yem), gelir düzenli olarak alınması gereken üründen (olta) gelir. Ucuz yazıcı ve pahalı kartuş tipik bir örnektir.
 
-Kaynak: kitap s. 99, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 99, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>

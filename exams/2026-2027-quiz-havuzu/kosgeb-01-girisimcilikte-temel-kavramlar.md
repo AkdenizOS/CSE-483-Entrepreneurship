@@ -1,4 +1,4 @@
-# Bölüm 1 — Girişimcilikte Temel Kavramlar
+# Bölüm 1: Girişimcilikte Temel Kavramlar
 
 3 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Aşağıdakilerden hangisi başarılı bir girişimcinin sahip olması gereken e
 
 Liderlik, öz-yeterlilik, risk alma ve yenilikçilik başarılı girişimcinin özellikleridir. Stres ise girişimcinin yaşadığı bir durumdur, sahip olması gereken bir özellik değildir.
 
-Kaynak: kitap s. 45, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: derleme, deneme 2.
+Kaynak: Kitap s. 45, Kendimizi Sınayalım S4. Görüldüğü yer: derleme, deneme 2.
 
 </details>
 
@@ -44,7 +44,7 @@ Kişinin kendisinin ve ailesinin geleceğini güvence altına almak amacıyla gi
 
 Kendisinin ve ailesinin geleceğini güvence altına alma isteği güvenliğe yönelik motivasyondur. "Çevresel motivasyonlar" kitaptaki dört grup arasında yoktur.
 
-Kaynak: kitap s. 45, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: deneme 3.
+Kaynak: Kitap s. 45, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 3.
 
 </details>
 
@@ -67,6 +67,6 @@ Aşağıdakilerden hangisi girişimcilik sürecinin aşamaları arasında yer al
 
 Süreç fırsatların tespiti, iş planının oluşturulması, kaynakların bulunması ile büyüme ve çıkış aşamalarından oluşur. Örgütleme ise bu sürecin aşaması değil, bir yönetim fonksiyonudur.
 
-Kaynak: kitap s. 45, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 45, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 </details>

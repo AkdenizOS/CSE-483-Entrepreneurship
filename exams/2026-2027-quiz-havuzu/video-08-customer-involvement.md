@@ -21,7 +21,7 @@ The founder of Zappos photographed shoes in local stores, put the pictures onlin
 
 Ayakkabıyı ancak sipariş gelince satın almak stok, depo veya yazılım gerektirmiyordu. Böylece en riskli varsayım, yani insanların internetten ayakkabı alıp almayacağı, en az çabayla test edildi.
 
-Kaynak: video 8; görüldüğü yer: derleme, deneme 1, deneme 2.
+Kaynak: Video 8. Görüldüğü yer: derleme, deneme 1, deneme 2.
 
 </details>
 
@@ -44,7 +44,7 @@ A team puts up a landing page that describes its planned product and counts how 
 
 Kayıt olmak neredeyse bedavadır. İnsanlar bunu bile yapmıyorsa ileride ödeme yapmaları pek olası değildir; bu yüzden sayfa ilgiyi ucuza test eder.
 
-Kaynak: video 8; görüldüğü yer: derleme, deneme 2, deneme 3.
+Kaynak: Video 8. Görüldüğü yer: derleme, deneme 2, deneme 3.
 
 </details>
 
@@ -67,7 +67,7 @@ The lecture defines a minimum viable product as a prototype with a minimum featu
 
 MVP (Minimum Viable Product, minimum uygulanabilir ürün) bir öğrenme aracıdır. Müşteriden çözüm hakkında erken geri bildirim almak için az özellikle yapılır; büyük ölçekte satış sonraki iştir.
 
-Kaynak: video 8; görüldüğü yer: derleme, deneme 3.
+Kaynak: Video 8. Görüldüğü yer: derleme, deneme 3.
 
 </details>
 
@@ -90,6 +90,6 @@ Zappos and the early Airbnb are both MVPs in which customers receive a real solu
 
 Wizard of Oz MVP'de müşteri işi teknolojinin yaptığını sanır, oysa perde arkasında insanlar yapar. Concierge MVP'de ise müşteri hizmeti insanların verdiğini bilir.
 
-Kaynak: video 8; görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 8. Görüldüğü yer: derleme, deneme 1.
 
 </details>

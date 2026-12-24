@@ -1,4 +1,4 @@
-# Bölüm 7 — Girişimin Etik Temelleri
+# Bölüm 7: Girişimin Etik Temelleri
 
 5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/07-girisimin-etik-temelleri.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çı
 
 Bireysel sorumluluk (ürün, üretim, tedarik, satış sonrası) yerine getirilmezse zararı toplum da görür; bu toplumsal maliyetler sosyal sorumluluk alanına girer.
 
-Kaynak: kitap s. 152, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: deneme 1.
+Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1.
 
 </details>
 
@@ -44,7 +44,7 @@ Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın dü
 
 Ahlak, bireysel ve toplumsal gündelik yaşamı düzenleyen kurallar bütünüdür. Etik ise bu kuralları inceleyen felsefi alandır; bu yüzden kolayca karıştırılır.
 
-Kaynak: kitap s. 152, Kendimizi Sınayalım S1 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 </details>
 
@@ -67,7 +67,7 @@ Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bi
 
 Girişimin etik temelleri ahlaki değerlere ve hukuk normlarına dayanır. Sosyal ve bireysel sorumluluklar bu temelin üzerine kurulur.
 
-Kaynak: kitap s. 152, Kendimizi Sınayalım S5 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 </details>
 
@@ -90,7 +90,7 @@ Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zaman
 
 İnsanlara emeğinin karşılığını zamanında vermek hakkaniyetle, yani adil olmakla ilgilidir. Soruda geçen "sorumluluk" kelimesi yüzünden "Sorumluluk bilinci" şıkkı kolayca karıştırılır.
 
-Kaynak: kitap s. 153, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 153, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
@@ -113,6 +113,6 @@ Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim,
 
 Bunlar girişimin kendi iş konusu için yürüttüğü görevlerdir, bu yüzden bireysel sorumluluk sayılır. Sosyal sorumluluk toplumun geneline, yasal sorumluluk ise yasalara uymaya ilişkindir.
 
-Kaynak: kitap s. 152, Kendimizi Sınayalım S3 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 152, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 </details>

@@ -1,4 +1,4 @@
-# Bölüm 2 — Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme
+# Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme
 
 5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md). Havuzun geneli: [README](README.md).
 
@@ -21,7 +21,7 @@ Aşağıdakilerden hangisi müşterilerin “Yapılacak İşler Yönetimine” u
 
 Yapılacak iş, müşterinin aracını değil amacını anlatır. Amaç müzik dinlemektir; radyo, CD, MP3 ve mobil uygulama bunun farklı çözümleridir.
 
-Kaynak: kitap s. 59, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 59, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 </details>
 
@@ -44,7 +44,7 @@ Aşağıdakilerden hangisi teknolojinin gelişmesi ile ortaya çıkmış bir ino
 
 Cevap anahtarına göre cevap 3 boyutlu yazıcıdır: teknolojinin ilerlemesiyle mümkün olan yeni bir fiziksel üründür. Diğer seçenekler internet sitesi veya çevrim içi hizmet türleridir.
 
-Kaynak: kitap s. 60, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavında da var: Bölüm 2 S8; görüldüğü yer: derleme.
+Kaynak: Kitap s. 60, Kendimizi Sınayalım S10; LMS Bölüm 2 S8. Görüldüğü yer: derleme.
 
 </details>
 
@@ -67,7 +67,7 @@ Aşağıdakilerden hangisi doğrudur?
 
 Gerçek bir ihtiyaç ve pazar yoksa iyi girişimci, iyi fikir, iyi ürün veya para tek başına yetmez. Bu yüzden önce ihtiyaç ve pazar test edilir.
 
-Kaynak: kitap s. 60, Kendimizi Sınayalım S9 (anahtarla aynı); LMS sınavında da var: Bölüm 2 S5; görüldüğü yer: derleme.
+Kaynak: Kitap s. 60, Kendimizi Sınayalım S9; LMS Bölüm 2 S5. Görüldüğü yer: derleme.
 
 </details>
 
@@ -90,7 +90,7 @@ Aşağıdakilerden hangisi temel bir inovasyon kaynağı değildir?
 
 Pazar trendleri, teknoloji, müşteri ve regülasyonlar yeniliğe yol açan yeni ihtiyaçlar veya imkânlar doğurur. Aile girişimciye destek olabilir, ancak temel bir inovasyon kaynağı sayılmaz.
 
-Kaynak: kitap s. 59, Kendimizi Sınayalım S5 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 59, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 </details>
 
@@ -113,6 +113,6 @@ Aşağıdakilerden hangisi inovasyon çeşidi değildir?
 
 İnovasyon bir şeyi yeni bir yolla yapmaktır: organizasyonda, iş modelinde, müşteri deneyiminde veya satış kanalında. Yalnızca fiyatı artırmak veya düşürmek yeni bir şey ortaya koymaz.
 
-Kaynak: kitap s. 59, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: derleme.
+Kaynak: Kitap s. 59, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 </details>

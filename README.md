@@ -53,7 +53,8 @@ the final its *İleri Girişimcilik* training. [`kosgeb/`](kosgeb/README.md) has
 (PDF) and a study note for each of its 16 chapters, with video summaries and the book's own
 self-test answers. [`exams/undated-kosgeb-sinav3/`](exams/undated-kosgeb-sinav3/) holds material a
 previous student collected for an exam on it. [`exams/2026-2027-quiz-havuzu/`](exams/2026-2027-quiz-havuzu/)
-has 140 Moodle quiz questions with answers, sorted by course video and KOSGEB chapter.
+has the Moodle quiz questions with answers, sorted by course video and KOSGEB chapter; solve them as a
+quiz on the [lab page](https://akdenizos.org/lab/cse-483/quiz-havuzu.html).
 
 **5. Write under your own `## Notes — <Name> (<term>)` heading** at the bottom of each week note.
 

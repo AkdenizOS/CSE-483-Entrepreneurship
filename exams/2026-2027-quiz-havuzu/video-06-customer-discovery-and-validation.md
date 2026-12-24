@@ -21,7 +21,7 @@ Amsterdam Airport Schiphol told the founder of a snow-compressing machine that t
 
 Havalimanı teknolojiyi beğenmiş, etrafında kurgulanan makineyi beğenmemiştir. Teknolojinin ayrıca müşterinin koşullarına uygun bir ürüne dönüştürülmesi gerekir.
 
-Kaynak: video 6; görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
+Kaynak: Video 6. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
 
 </details>
 
@@ -44,6 +44,6 @@ A ticketing start-up serves theatre, business events, festivals and sports, and 
 
 Temel ürün aynıdır, ancak her segmente ulaşma, satış yapma ve sunulan özellikler farklıdır. Örneğin koltuk seçimi tiyatroda önemlidir, festivalde değildir. Onları ayrı segment yapan bu farklardır.
 
-Kaynak: video 6; görüldüğü yer: derleme.
+Kaynak: Video 6. Görüldüğü yer: derleme.
 
 </details>
