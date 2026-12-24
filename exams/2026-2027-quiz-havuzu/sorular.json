@@ -6,7 +6,8 @@
   "deneme 3": "25 soruluk Moodle denemesi, doğru cevapları işaretli",
   "deneme 4": "25 soruluk Moodle denemesi, doğru cevapları işaretli",
   "deneme 5": "25 soruluk Moodle denemesinin metin dökümü, doğru cevapları yazılı",
-  "deneme 6": "20 soruluk metin dökümü, doğru cevapları yazılı; konu dağılımı 5 sorusu eksik bir denemeye uyuyor"
+  "deneme 6": "20 soruluk metin dökümü, doğru cevapları yazılı; konu dağılımı 5 sorusu eksik bir denemeye uyuyor",
+  "deneme 7": "25 soruluk Moodle denemesinin metin dökümü, doğru cevapları yazılı"
  },
  "topics": [
   {
@@ -233,7 +234,8 @@
     "derleme",
     "deneme 1",
     "deneme 4",
-    "deneme 5"
+    "deneme 5",
+    "deneme 7"
    ]
   },
   {
@@ -294,7 +296,8 @@
    "ref": "Video 2",
    "sources": [
     "derleme",
-    "deneme 1"
+    "deneme 1",
+    "deneme 7"
    ]
   },
   {
@@ -359,7 +362,8 @@
     "derleme",
     "deneme 1",
     "deneme 3",
-    "deneme 6"
+    "deneme 6",
+    "deneme 7"
    ]
   },
   {
@@ -425,7 +429,8 @@
     "derleme",
     "deneme 3",
     "deneme 4",
-    "deneme 5"
+    "deneme 5",
+    "deneme 7"
    ]
   },
   {
@@ -469,7 +474,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 6"
+    "deneme 6",
+    "deneme 7"
    ]
   },
   {
@@ -492,7 +498,8 @@
     "deneme 1",
     "deneme 2",
     "deneme 4",
-    "deneme 6"
+    "deneme 6",
+    "deneme 7"
    ]
   },
   {
@@ -576,7 +583,8 @@
    "sources": [
     "derleme",
     "deneme 4",
-    "deneme 5"
+    "deneme 5",
+    "deneme 7"
    ]
   },
   {
@@ -620,7 +628,8 @@
     "derleme",
     "deneme 1",
     "deneme 5",
-    "deneme 6"
+    "deneme 6",
+    "deneme 7"
    ]
   },
   {
@@ -686,7 +695,8 @@
    "sources": [
     "derleme",
     "deneme 3",
-    "deneme 6"
+    "deneme 6",
+    "deneme 7"
    ]
   },
   {
@@ -707,7 +717,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 5"
+    "deneme 5",
+    "deneme 7"
    ]
   },
   {
@@ -729,7 +740,8 @@
     "derleme",
     "deneme 1",
     "deneme 3",
-    "deneme 4"
+    "deneme 4",
+    "deneme 7"
    ]
   },
   {
@@ -751,7 +763,8 @@
     "derleme",
     "deneme 1",
     "deneme 3",
-    "deneme 5"
+    "deneme 5",
+    "deneme 7"
    ]
   },
   {
@@ -838,7 +851,8 @@
    "ref": "Video 10",
    "sources": [
     "derleme",
-    "deneme 3"
+    "deneme 3",
+    "deneme 7"
    ]
   },
   {
@@ -881,7 +895,8 @@
    "sources": [
     "derleme",
     "deneme 3",
-    "deneme 5"
+    "deneme 5",
+    "deneme 7"
    ]
   },
   {
@@ -925,7 +940,8 @@
     "derleme",
     "deneme 2",
     "deneme 4",
-    "deneme 5"
+    "deneme 5",
+    "deneme 7"
    ]
   },
   {
@@ -947,7 +963,8 @@
     "derleme",
     "deneme 2",
     "deneme 3",
-    "deneme 5"
+    "deneme 5",
+    "deneme 7"
    ]
   },
   {
@@ -994,7 +1011,8 @@
     "deneme 3",
     "deneme 4",
     "deneme 5",
-    "deneme 6"
+    "deneme 6",
+    "deneme 7"
    ]
   },
   {
@@ -1037,7 +1055,8 @@
     "derleme",
     "deneme 3",
     "deneme 5",
-    "deneme 6"
+    "deneme 6",
+    "deneme 7"
    ]
   },
   {
@@ -1248,7 +1267,8 @@
    "why": "Gizli ihtiyaçları müşteri henüz dile getiremez, bu yüzden rakipler de genellikle karşılamamıştır. Yenilikçi ürünler için en geniş alan buradadır.",
    "ref": "Kitap s. 82, Kendimizi Sınayalım S9",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 7"
    ]
   },
   {
@@ -1807,7 +1827,8 @@
    "ref": "Kitap s. 185, Kendimizi Sınayalım S2",
    "sources": [
     "derleme",
-    "deneme 5"
+    "deneme 5",
+    "deneme 7"
    ]
   },
   {
@@ -2114,7 +2135,8 @@
    "why": "Asit-test oranı stokları hesaba katmaz: (dönen varlıklar − stoklar) ÷ kısa vadeli borçlar. Cari oran stokları da içerir; nakit oran ise yalnızca nakit ve benzeri varlıklara bakar.",
    "ref": "Kitap s. 238, Kendimizi Sınayalım S9",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 7"
    ]
   },
   {
@@ -3116,6 +3138,82 @@
     "deneme 6"
    ],
    "note": "\"Parasızlıktan kapanmıştır\" şıkkı da tartışmalı görünür, ama kitabın anahtarı onu doğru ifade sayıyor."
+  },
+  {
+   "id": "q147",
+   "topic": "kosgeb-11",
+   "lang": "tr",
+   "stem": "Aşağıdakilerden hangisi girişimcilere destek veren kamu kurum ve kuruluşları arasında yer almaz?",
+   "options": [
+    "TÜBİTAK",
+    "Radyo Televizyon Üst Kurulu (RTÜK)",
+    "Kalkınma ajansları",
+    "KOSGEB",
+    "İş Geliştirme Merkezi (İŞGEM)"
+   ],
+   "answer": 1,
+   "why": "KOSGEB, TÜBİTAK ve kalkınma ajansları girişimcilere destek verir; İŞGEM de KOSGEB'in destek yapılarındandır. RTÜK ise radyo ve televizyon yayınlarını denetler, girişimci desteklemez.",
+   "ref": "Kitap metni s. 265-267",
+   "sources": [
+    "deneme 7"
+   ]
+  },
+  {
+   "id": "q148",
+   "topic": "kosgeb-11",
+   "lang": "tr",
+   "stem": "Faktoring şirketinin girişimciye sadece finansman hizmeti sunduğu, faktoring firmasının faturadan vadeye kadar olan faiz ve masrafı düşerek girişimciye ön ödeme yaptığı, tahsilatı girişimcinin yürüttüğü faktoring türü aşağıdakilerden hangisidir?",
+   "options": [
+    "İştira faktoringi",
+    "Fatura iskontosu",
+    "Kısmi faktoring",
+    "Vade faktoringi",
+    "Tam hizmet faktoringi"
+   ],
+   "answer": 1,
+   "why": "Fatura iskontosunda faktoring şirketi yalnızca finansman verir, tahsilatı girişimci yapar. Vade faktoringi bunun tersidir: yalnızca tahsilat vardır, ön ödeme yoktur. Tam hizmet faktoringi ikisini de içerir.",
+   "ref": "Kitap metni s. 262",
+   "sources": [
+    "deneme 7"
+   ]
+  },
+  {
+   "id": "q149",
+   "topic": "kosgeb-15",
+   "lang": "tr",
+   "stem": "Aşağıdakilerden hangisi yeni ve küçük işletmenin kaynakları ile ilgili doğru değildir?",
+   "options": [
+    "Finansal kaynaklar sayesinde diğer kaynaklara da ulaşım sağlanabildiği için finansal kaynaklar yeni işletmenin büyümesini ciddi biçimde etkiler.",
+    "Yeni işletme yöneticisinin ulaşması gereken en önemli kaynaklar sermaye piyasaları, dağıtım kanalları, işgücü pazarı, tedarikçiler ve hammadde pazarı olarak sıralanabilir.",
+    "Firmanın kaynak bulması ve kaynaklara ulaşabilmesi de bir yönetim kaynağıdır ve yeni işletmelerin başarısı için önemlidir.",
+    "Tüm örgütsel süreçler ve kararlar için gerekli olan kalitede ve oranda kaynaklara ulaşabilme firmanın hayatta kalması ve büyümesi için kritik bir öneme sahip değildir.",
+    "Yönetim kaynakları firma yönetimi ve büyümesi hakkında sahip olunan bilgi birikimidir."
+   ],
+   "answer": 3,
+   "why": "Kaynaklara yeterli kalitede ve oranda ulaşabilmek firmanın hayatta kalması ve büyümesi için kritiktir. Şıkkın sonundaki \"sahip değildir\" ifadeyi yanlış yapar.",
+   "ref": "Kitap s. 354, Kendimizi Sınayalım S3; LMS Bölüm 15 S4",
+   "sources": [
+    "deneme 7"
+   ]
+  },
+  {
+   "id": "q150",
+   "topic": "kosgeb-01",
+   "lang": "tr",
+   "stem": "45 çalışanı ve 20 milyon TL ciroya sahip olan bir işletmenin büyüklüğü, mevcut yasalarımızda ne şekilde tanımlanmıştır?",
+   "options": [
+    "Mikro işletme",
+    "Küçük işletme",
+    "Orta büyüklükte işletme",
+    "Büyük işletme",
+    "KOBİ"
+   ],
+   "answer": 1,
+   "why": "Kitaptaki sınırlara göre küçük işletme 50 kişiden az çalışanı olan ve cirosu 25 milyon TL'yi aşmayan işletmedir. Mikro işletme için 10 kişiden az çalışan gerekir. \"KOBİ\" şıkkı da yanlış değildir ama geneldir; soru büyüklük sınıfını soruyor.",
+   "ref": "Kitap s. 45, Kendimizi Sınayalım S8",
+   "sources": [
+    "deneme 7"
+   ]
   }
  ]
 }

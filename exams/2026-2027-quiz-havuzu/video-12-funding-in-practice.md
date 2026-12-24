@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 3/6 deneme
+**Kaç kez soruldu:** 4/7 deneme
 
 A master's student at Wageningen University with a biotechnology idea for natural colourants needed six months to a year, lab space, equipment and costly consumables to reach a proof of principle. How did the student get started without that money?
 
@@ -21,13 +21,13 @@ A master's student at Wageningen University with a biotechnology idea for natura
 
 Fikir tez projesine dönüşünce araştırma üniversitenin laboratuvarını, ekipmanını ve malzemesini kullanabilmiştir. Böylece ilkenin kanıtı için önce dışarıdan para bulmak gerekmemiştir.
 
-Kaynak: Video 12. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 5.
+Kaynak: Video 12. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 5, deneme 7.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 3/6 deneme
+**Kaç kez soruldu:** 3/7 deneme
 
 The CEO of a company that monitors genetic activity in plants gives advice to founders who are looking for investors. What two points does this advice make?
 

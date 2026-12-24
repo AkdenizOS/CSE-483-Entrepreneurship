@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 3/6 deneme
+**Kaç kez soruldu:** 3/7 deneme
 
 The snow-clearing founder argues that being a student while starting a company is a real advantage. What reason does the interview give?
 
@@ -27,7 +27,30 @@ Kaynak: Video 2. Görüldüğü yer: derleme, deneme 2, deneme 5, deneme 6.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/6 deneme
+**Kaç kez soruldu:** 2/7 deneme
+
+A founder got stuck in a Dutch train because of a few centimetres of snow, then watched a video of trucks clearing an airport runway and imagined one machine that clears and compresses the snow in a single pass. How does the interview classify where this idea came from?
+
+- a) Directly from the founder's technical research expertise in snow physics
+- b) From a request by an airport operator looking for a new type of supplier
+- c) From a broad market trend that transport firms were already following
+- d) From personal experience of a problem the founder recognised firsthand
+- e) From an existing technology looking for an application in several industries
+
+<details>
+<summary>Cevap</summary>
+
+**d) From personal experience of a problem the founder recognised firsthand**
+
+Kurucu trende bizzat mahsur kalmıştır, yani fikir ilk elden yaşanan bir sorundan doğmuştur. Pist videosu yalnızca çözümün şekillenmesine yardım etmiştir.
+
+Kaynak: Video 2. Görüldüğü yer: derleme, deneme 1, deneme 7.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 2/7 deneme
 
 The founder of Tide Microfluidics developed a technology for making small particles during a PhD and was already in contact with pharmaceutical and food companies. According to the interview, what finally let the founder identify a clear market need for ultrasound contrast agents?
 
@@ -45,28 +68,5 @@ The founder of Tide Microfluidics developed a technology for making small partic
 Dışarıdan kurulan temaslar ihtiyacı netleştirmemişti. Bir ilaç şirketinin içinde danışman olarak çalışmak, kurucunun sorunu müşterinin gözünden görmesini sağladı.
 
 Kaynak: Video 2. Görüldüğü yer: derleme, deneme 3, deneme 4.
-
-</details>
-
-## Soru 3
-
-**Kaç kez soruldu:** 1/6 deneme
-
-A founder got stuck in a Dutch train because of a few centimetres of snow, then watched a video of trucks clearing an airport runway and imagined one machine that clears and compresses the snow in a single pass. How does the interview classify where this idea came from?
-
-- a) Directly from the founder's technical research expertise in snow physics
-- b) From a request by an airport operator looking for a new type of supplier
-- c) From a broad market trend that transport firms were already following
-- d) From personal experience of a problem the founder recognised firsthand
-- e) From an existing technology looking for an application in several industries
-
-<details>
-<summary>Cevap</summary>
-
-**d) From personal experience of a problem the founder recognised firsthand**
-
-Kurucu trende bizzat mahsur kalmıştır, yani fikir ilk elden yaşanan bir sorundan doğmuştur. Pist videosu yalnızca çözümün şekillenmesine yardım etmiştir.
-
-Kaynak: Video 2. Görüldüğü yer: derleme, deneme 1.
 
 </details>

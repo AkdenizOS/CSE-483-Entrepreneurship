@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 4/6 deneme
+**Kaç kez soruldu:** 4/7 deneme
 
 A team puts up a landing page that describes its planned product and counts how many visitors sign up for more information. What is the logic behind using a landing page as an MVP?
 
@@ -27,7 +27,7 @@ Kaynak: Video 8. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 4, dene
 
 ## Soru 2
 
-**Kaç kez soruldu:** 3/6 deneme
+**Kaç kez soruldu:** 3/7 deneme
 
 The founder of Zappos photographed shoes in local stores, put the pictures online, and only bought and shipped a pair when an order came in. From a lean startup perspective, what was this testing?
 
@@ -50,7 +50,7 @@ Kaynak: Video 8. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 4.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 2/6 deneme
+**Kaç kez soruldu:** 3/7 deneme
 
 The lecture defines a minimum viable product as a prototype with a minimum feature set that addresses the right set of problems. What does it name as the main goal of an MVP?
 
@@ -67,13 +67,13 @@ The lecture defines a minimum viable product as a prototype with a minimum featu
 
 MVP (Minimum Viable Product, minimum uygulanabilir ürün) bir öğrenme aracıdır. Müşteriden çözüm hakkında erken geri bildirim almak için az özellikle yapılır; büyük ölçekte satış sonraki iştir.
 
-Kaynak: Video 8. Görüldüğü yer: derleme, deneme 3, deneme 6.
+Kaynak: Video 8. Görüldüğü yer: derleme, deneme 3, deneme 6, deneme 7.
 
 </details>
 
 ## Soru 4
 
-**Kaç kez soruldu:** 2/6 deneme
+**Kaç kez soruldu:** 3/7 deneme
 
 Zappos and the early Airbnb are both MVPs in which customers receive a real solution that is delivered by human effort rather than technology. The lecture calls the first a Wizard of Oz MVP and the second a concierge MVP. What distinguishes the two?
 
@@ -90,6 +90,6 @@ Zappos and the early Airbnb are both MVPs in which customers receive a real solu
 
 Wizard of Oz MVP'de müşteri işi teknolojinin yaptığını sanır, oysa perde arkasında insanlar yapar. Concierge MVP'de ise müşteri hizmeti insanların verdiğini bilir.
 
-Kaynak: Video 8. Görüldüğü yer: derleme, deneme 1, deneme 5.
+Kaynak: Video 8. Görüldüğü yer: derleme, deneme 1, deneme 5, deneme 7.
 
 </details>

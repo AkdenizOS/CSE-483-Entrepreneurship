@@ -1,10 +1,10 @@
 # Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim
 
-9 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/11-finansal-kaynaklara-erisim.md). Havuzun geneli: [README](README.md).
+11 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/11-finansal-kaynaklara-erisim.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/6 deneme
+**Kaç kez soruldu:** 1/7 deneme
 
 Girişimcinin bir grup insan tarafından internet aracılığıyla finanse edilmesine ne denir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 270, Kendimizi Sınayalım S8. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/6 deneme
+**Kaç kez soruldu:** 1/7 deneme
 
 Aşağıdakilerden hangisi özsermaye bulmaya yönelik finansman türlerindendir?
 
@@ -50,7 +50,53 @@ Kaynak: Kitap metni s. 255. Görüldüğü yer: derleme, deneme 6.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/6 deneme
+**Kaç kez soruldu:** 1/7 deneme
+
+Aşağıdakilerden hangisi girişimcilere destek veren kamu kurum ve kuruluşları arasında yer almaz?
+
+- a) TÜBİTAK
+- b) Radyo Televizyon Üst Kurulu (RTÜK)
+- c) Kalkınma ajansları
+- d) KOSGEB
+- e) İş Geliştirme Merkezi (İŞGEM)
+
+<details>
+<summary>Cevap</summary>
+
+**b) Radyo Televizyon Üst Kurulu (RTÜK)**
+
+KOSGEB, TÜBİTAK ve kalkınma ajansları girişimcilere destek verir; İŞGEM de KOSGEB'in destek yapılarındandır. RTÜK ise radyo ve televizyon yayınlarını denetler, girişimci desteklemez.
+
+Kaynak: Kitap metni s. 265-267. Görüldüğü yer: deneme 7.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/7 deneme
+
+Faktoring şirketinin girişimciye sadece finansman hizmeti sunduğu, faktoring firmasının faturadan vadeye kadar olan faiz ve masrafı düşerek girişimciye ön ödeme yaptığı, tahsilatı girişimcinin yürüttüğü faktoring türü aşağıdakilerden hangisidir?
+
+- a) İştira faktoringi
+- b) Fatura iskontosu
+- c) Kısmi faktoring
+- d) Vade faktoringi
+- e) Tam hizmet faktoringi
+
+<details>
+<summary>Cevap</summary>
+
+**b) Fatura iskontosu**
+
+Fatura iskontosunda faktoring şirketi yalnızca finansman verir, tahsilatı girişimci yapar. Vade faktoringi bunun tersidir: yalnızca tahsilat vardır, ön ödeme yoktur. Tam hizmet faktoringi ikisini de içerir.
+
+Kaynak: Kitap metni s. 262. Görüldüğü yer: deneme 7.
+
+</details>
+
+## Soru 5
+
+**Kaç kez soruldu:** 0/7 deneme
 
 Girişimcinin sattığı mal veya hizmetin bedelinin ödeme vadesinin, girişimcinin faaliyetlerini yürütmek üzere satın aldığı mal veya hizmetin ödeme vadesinden fazla olması neticesinde daha fazla fon ihtiyacının doğması durumunu ifade eden kavram aşağıdakilerden hangisidir?
 
@@ -71,9 +117,9 @@ Kaynak: Kitap metni s. 252; LMS Bölüm 11 S6. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 4
+## Soru 6
 
-**Kaç kez soruldu:** 0/6 deneme
+**Kaç kez soruldu:** 0/7 deneme
 
 Kısa vadeli krediler daha çok hangi amaçla kullanılmalıdır?
 
@@ -94,9 +140,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 7
 
-**Kaç kez soruldu:** 0/6 deneme
+**Kaç kez soruldu:** 0/7 deneme
 
 Aşağıdakilerden hangisi özsermaye ile finansman çeşitlerindendir?
 
@@ -117,9 +163,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 6
+## Soru 8
 
-**Kaç kez soruldu:** 0/6 deneme
+**Kaç kez soruldu:** 0/7 deneme
 
 İlgili şirketin, girişimcinin ihtiyaç duyduğu bir makine, techizat veya gayrimenkulü satın alıp kullanımını dönemlik kira ödemeleri karşılığında girişimciye vermesi ve sözleşme dönemi sonunda mülkiyetin sembolik bir bedelle veya bedelsiz olarak girişimciye devredilmesi işlemini ifade eden finansman türü aşağıdakilerden hangisidir?
 
@@ -140,9 +186,9 @@ Kaynak: Kitap metni s. 262. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 7
+## Soru 9
 
-**Kaç kez soruldu:** 0/6 deneme
+**Kaç kez soruldu:** 0/7 deneme
 
 Nakit girişi düzenli olan işletmeler, ne tür banka kredisi kullanmalıdır?
 
@@ -163,9 +209,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 8
+## Soru 10
 
-**Kaç kez soruldu:** 0/6 deneme
+**Kaç kez soruldu:** 0/7 deneme
 
 Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 
@@ -186,9 +232,9 @@ Kaynak: Kitap s. 270, Kendimizi Sınayalım S10; LMS Bölüm 11 S1. Görüldüğ
 
 </details>
 
-## Soru 9
+## Soru 11
 
-**Kaç kez soruldu:** 0/6 deneme
+**Kaç kez soruldu:** 0/7 deneme
 
 Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değildir?
 

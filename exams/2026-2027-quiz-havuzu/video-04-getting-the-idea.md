@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 4/6 deneme
+**Kaç kez soruldu:** 4/7 deneme
 
 A building could save about 10% on energy costs by installing many more temperature sensors. According to the founder of Nowi, why did many early Internet of Things projects like this fail to deliver on their promise?
 
@@ -27,7 +27,7 @@ Kaynak: Video 4. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 4, dene
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/6 deneme
+**Kaç kez soruldu:** 3/7 deneme
 
 BitSensor's technology detects hackers by watching how an application itself is attacked, and it is offered as a cloud service. Before building a company around it, what did the founders need to validate first?
 
@@ -44,6 +44,6 @@ BitSensor's technology detects hackers by watching how an application itself is 
 
 Teknoloji müşterinin uygulamasının içinde çalışıyor ve buluttan sunuluyordu. Müşteriler bunu kabul etmezse en iyi dedektör bile satılamazdı; bu yüzden önce bunun doğrulanması gerekiyordu.
 
-Kaynak: Video 4. Görüldüğü yer: derleme, deneme 1, deneme 6.
+Kaynak: Video 4. Görüldüğü yer: derleme, deneme 1, deneme 6, deneme 7.
 
 </details>

@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/6 deneme
+**Kaç kez soruldu:** 2/7 deneme
 
 Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/6 deneme
+**Kaç kez soruldu:** 1/7 deneme
 
 Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/6 deneme
+**Kaç kez soruldu:** 1/7 deneme
 
 Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın düzenlenmesine yönelik kurallara işaret etmektedir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, den
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/6 deneme
+**Kaç kez soruldu:** 1/7 deneme
 
 “Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 4.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/6 deneme
+**Kaç kez soruldu:** 0/7 deneme
 
 Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zamanında ödeme sorumluluğu aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/6 deneme
+**Kaç kez soruldu:** 0/7 deneme
 
 Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim, tedarik pazarlama ve satış sonrası hizmetleri hangi sorumluluk alanı içerisinde yer almaktadır?
 

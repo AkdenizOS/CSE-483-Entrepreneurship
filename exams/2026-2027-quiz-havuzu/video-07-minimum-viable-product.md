@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 3/6 deneme
+**Kaç kez soruldu:** 4/7 deneme
+
+A founder took a snow-clearing prototype to the Finnish Arctic Circle for two months, but no snow fell, the lake ice was too thin to drive on, the prototype was slow to set up, and the funding ran only until April. What lesson did the founder draw?
+
+- a) Plan for what could jeopardise the goals, so a way forward remains
+- b) Outdoor testing is pointless; only laboratory tests give useful data
+- c) The real failure was the technology, so the design had to start over
+- d) Funding should never be tied to any particular test period or deadline
+- e) Weather risk cannot be planned for, so it should simply be accepted
+
+<details>
+<summary>Cevap</summary>
+
+**a) Plan for what could jeopardise the goals, so a way forward remains**
+
+Hava, buz, kurulum süresi ve fon bitiş tarihi önceden düşünülebilecek risklerdi. Bunlar için plan yapmak, bir şey ters gittiğinde hedefe giden başka bir yol bırakır.
+
+Kaynak: Video 7. Görüldüğü yer: derleme, deneme 1, deneme 5, deneme 6, deneme 7.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 3/7 deneme
 
 At BitSensor, a new feature such as hacker profiles is first released as a very small, unstable version, and only later does the team spend several weeks turning it into a stable part of the product. Why does the founder work this way?
 
@@ -22,28 +45,5 @@ At BitSensor, a new feature such as hacker profiles is first released as a very 
 Küçük bir ilk sürüm, müşterilerin özelliği kullanıp kullanmadığını ve nasıl kullandığını gösterir. Kararlı hale getirmek için gereken haftalar ancak işe yaradığı görülen özelliğe harcanır.
 
 Kaynak: Video 7. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 4.
-
-</details>
-
-## Soru 2
-
-**Kaç kez soruldu:** 3/6 deneme
-
-A founder took a snow-clearing prototype to the Finnish Arctic Circle for two months, but no snow fell, the lake ice was too thin to drive on, the prototype was slow to set up, and the funding ran only until April. What lesson did the founder draw?
-
-- a) Plan for what could jeopardise the goals, so a way forward remains
-- b) Outdoor testing is pointless; only laboratory tests give useful data
-- c) The real failure was the technology, so the design had to start over
-- d) Funding should never be tied to any particular test period or deadline
-- e) Weather risk cannot be planned for, so it should simply be accepted
-
-<details>
-<summary>Cevap</summary>
-
-**a) Plan for what could jeopardise the goals, so a way forward remains**
-
-Hava, buz, kurulum süresi ve fon bitiş tarihi önceden düşünülebilecek risklerdi. Bunlar için plan yapmak, bir şey ters gittiğinde hedefe giden başka bir yol bırakır.
-
-Kaynak: Video 7. Görüldüğü yer: derleme, deneme 1, deneme 5, deneme 6.
 
 </details>
