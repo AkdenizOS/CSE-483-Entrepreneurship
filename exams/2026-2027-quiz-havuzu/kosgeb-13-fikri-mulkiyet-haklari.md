@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/11 deneme
+**Kaç kez soruldu:** 2/12 deneme
 
 Buluşları korumak için kullanılan Patent ile Faydalı Model arasındaki temel fark aşağıdakilerden hangisidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S2; LMS Bölüm 13 S5. Görüldüğ�
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Patent tescil süreçlerine başlamadan önce ilgili buluşa ilişkin “Ön Araştırma” yapılması oldukça önemlidir. Aşağıdakilerden hangisi başvuru sahibince patent ön araştırması yapılabilecek kaynaklardan biri değildir?
 
@@ -50,7 +50,30 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S9; LMS Bölüm 13 S7. Görüldüğ�
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
+
+Buluşların Patent tescili ile korunması sürecinde incelenen patentlenebilirlik kriterlerinden biri olan “Sanayiye Uygulanabilirlik” ile dikkate alınan husus aşağıdakilerden hangisidir?
+
+- a) Buluşun tekniğin bilinen durumunu aşması gerekir.
+- b) Buluşun, diğer buluşlara göre ayırt edici nitelikte olması gerekir.
+- c) Buluşun sanayide daha önce uygulanmamış olması gerekir.
+- d) Buluşun, sanayinin herhangi bir dalında uygulanabilir olması gerekir.
+- e) Buluş hakkında Patent tescil süreci öncesinde sanayiye uygulanması konusunda yayınlanmış bir bilgi bulunmaması gerekir.
+
+<details>
+<summary>Cevap</summary>
+
+**d) Buluşun, sanayinin herhangi bir dalında uygulanabilir olması gerekir.**
+
+Sanayiye uygulanabilirlik, buluşun sanayinin herhangi bir dalında üretilebilir veya kullanılabilir olmasıdır. Bilinen tekniği aşmak ise yenilik ve buluş basamağı kriterleriyle ilgilidir.
+
+Kaynak: Kitap s. 313, Kendimizi Sınayalım S8. Görüldüğü yer: derleme, deneme 12.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/12 deneme
 
 Bir firmanın mevcut durumda kullandığı Markaya ilişkin koruma süresi sona ermiştir (başvuru tarihinden itibaren 10 yıl geçmiştir). Mevcut Markası ile çalışmalarına devam etmeyi planlayan firmaya bu durumda nasıl bir strateji izlemesi önerilir?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S3; LMS Bölüm 13 S2. Görüldüğ�
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Aşağıda bazı geleneksel ürün adları ve bunlara ilişkin Coğrafi İşaret tescil başvurusunda bulunan gerçek/tüzel kişiler verilmiştir. Buna göre hangi geleneksel ürün için başvuru, yetkili olmayan gerçek/tüzel kişi tarafından yapılmıştır?
 
@@ -94,32 +117,9 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S6; LMS Bölüm 13 S9. Görüldüğ�
 
 </details>
 
-## Soru 5
-
-**Kaç kez soruldu:** 0/11 deneme
-
-Buluşların Patent tescili ile korunması sürecinde incelenen patentlenebilirlik kriterlerinden biri olan “Sanayiye Uygulanabilirlik” ile dikkate alınan husus aşağıdakilerden hangisidir?
-
-- a) Buluşun tekniğin bilinen durumunu aşması gerekir.
-- b) Buluşun, diğer buluşlara göre ayırt edici nitelikte olması gerekir.
-- c) Buluşun sanayide daha önce uygulanmamış olması gerekir.
-- d) Buluşun, sanayinin herhangi bir dalında uygulanabilir olması gerekir.
-- e) Buluş hakkında Patent tescil süreci öncesinde sanayiye uygulanması konusunda yayınlanmış bir bilgi bulunmaması gerekir.
-
-<details>
-<summary>Cevap</summary>
-
-**d) Buluşun, sanayinin herhangi bir dalında uygulanabilir olması gerekir.**
-
-Sanayiye uygulanabilirlik, buluşun sanayinin herhangi bir dalında üretilebilir veya kullanılabilir olmasıdır. Bilinen tekniği aşmak ise yenilik ve buluş basamağı kriterleriyle ilgilidir.
-
-Kaynak: Kitap s. 313, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
-
-</details>
-
 ## Soru 6
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Telif Hakları’na ilişkin olarak aşağıdaki ifadelerden hangisi yanlıştır?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Türkiye’de Sınai Hakların (Patent, Faydalı Model, Marka, Tasarım, Coğrafi İşaret, Entegre Devre Topoğrafyası) ulusal tescili konusunda yetkili kuruluş aşağıdakilerden hangisidir?
 
@@ -165,7 +165,7 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 ## Soru 8
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Bir buluşun kime ait olduğunu gösteren ve buluş sahibine çeşitli haklar sağlayarak buluşa iktisadi bir değer katan belge aşağıdakilerden hangisidir?
 
@@ -188,7 +188,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 ## Soru 9
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Tescilli tasarımların koruma süresine ilişkin olarak aşağıdaki ifadelerden hangisi doğrudur?
 

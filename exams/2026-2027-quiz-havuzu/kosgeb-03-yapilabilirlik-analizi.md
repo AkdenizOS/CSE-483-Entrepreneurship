@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 2/12 deneme
 
 Girişimcilerin ilk heyecan aşamasından sonra vardıkları yerin adı hangisidir?
 
@@ -21,13 +21,13 @@ Girişimcilerin ilk heyecan aşamasından sonra vardıkları yerin adı hangisid
 
 Ölüm vadisi, ilk heyecandan sonra girişimin gelirinin giderini henüz karşılamadığı, nakit yönünden en kırılgan dönemdir.
 
-Kaynak: Kitap s. 82, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 1.
+Kaynak: Kitap s. 82, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 1, deneme 12.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 İhtiyaç tiplerinden hangisi yenilikçi ürünler geliştirmek için en büyük fırsatı sunar?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S9. Görüldüğü yer: derleme, dene
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Hangisi vizyoner kişilerin en belirgin ortak özelliğidir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 81, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Hangisi iş fikrinin finansal olarak değerlendirilmesi ile ilgili söylenemez?
 
@@ -98,7 +98,7 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Hangisi yapılabilirlik analizinin bileşenlerinden değildir?
 
@@ -121,7 +121,7 @@ Kaynak: Kitap s. 81, Kendimizi Sınayalım S2. Görüldüğü yer: derleme, cseh
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Aşağıdakilerden hangisi iş fikrinin başarısız olmasının sebeplerinden biri değildir?
 

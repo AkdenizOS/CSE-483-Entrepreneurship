@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 7/11 deneme
+**Kaç kez soruldu:** 7/12 deneme
 
 Amsterdam Airport Schiphol told the founder of a snow-compressing machine that the technology was good but the runway machine in the first sketch was not. What distinction does the interview draw from this?
 
@@ -27,7 +27,7 @@ Kaynak: Video 6. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, dene
 
 ## Soru 2
 
-**Kaç kez soruldu:** 4/11 deneme
+**Kaç kez soruldu:** 5/12 deneme
 
 A ticketing start-up serves theatre, business events, festivals and sports, and all four use the same basic ticketing and registration product. Why does it still treat them as four separate segments?
 
@@ -44,6 +44,6 @@ A ticketing start-up serves theatre, business events, festivals and sports, and 
 
 Temel ürün aynıdır, ancak her segmente ulaşma, satış yapma ve sunulan özellikler farklıdır. Örneğin koltuk seçimi tiyatroda önemlidir, festivalde değildir. Onları ayrı segment yapan bu farklardır.
 
-Kaynak: Video 6. Görüldüğü yer: derleme, deneme 4, deneme 5, deneme 7, deneme 9.
+Kaynak: Video 6. Görüldüğü yer: derleme, deneme 4, deneme 5, deneme 7, deneme 9, deneme 12.
 
 </details>

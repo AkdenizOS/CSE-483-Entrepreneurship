@@ -12,6 +12,7 @@
   "deneme 9": "25 soruluk denemenin metin dökümü, doğru cevapları yazılı",
   "deneme 10": "25 soruluk Moodle inceleme sayfası, doğru cevapları görünür",
   "deneme 11": "25 soruluk denemenin metin dökümü, doğru cevapları yazılı",
+  "deneme 12": "25 soruluk denemenin metin dökümü, cevap anahtarı sonunda",
   "csehavuz": "csehavuz.vercel.app \"Çıkmış quiz\" grubunun kalan 13 sorusu; hangi denemede çıktıkları belli değil, sayıma girmiyor"
  },
  "topics": [
@@ -285,7 +286,8 @@
     "deneme 2",
     "deneme 6",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 12"
    ]
   },
   {
@@ -331,7 +333,8 @@
     "deneme 5",
     "deneme 6",
     "deneme 9",
-    "deneme 11"
+    "deneme 11",
+    "deneme 12"
    ]
   },
   {
@@ -378,7 +381,8 @@
     "deneme 6",
     "deneme 7",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 12"
    ]
   },
   {
@@ -426,7 +430,8 @@
     "deneme 4",
     "deneme 5",
     "deneme 8",
-    "deneme 9"
+    "deneme 9",
+    "deneme 12"
    ]
   },
   {
@@ -501,7 +506,8 @@
     "deneme 1",
     "deneme 6",
     "deneme 7",
-    "deneme 8"
+    "deneme 8",
+    "deneme 12"
    ]
   },
   {
@@ -570,7 +576,8 @@
    "sources": [
     "derleme",
     "csehavuz",
-    "deneme 9"
+    "deneme 9",
+    "deneme 12"
    ]
   },
   {
@@ -619,7 +626,8 @@
     "deneme 4",
     "deneme 5",
     "deneme 7",
-    "deneme 9"
+    "deneme 9",
+    "deneme 12"
    ]
   },
   {
@@ -643,7 +651,8 @@
     "deneme 3",
     "deneme 4",
     "csehavuz",
-    "deneme 9"
+    "deneme 9",
+    "deneme 12"
    ]
   },
   {
@@ -719,7 +728,8 @@
     "deneme 5",
     "deneme 8",
     "deneme 9",
-    "deneme 10"
+    "deneme 10",
+    "deneme 12"
    ]
   },
   {
@@ -767,7 +777,8 @@
     "deneme 5",
     "deneme 7",
     "deneme 8",
-    "deneme 11"
+    "deneme 11",
+    "deneme 12"
    ]
   },
   {
@@ -842,7 +853,8 @@
     "deneme 5",
     "deneme 6",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 12"
    ]
   },
   {
@@ -865,7 +877,8 @@
     "deneme 2",
     "deneme 6",
     "deneme 8",
-    "deneme 9"
+    "deneme 9",
+    "deneme 12"
    ]
   },
   {
@@ -914,7 +927,8 @@
     "derleme",
     "deneme 3",
     "deneme 7",
-    "csehavuz"
+    "csehavuz",
+    "deneme 12"
    ]
   },
   {
@@ -938,7 +952,8 @@
     "deneme 2",
     "deneme 3",
     "deneme 8",
-    "deneme 9"
+    "deneme 9",
+    "deneme 12"
    ]
   },
   {
@@ -987,7 +1002,8 @@
     "deneme 6",
     "csehavuz",
     "deneme 9",
-    "deneme 11"
+    "deneme 11",
+    "deneme 12"
    ]
   },
   {
@@ -1062,7 +1078,8 @@
     "deneme 6",
     "csehavuz",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 12"
    ]
   },
   {
@@ -1114,7 +1131,8 @@
     "deneme 8",
     "deneme 9",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 12"
    ]
   },
   {
@@ -1139,7 +1157,8 @@
     "deneme 6",
     "deneme 7",
     "deneme 8",
-    "deneme 9"
+    "deneme 9",
+    "deneme 12"
    ]
   },
   {
@@ -1334,7 +1353,8 @@
    "why": "Ölüm vadisi, ilk heyecandan sonra girişimin gelirinin giderini henüz karşılamadığı, nakit yönünden en kırılgan dönemdir.",
    "ref": "Kitap s. 82, Kendimizi Sınayalım S6",
    "sources": [
-    "deneme 1"
+    "deneme 1",
+    "deneme 12"
    ]
   },
   {
@@ -1470,7 +1490,8 @@
    "why": "Yaygın kesitleme kriterleri coğrafi, demografik, psikografik ve davranışsaldır. \"Bilişsel\" bunlardan biri değildir.",
    "ref": "Kitap s. 98, Kendimizi Sınayalım S3; LMS Bölüm 4 S4",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 12"
    ]
   },
   {
@@ -1508,7 +1529,8 @@
    "why": "Kişilik, ilgi alanları, hobiler ve değerler yaşam tarzını ve psikolojiyi anlatır; bu psikografik kesitlemedir. Demografik kesitleme yaş, cinsiyet ve gelir gibi verilere dayanır.",
    "ref": "Kitap s. 99, Kendimizi Sınayalım S4; LMS Bölüm 4 S2",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 12"
    ]
   },
   {
@@ -2074,7 +2096,8 @@
    "why": "Bilanço belirli bir andaki varlıkları ve bunların kaynaklarını (borçlar ve özkaynak) gösterir. Gelir tablosu dönemin gelir ve giderini, nakit akış tablosu ise nakitteki değişimi gösterir.",
    "ref": "Kitap s. 236, Kendimizi Sınayalım S1; LMS Bölüm 10 S6",
    "sources": [
-    "deneme 1"
+    "deneme 1",
+    "deneme 12"
    ]
   },
   {
@@ -2622,7 +2645,8 @@
    "why": "Sanayiye uygulanabilirlik, buluşun sanayinin herhangi bir dalında üretilebilir veya kullanılabilir olmasıdır. Bilinen tekniği aşmak ise yenilik ve buluş basamağı kriterleriyle ilgilidir.",
    "ref": "Kitap s. 313, Kendimizi Sınayalım S8",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 12"
    ]
   },
   {
@@ -2892,7 +2916,8 @@
    "why": "Gelişmiş ülkedeki teknolojisi güçlü firma ile iş gücü ucuz olan ülkedeki firmanın üretim için yeteneklerini birleştirmesi üretimi paylaşmadır. Ortak girişimde ise ayrı, bağımsız bir işletme kurulur.",
    "ref": "Kitap metni s. 352; LMS Bölüm 15 S2",
    "sources": [
-    "deneme 3"
+    "deneme 3",
+    "deneme 12"
    ]
   },
   {
@@ -3565,6 +3590,25 @@
    "ref": "Kitap s. 186, Kendimizi Sınayalım S8",
    "sources": [
     "deneme 11"
+   ]
+  },
+  {
+   "id": "q164",
+   "topic": "kosgeb-12",
+   "lang": "tr",
+   "stem": "Aşağıdaki yenilik yönetimi sürecinin hangi aşamasında girişimci, yeniliğin benimseneceğini veya reddedileceğini belirler?",
+   "options": [
+    "Bilgi elde etme",
+    "Karar",
+    "İkna",
+    "Uygulama",
+    "Onaylama"
+   ],
+   "answer": 1,
+   "why": "Yeniliği benimseme veya reddetme karar aşamasında olur. İkna aşamasında yalnızca lehte veya aleyhte bir tutum oluşur, onaylama aşamasında ise verilen karar pekiştirilir ya da ondan vazgeçilir.",
+   "ref": "Kitap s. 294, Kendimizi Sınayalım S4",
+   "sources": [
+    "deneme 12"
    ]
   }
  ]

@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/11 deneme
+**Kaç kez soruldu:** 2/12 deneme
 
 Döviz kurları, faiz, kredi, enflasyon oranları, büyüme verileri gibi makroekonomik göstergeler hangi çevre faktörünün kapsamına girmektedir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 185, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 2, de
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/11 deneme
+**Kaç kez soruldu:** 2/12 deneme
 
 Aşağıdakilerden hangisi pazarlama yönetimi sürecinin aşamalarından biri değildir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 185, Kendimizi Sınayalım S2. Görüldüğü yer: derleme, den
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Aşağıdakilerden hangisi pazarlama karması bileşenlerinden biri değildir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 186, Kendimizi Sınayalım S9. Görüldüğü yer: deneme 8.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Sektörde deneyim ve uzmanlığı olan kişilerin fikirlerinden yararlanılarak yapılan tahminleme yöntemi aşağıdakilerden hangisidir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 185, Kendimizi Sınayalım S5. Görüldüğü yer: deneme 11.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Hedef kitlede yer alan tüketicilerin zihinlerinde rakiplerden farklı ve potansiyel müşteri için anlamlı bir yer edinmeye yönelik faaliyetler aşağıdakilerden hangisini ifade etmektedir?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 186, Kendimizi Sınayalım S8. Görüldüğü yer: deneme 11.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 İşletmenin sadece pazarın bir bölümüne yönelerek orada üstünlüğü ele geçirmeye yönelmesi hangi hedef pazar stratejisini ifade etmektedir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 186, Kendimizi Sınayalım S7; LMS Bölüm 8 S10. Görüldüğ�
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildir?
 

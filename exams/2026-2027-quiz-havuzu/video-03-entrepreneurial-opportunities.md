@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 6/11 deneme
+**Kaç kez soruldu:** 7/12 deneme
 
 A founder finds potential customers who clearly suffer from a pain, yet they hesitate to adopt the founder's better offer. How does the lecture explain this reluctance?
 
@@ -21,13 +21,36 @@ A founder finds potential customers who clearly suffer from a pain, yet they hes
 
 Sorun gerçek olsa bile değişimin kendi maliyeti vardır: belirsizlik, risk, zaman, para ve öğrenme. Müşterinin değişmesi için teklifin bu maliyeti aşması gerekir.
 
-Kaynak: Video 3. Görüldüğü yer: derleme, deneme 1, deneme 3, deneme 6, deneme 7, deneme 10, deneme 11.
+Kaynak: Video 3. Görüldüğü yer: derleme, deneme 1, deneme 3, deneme 6, deneme 7, deneme 10, deneme 11, deneme 12.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 6/11 deneme
+**Kaç kez soruldu:** 6/12 deneme
+
+A student says that a hotel on Mars is already an entrepreneurial opportunity, because many people have had the idea and it is clearly exciting. What does the lecture on entrepreneurial opportunities say is still missing?
+
+- a) Nothing; an idea becomes an opportunity once enough people share it
+- b) Only a patent, since any idea with legal protection is an opportunity
+- c) Only a business plan, since writing it down turns the idea into one
+- d) Customers willing to pay, plus the work and know-how to deliver value
+- e) Only funding, since an idea with an investor behind it is an opportunity
+
+<details>
+<summary>Cevap</summary>
+
+**d) Customers willing to pay, plus the work and know-how to deliver value**
+
+Bir fikir heyecan verici ve yaygın olsa da tek başına fırsat değildir. Fırsat olması için ödeme yapmaya istekli müşteriler ile değeri sunacak emek ve bilgi birikimi gerekir.
+
+Kaynak: Video 3. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, deneme 8, deneme 9, deneme 12.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 6/12 deneme
 
 The lecture stresses maintaining an information asymmetry: keeping hidden the specific knowledge by which value is delivered and what delivering it costs. Why does this matter for an opportunity?
 
@@ -48,9 +71,9 @@ Kaynak: Video 3. Görüldüğü yer: derleme, deneme 3, deneme 4, deneme 5, dene
 
 </details>
 
-## Soru 3
+## Soru 4
 
-**Kaç kez soruldu:** 5/11 deneme
+**Kaç kez soruldu:** 5/12 deneme
 
 Suppose travel to Mars becomes possible and many companies start offering trips and hotel stays there. According to the lecture, what happens to the hotel-on-Mars opportunity, and what general property does this show?
 
@@ -68,28 +91,5 @@ Suppose travel to Mars becomes possible and many companies start offering trips 
 Fırsat zamana bağlıdır. Çok sayıda rakip girince çekiciliği azalır, fikrin kendisi ise aynı kalır.
 
 Kaynak: Video 3. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 6, deneme 8, deneme 10.
-
-</details>
-
-## Soru 4
-
-**Kaç kez soruldu:** 5/11 deneme
-
-A student says that a hotel on Mars is already an entrepreneurial opportunity, because many people have had the idea and it is clearly exciting. What does the lecture on entrepreneurial opportunities say is still missing?
-
-- a) Nothing; an idea becomes an opportunity once enough people share it
-- b) Only a patent, since any idea with legal protection is an opportunity
-- c) Only a business plan, since writing it down turns the idea into one
-- d) Customers willing to pay, plus the work and know-how to deliver value
-- e) Only funding, since an idea with an investor behind it is an opportunity
-
-<details>
-<summary>Cevap</summary>
-
-**d) Customers willing to pay, plus the work and know-how to deliver value**
-
-Bir fikir heyecan verici ve yaygın olsa da tek başına fırsat değildir. Fırsat olması için ödeme yapmaya istekli müşteriler ile değeri sunacak emek ve bilgi birikimi gerekir.
-
-Kaynak: Video 3. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, deneme 8, deneme 9.
 
 </details>

@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Stratejik yönetimle ilgili aşağıdakilerden hangisi yanlıştır?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S8; LMS Bölüm 14 S10. Görüldüğ
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Aşağıdakilerden hangisi farklılaştırma stratejisinin araçları arasında yer alır?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S10. Görüldüğü yer: deneme 10.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Aşağıdakilerden hangisi biçimselleşmenin üstünlükleri arasında yer almaz?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S2; LMS Bölüm 14 S9. Görüldüğ�
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Karar alma sürecinde yeni fikirlere en fazla ihtiyaç duyulan aşama aşağıdakilerden hangisidir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S5; LMS Bölüm 14 S6. Görüldüğ�
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Aşağıdakilerden hangisi işlevsel yapının üstünlükleri arasında yer alır?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Aşağıdakilerden hangisi özendirici bir ücret sistemidir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 İşlevsel ve çok bölümlü yapıları bir arada uygulama olanağı sağlayan yapı aşağıdakilerden hangisidir?
 

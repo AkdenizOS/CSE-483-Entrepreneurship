@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/11 deneme
+**Kaç kez soruldu:** 2/12 deneme
 
 Aşağıdakilerden hangisi girişimcilere destek veren kamu kurum ve kuruluşları arasında yer almaz?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap metni s. 265-267. Görüldüğü yer: deneme 7, deneme 11.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Girişimcinin sattığı mal veya hizmetin bedelinin ödeme vadesinin, girişimcinin faaliyetlerini yürütmek üzere satın aldığı mal veya hizmetin ödeme vadesinden fazla olması neticesinde daha fazla fon ihtiyacının doğması durumunu ifade eden kavram aşağıdakilerden hangisidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap metni s. 252; LMS Bölüm 11 S6. Görüldüğü yer: derleme, dene
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Girişimcinin bir grup insan tarafından internet aracılığıyla finanse edilmesine ne denir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 270, Kendimizi Sınayalım S8. Görüldüğü yer: derleme, den
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değildir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, den
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Aşağıdakilerden hangisi özsermaye bulmaya yönelik finansman türlerindendir?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap metni s. 255. Görüldüğü yer: derleme, deneme 6.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Faktoring şirketinin girişimciye sadece finansman hizmeti sunduğu, faktoring firmasının faturadan vadeye kadar olan faiz ve masrafı düşerek girişimciye ön ödeme yaptığı, tahsilatı girişimcinin yürüttüğü faktoring türü aşağıdakilerden hangisidir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap metni s. 262. Görüldüğü yer: deneme 7.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 1/11 deneme
+**Kaç kez soruldu:** 1/12 deneme
 
 Uzun vadeli yatırım malının ihracatı işlemlerinin finansmanında kullanılan finansman kaynağı hangisidir?
 
@@ -165,7 +165,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S5. Görüldüğü yer: deneme 9.
 
 ## Soru 8
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Kısa vadeli krediler daha çok hangi amaçla kullanılmalıdır?
 
@@ -188,7 +188,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 ## Soru 9
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Aşağıdakilerden hangisi özsermaye ile finansman çeşitlerindendir?
 
@@ -211,7 +211,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 ## Soru 10
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 İlgili şirketin, girişimcinin ihtiyaç duyduğu bir makine, techizat veya gayrimenkulü satın alıp kullanımını dönemlik kira ödemeleri karşılığında girişimciye vermesi ve sözleşme dönemi sonunda mülkiyetin sembolik bir bedelle veya bedelsiz olarak girişimciye devredilmesi işlemini ifade eden finansman türü aşağıdakilerden hangisidir?
 
@@ -234,7 +234,7 @@ Kaynak: Kitap metni s. 262. Görüldüğü yer: derleme.
 
 ## Soru 11
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Nakit girişi düzenli olan işletmeler, ne tür banka kredisi kullanmalıdır?
 
@@ -257,7 +257,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 ## Soru 12
 
-**Kaç kez soruldu:** 0/11 deneme
+**Kaç kez soruldu:** 0/12 deneme
 
 Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 
