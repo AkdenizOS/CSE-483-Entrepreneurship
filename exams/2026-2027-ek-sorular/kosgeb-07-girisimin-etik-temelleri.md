@@ -1,6 +1,6 @@
 # Bölüm 7: Girişimin Etik Temelleri
 
-41 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/07-girisimin-etik-temelleri.md). Ek soruların geneli: [README](README.md).
+46 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/07-girisimin-etik-temelleri.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -249,11 +249,95 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 7 konusu. Görüldüğü yer: eğit
 
 </details>
 
+### Soru 12
+
+"…… gerçek hayattaki davranışı değerlendirip yön verir, …… felsefenin dalı olarak ahlaki bağıntıların niteliğini inceler." Boşluklara sırasıyla ne gelir?
+
+- a) Ahlak felsefesi – Etik
+- b) Ahlak – Etik
+- c) Ahlak – Ontoloji
+- d) Etik – Ahlak
+- e) Ontoloji – Epistemoloji
+
+<details>
+<summary>Cevap</summary>
+
+**b) Ahlak – Etik**
+
+Ahlak yaşanan olgu, etik onun araştırılması.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 7, Soru 1. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 13
+
+Etik ilkelere aykırı sayılmaya en uzak olan?
+
+- a) Daha fazla çalışma isteği
+- b) Kolay yoldan para kazanma isteği
+- c) Müşteriyi aldatma
+- d) Daha fazla kazanma hırsı
+- e) İşi önemsememe
+
+<details>
+<summary>Cevap</summary>
+
+**a) Daha fazla çalışma isteği**
+
+Daha fazla çalışmak etik ihlal değildir.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 7, Soru 2. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 14
+
+Etik liderlik ve etik davranışın oluşumuyla ilgili hangisi yanlıştır?
+
+- a) Hafif suçlar nispeten ehemmiyetsizdir
+- b) Etik liderlikte kurallardan çok tutum ve davranış önemlidir
+- c) Girişimci önce davranışlarıyla liderlik etmelidir
+- d) Kişiden kişiye geçen sahtekârlık aşındırıcıdır
+- e) Önemsenmeyen davranışlar kanıksanabilir
+
+<details>
+<summary>Cevap</summary>
+
+**a) Hafif suçlar nispeten ehemmiyetsizdir**
+
+Sosyal bulaşma: küçük ihlaller birikip kanıksanır.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 7, Soru 7. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 15
+
+Bölgede bol bulunan madene rağmen geri dönüşüme azami gayret hangi ilke?
+
+- a) Kaynakları etkin kullanma
+- b) Sorumluluk bilinci
+- c) Adil olma
+- d) Güvenilir olma
+- e) Dürüst olma
+
+<details>
+<summary>Cevap</summary>
+
+**a) Kaynakları etkin kullanma**
+
+Bolluk israfı haklı çıkarmaz.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 7, Soru 9. Görüldüğü yer: lms.
+
+</details>
+
 ## KOSGEB alıştırmaları
 
-Öğrencilerin kitap metninden (Bölüm 1-8) hazırladığı sorular, hocanın soruları değil.
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 12
+### Soru 16
 
 Örnek olma sorumluluğunun kendi işletmesinde ve sektöründe liderlikle taçlandırılması hangi kavramla ifade edilir?
 
@@ -274,7 +358,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 13
+### Soru 17
 
 Kitaba göre işletmelerde yazılı etik kurallara (etik rehberlere) ihtiyacın artmasının nedenlerinden biri nedir?
 
@@ -295,7 +379,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 14
+### Soru 18
 
 Güçlü rakipleri karalamak, üretimine hile karıştırmak veya çaba göstermeden ambalaj ve reklamla haksız rekabete girişmek hangi etik ilkeden uzaklaşma anlamına gelir?
 
@@ -316,7 +400,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 15
+### Soru 19
 
 Ariely'ye göre sahtekârlığın 'sosyal bulaşma' yoluyla yayılması neden önemlidir?
 
@@ -337,7 +421,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 16
+### Soru 20
 
 Facebook'ta 50 milyon kullanıcı verisinin Cambridge Analytica tarafından usulsüz kullanılması örneği kitapta hangi konu bağlamında verilmiştir?
 
@@ -358,7 +442,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 17
+### Soru 21
 
 'Parasını ben ödüyorum, istediğim gibi kullanırım' anlayışı hangi etik ilkeye aykırıdır?
 
@@ -379,7 +463,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 18
+### Soru 22
 
 Kitaba göre adil olma etik ilkesi neye işaret eder?
 
@@ -400,7 +484,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 19
+### Soru 23
 
 Vergi vermek, toprağı, havayı ve suyu kirletmemek, ailesinin geçimini sağlamak ve çıraklık-ustalık ilişkisini sürdürmek hangi etik ilke kapsamında ele alınır?
 
@@ -421,7 +505,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 20
+### Soru 24
 
 Kitaba göre girişimcinin etkin kullanması gereken kaynaklar arasında hangisi özellikle vurgulanmıştır?
 
@@ -442,7 +526,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 21
+### Soru 25
 
 Kitaba göre etik liderlikte neye vurgu yapılmalıdır?
 
@@ -463,7 +547,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 22
+### Soru 26
 
 Kitaba göre bir ekonomide girişimcinin örnek olma sorumluluğunu destekleyecek en önemli zemin nedir?
 
@@ -484,7 +568,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 23
+### Soru 27
 
 Ülkemizin tarihi birikiminde girişimcinin örnek olma sorumluluğunu daha da önemli hale getiren örgütlenme hangisidir?
 
@@ -505,7 +589,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 24
+### Soru 28
 
 Kitaba göre bireysel sorumlulukların yerine getirilmesinin topluma etkisi nedir?
 
@@ -526,7 +610,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 25
+### Soru 29
 
 Poyraz'a göre olgusal ve tarihsel olarak yaşanan şey ile bu olgunun araştırılması sırasıyla nasıl adlandırılır?
 
@@ -547,7 +631,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 26
+### Soru 30
 
 Grekçe 'etik' kelimesi hangi kökten türetilmiştir?
 
@@ -568,7 +652,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 27
+### Soru 31
 
 Un tedarikini planlayamayan fırıncının marketlerin ve tüketicilerin ekmek talebini karşılayamamasına yol açması kitapta neyin örneğidir?
 
@@ -589,7 +673,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 28
+### Soru 32
 
 Latince 'moral' kelimesi hangi kökten türetilmiştir?
 
@@ -610,7 +694,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 29
+### Soru 33
 
 Kitaba göre öngörülebilirlik ile yenilik yapma arasındaki ilişki nasıldır?
 
@@ -631,7 +715,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 30
+### Soru 34
 
 Kitaba göre bir girişimcinin pazarında tekel olması dürüstlük ilkesi açısından ne ifade eder?
 
@@ -652,7 +736,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 31
+### Soru 35
 
 Bee'o markasının kurucusu Aslı Elif Tanuğur'un girişimci olmak isteyenlere temel tavsiyesi nedir?
 
@@ -673,7 +757,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 32
+### Soru 36
 
 Kitapta sayılan girişimcinin beş etik ilkesi hangi seçenekte doğru verilmiştir?
 
@@ -694,7 +778,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 33
+### Soru 37
 
 Aşağıdakilerden hangisi girişimcinin örnek olma sorumlulukları arasında sayılmaz?
 
@@ -715,7 +799,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 34
+### Soru 38
 
 Bölümün başındaki örnek olayda ödev ve tez hazırlama girişiminin etik açıdan eleştirilmesinin temel nedeni nedir?
 
@@ -736,7 +820,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 35
+### Soru 39
 
 Kitaba göre her toplumda girişimin etik ilkelerini ne oluşturur?
 
@@ -757,7 +841,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 36
+### Soru 40
 
 Kitapta verilen İsviçre'deki gözetimsiz sebze bahçesi örneği neyi anlatmaktadır?
 
@@ -778,7 +862,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 37
+### Soru 41
 
 Kitaba göre hayatın doğal akışı içinde insanın insan ve eşya ile ilişkilerine rehberlik eden yazılı olmayan kurallar seti hangisidir?
 
@@ -799,7 +883,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 38
+### Soru 42
 
 Lennick ve Kiel'e göre yeni ve küçük girişimlerde girişimcinin etik zekâsı hangi değerlerle desteklenmelidir?
 
@@ -820,7 +904,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 39
+### Soru 43
 
 Kitaba göre insanı bireysel sorumluluktan sosyal sorumluluk bilincine yönlendirmede neye ihtiyaç duyulur?
 
@@ -841,7 +925,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 40
+### Soru 44
 
 Kitaba göre etik ilkeler ile ahlaki esaslar arasındaki ilişki nasıl olmalıdır?
 
@@ -862,7 +946,7 @@ Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 41
+### Soru 45
 
 Nazari ahlakın konularından '“İyi” ve “kötü” nedir?' sorusu hangi problemle ilgilidir?
 
@@ -880,5 +964,26 @@ Nazari ahlakın konularından '“İyi” ve “kötü” nedir?' sorusu hangi p
 'İyi ve kötü nedir?' değer problemi; 'İyi ile kötü arasında seçim yapma kudretine sahip miyiz?' ise hürriyet problemidir.
 
 Kaynak: Kitap Bölüm 7. Görüldüğü yer: ek-kitap.
+
+</details>
+
+### Soru 46
+
+Bir girişimci daha çok emek veren çalışanına daha yüksek ücret, büyük sipariş veren müşterisine daha yüksek indirim veriyor. Bölüm 7'ye göre bu durum için hangisi doğrudur?
+
+- a) Adil olma ilkesine aykırıdır, çünkü herkese eşit davranılmıyor.
+- b) Adil olma ilkesine uygundur; ilke hak edene hak ettiğini vermektir.
+- c) Dürüstlük ilkesine aykırıdır.
+- d) Güvenilirlik ilkesine aykırıdır, çünkü öngörülemez.
+- e) Kaynakları etkin kullanma ilkesine aykırıdır.
+
+<details>
+<summary>Cevap</summary>
+
+**b) Adil olma ilkesine uygundur; ilke hak edene hak ettiğini vermektir.**
+
+Kitap açıkça söylüyor: adil olma, çalışanlara eşit ücret ödememeyi ve müşterilere farklı indirim uygulamayı gerektirebilir.
+
+Kaynak: Kitap Bölüm 7 konusu. Görüldüğü yer: lab.
 
 </details>

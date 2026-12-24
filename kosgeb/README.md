@@ -12,6 +12,9 @@ Kitap: [kosgeb-girisimcilik-el-kitabi.pdf](kosgeb-girisimcilik-el-kitabi.pdf) (3
 Geleneksel kursun 8 bölümü kitabın 1–8. bölümleriyle, İleri kursun 8 bölümü kitabın 9–16. bölümleriyle
 birebir aynı.
 
+Bölümleri [lab sayfasında](https://akdenizos.org/lab/cse-483/kosgeb.html) oku, her bölümün sorularını oradan çöz.
+Lab bu klasördeki dosyaları gösterir; düzeltmeyi burada yap.
+
 ## Nasıl çalışılır
 
 1. **Videoyu LMS'te izle.** Bölümler sırayla açılıyor: bir bölümün sonundaki değerlendirme sınavı
@@ -41,9 +44,6 @@ birebir aynı.
 | 7 | [Girişimin Etik Temelleri](geleneksel/07-girisimin-etik-temelleri.md) | 140–155 | 2 video |
 | 8 | [Pazarlama İlkeleri ve Yönetimi](geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md) | 156–187 | 4 video |
 
-Aynı içerik etkileşimli olarak lab'da: [80 LMS sorusu](https://akdenizos.org/lab/cse-483/kosgeb-lms-sinavlari.html)
-ve [23 video özeti](https://akdenizos.org/lab/cse-483/kosgeb-video-ozetleri.html).
-
 ## İleri Girişimcilik — final
 
 | # | Bölüm | PDF s. | 🎬 Video özeti |
@@ -56,8 +56,5 @@ ve [23 video özeti](https://akdenizos.org/lab/cse-483/kosgeb-video-ozetleri.htm
 | 14 | [Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim](ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md) | 316–337 | 2 video |
 | 15 | [Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri](ileri/15-buyume-sureci-ve-stratejileri.md) | 338–359 | 3 video |
 | 16 | [İş Planı Geliştirme](ileri/16-is-plani-gelistirme.md) | 360–371 | 1 video |
-
-Aynı içerik etkileşimli olarak lab'da: [80 LMS sorusu](https://akdenizos.org/lab/cse-483/kosgeb-ileri-lms-sinavlari.html)
-ve [17 video özeti](https://akdenizos.org/lab/cse-483/kosgeb-ileri-video-ozetleri.html).
 
 LMS anahtarının kitapla çeliştiği sorular notlarda "Dikkat" diye işaretli: Bölüm 12 S1, Bölüm 13 S1 ve S4.

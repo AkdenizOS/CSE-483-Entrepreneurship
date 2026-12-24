@@ -1,6 +1,6 @@
 # Bölüm 1: Girişimcilikte Temel Kavramlar
 
-41 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Ek soruların geneli: [README](README.md).
+46 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -250,11 +250,121 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 1 konusu. Görüldüğü yer: eğit
 
 </details>
 
+### Soru 12
+
+I. Uzun çalışma saatleri  
+II. Düzensiz gelir  
+III. Stresli yaşam  
+IV. Ölçüsüz büyüme. Hangileri girişimcilikte en çok karşılaşılan zorluklardandır?
+
+- a) I, II ve IV
+- b) I ve III
+- c) I ve II
+- d) I, II, III ve IV
+- e) I, II ve III
+
+<details>
+<summary>Cevap</summary>
+
+**e) I, II ve III**
+
+Engeller uzun çalışma saatleri, düzensiz gelir ve stresli yaşamdır. Ölçüsüz büyüme bir zorluk değil, başarısızlık nedenidir.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 1. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 13
+
+I. Tutarlı  
+II. İş birliğine önem veren  
+III. Sorunlara geçici çözümler üreten. Hangileri etkili liderin özelliğidir?
+
+- a) I ve III
+- b) I, II ve III
+- c) Yalnız I
+- d) Yalnız II
+- e) I ve II
+
+<details>
+<summary>Cevap</summary>
+
+**e) I ve II**
+
+Etkili lider sorunlara yaratıcı çözüm üretir, geçici değil.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 5. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 14
+
+Hangisi girişimcilik başarısızlığında bir sebep olduğu kadar çoğu zaman bir sonuçtur?
+
+- a) Çevresel nedenler
+- b) Ölçüsüz büyüme
+- c) Girişimci ve ekip ile ilgili nedenler
+- d) Kuruluş öncesi yeterli araştırmanın yapılmaması
+- e) Nakit yetersizliği
+
+<details>
+<summary>Cevap</summary>
+
+**e) Nakit yetersizliği**
+
+Diğer nedenler sonunda nakit sorununa varır; nakit yetersizliği hem neden hem sonuçtur.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 8. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 15
+
+Girişimcinin en önemli fonksiyonu hangisidir?
+
+- a) Finansal destek bulabilmesi
+- b) Öz sermayeye sahip olması
+- c) İş fikrini saklı tutması
+- d) Yenilik yapması ve yenilikçi bir işletme kurması
+- e) Başarıya karşı toleransının düşük olması
+
+<details>
+<summary>Cevap</summary>
+
+**d) Yenilik yapması ve yenilikçi bir işletme kurması**
+
+Girişimcinin en önemli sorumluluğu yeniliktir.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 9. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 16
+
+Hangisi girişimcilik hakkında doğru bir bilgi değildir?
+
+- a) Yenilik sadece daha önce kimsede olmayan bir ürün değildir
+- b) Tek başına iş fikrinin bir değeri yoktur
+- c) Başarılı girişimci başarısızlıktan yılmaz
+- d) İş planı hazırlamadan girişim kurmak olanaksızdır
+- e) İş fikri çok karmaşık ise başarı garantidir
+
+<details>
+<summary>Cevap</summary>
+
+**e) İş fikri çok karmaşık ise başarı garantidir**
+
+Bu bir girişimcilik efsanesi: başarılı fikirlerde basitlik öne çıkar.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 10. Görüldüğü yer: lms.
+
+</details>
+
 ## KOSGEB alıştırmaları
 
-Öğrencilerin kitap metninden (Bölüm 1-8) hazırladığı sorular, hocanın soruları değil.
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 12
+### Soru 17
 
 Kitaba göre kurulan işletmelerin yüzde kaçı ilk iki yıl içinde faaliyetlerine devam edebilmektedir?
 
@@ -275,7 +385,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 13
+### Soru 18
 
 Türkiye'deki girişimlerin yaklaşık yüzde kaçı küçük ve orta ölçekli girişimlerdir?
 
@@ -296,7 +406,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 14
+### Soru 19
 
 Organizasyon şeması ile yetki ve sorumluluk dağılımı hangi yönetim fonksiyonunun sonunda ortaya çıkar?
 
@@ -317,7 +427,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 15
+### Soru 20
 
 Belediyelerin halka hizmet için kurduğu ekmek fabrikaları gibi işletmelerin ana amacı nedir?
 
@@ -338,7 +448,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 16
+### Soru 21
 
 Girişimcilik kavramını Fransızca literatürde ilk kez kullanan ve girişimciliği belirsizlik boyutuyla ele alan düşünür kimdir?
 
@@ -359,7 +469,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 17
+### Soru 22
 
 Aşağıdakilerden hangisi kitapta sayılan girişim paydaşlarından biri değildir?
 
@@ -380,7 +490,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 18
+### Soru 23
 
 Takım ruhu oluşturma, anlamlı amaçlar belirleme ve iyi bir ödül-ceza sistemi kurma hangi yönetim fonksiyonuyla ilgilidir?
 
@@ -401,7 +511,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 19
+### Soru 24
 
 1845'te girişimciliğe bütüncül bir yaklaşım getirerek girişimcinin üretim faktörlerini bir araya getirme sorumluluğunu, yani yönetsel yönünü öne çıkaran düşünür kimdir?
 
@@ -422,7 +532,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 20
+### Soru 25
 
 Girişimin kâr, büyüme ve sürdürülebilirlik gibi içsel amaçlarına ulaşması en çok neyle ilgilidir?
 
@@ -443,7 +553,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 21
+### Soru 26
 
 Ortaklarından birinin büyük işletme olduğu bir işletme, bu ortağın hisse oranı yüzde kaçı aşarsa bağımsızlık şartını sağlamadığı için KOBİ sayılmaz?
 
@@ -464,7 +574,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 22
+### Soru 27
 
 Gelir ve refah seviyesinin düşük olduğu ülkelerde hangi girişimcilik motivasyonlarının daha ön planda olduğu belirtilmiştir?
 
@@ -485,7 +595,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 23
+### Soru 28
 
 Kitaba göre girişimcilik için gerekli nitelik ve beceriler hakkında hangisi doğrudur?
 
@@ -506,7 +616,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 24
+### Soru 29
 
 Aşağıdakilerden hangisi KOBİ'lerin ölçeklerinden kaynaklanan dezavantajlarından biridir?
 
@@ -527,7 +637,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 25
+### Soru 30
 
 Planlama aşamasında aşağıdaki sorulardan hangisine cevap aranır?
 
@@ -548,7 +658,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 26
+### Soru 31
 
 Kitapta verilen örneğe göre Arçelik A.Ş. ile Ankara'daki bulaşık makinesi fabrikası arasındaki ilişki nasıl açıklanır?
 
@@ -569,7 +679,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 27
+### Soru 32
 
 İyi ve kötü girişimciyi birbirinden ayıran en temel fark nedir?
 
@@ -590,7 +700,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 28
+### Soru 33
 
 Yönetici ve lider ayrımına ilişkin aşağıdakilerden hangisi doğrudur?
 
@@ -611,7 +721,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 29
+### Soru 34
 
 İşletme tanımında vurgulanan üç temel öğe hangi seçenekte doğru verilmiştir?
 
@@ -632,7 +742,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 30
+### Soru 35
 
 Kişinin istenen bir sonuca ulaşmada sergileyebileceği bilgi ve yeteneklerine olan inancı hangi kavramla ifade edilir?
 
@@ -653,7 +763,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 31
+### Soru 36
 
 Kitaba göre girişimcinin işletmedeki temel fonksiyonu aşağıdakilerden hangisidir?
 
@@ -674,7 +784,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 32
+### Soru 37
 
 Kitaba göre toplumun yaklaşık yüzde kaçını girişimciler oluşturmaktadır?
 
@@ -695,7 +805,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 33
+### Soru 38
 
 Peter Drucker'a göre çevresindeki değişimi doğru okuyup buna uygun hareket eden girişimciler aslında nasıl tanımlanmalıdır?
 
@@ -716,7 +826,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 34
+### Soru 39
 
 Girişimcinin temel sorumluluğunun değişik türlerde yenilikler çıkararak toplumun refahını artırmak olduğunu vurgulayan düşünür kimdir?
 
@@ -737,7 +847,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 35
+### Soru 40
 
 Kitaba göre girişimci ile profesyonel yönetici arasındaki en temel fark nedir?
 
@@ -758,7 +868,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 36
+### Soru 41
 
 Kitaba göre başarılı liderliğin temelinde ne bulunur?
 
@@ -779,7 +889,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 37
+### Soru 42
 
 TOBB verilerinden derlenen sekiz yıllık ortalamaya göre her yıl açılan işletmelerin yaklaşık yüzde kaçı kapanmaktadır?
 
@@ -800,7 +910,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 38
+### Soru 43
 
 Girişimcilik faaliyetlerinin toplamının toplum açısından neye eşit olduğu söylenebilir?
 
@@ -821,7 +931,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 39
+### Soru 44
 
 Girişimcinin henüz pazara girmeden yaptığı yatırımlar ile bu yatırımlardan gelir elde etmeye başladığı süre arasında kalan döneme ne ad verilir?
 
@@ -842,7 +952,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 40
+### Soru 45
 
 TÜİK 2016 verilerine göre KOBİ'ler toplam istihdamın yaklaşık yüzde kaçını gerçekleştirmektedir?
 
@@ -863,7 +973,7 @@ Kaynak: Kitap Bölüm 1. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 41
+### Soru 46
 
 Yürürlükteki KOBİ tanımına göre mikro işletme hangi ölçütlere sahiptir?
 

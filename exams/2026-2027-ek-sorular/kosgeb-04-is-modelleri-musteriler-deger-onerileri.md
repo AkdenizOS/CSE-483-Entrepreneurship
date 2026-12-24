@@ -1,6 +1,6 @@
 # Bölüm 4: İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları
 
-43 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/04-is-modelleri-musteriler-deger-onerileri.md). Ek soruların geneli: [README](README.md).
+48 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/04-is-modelleri-musteriler-deger-onerileri.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -286,11 +286,74 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 4 konusu. Görüldüğü yer: eğit
 
 </details>
 
+### Soru 14
+
+Ana akım yerine aşırı uçlardaki farklı müşterilerin ihtiyacına odaklanan pazarlama?
+
+- a) Uzun kuyruk pazarlama
+- b) Doğrudan pazarlama
+- c) Kitle pazarlama
+- d) Niş pazarlama
+- e) Çok yanlı pazarlama
+
+<details>
+<summary>Cevap</summary>
+
+**a) Uzun kuyruk pazarlama**
+
+Uzun kuyruk: çok satanlar yerine az satanlara odaklanır.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 4, Soru 3. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 15
+
+Satın almaya alternatif olarak ürünü bir süre kullanma hakkından elde edilen gelir modeli?
+
+- a) Pazar yeri
+- b) Yem ve olta
+- c) Kullandıkça öde
+- d) Bedelsiz ve primli
+- e) Kiralama
+
+<details>
+<summary>Cevap</summary>
+
+**e) Kiralama**
+
+Kiralamada ürün satılmaz, belli bir süre kullanma hakkı satılır; gelir bu haktan gelir.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 4, Soru 7. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 16
+
+Fayda, sadakat, kullanım sıklığına göre müşteri kesiti?
+
+- a) Davranışsal
+- b) Bilişsel
+- c) Coğrafi
+- d) Demografik
+- e) Psikografik
+
+<details>
+<summary>Cevap</summary>
+
+**a) Davranışsal**
+
+Bu ölçütler müşterinin ürünle ilişkisini, yani davranışını anlatır. Yaş ve gelir demografik, kişilik ve hobiler psikografik ölçüttür.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 4, Soru 8. Görüldüğü yer: lms.
+
+</details>
+
 ## KOSGEB alıştırmaları
 
-Öğrencilerin kitap metninden (Bölüm 1-8) hazırladığı sorular, hocanın soruları değil.
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 14
+### Soru 17
 
 Satın alma sürecini herhangi bir aşamada geçerli veya geçersiz sebeplerle bozabilen kişilere ne ad verilir?
 
@@ -311,7 +374,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 15
+### Soru 18
 
 Değer Önerisi Kanvası'nda müşterinin işlerini yaparken karşılaştığı rahatsızlık ve engellere ne ad verilir?
 
@@ -332,7 +395,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 16
+### Soru 19
 
 Matkap örneğinde kitaba göre asıl değer önerisi nedir?
 
@@ -353,7 +416,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 17
+### Soru 20
 
 Volt'un bireysel yolculuk paylaşımından kurumsal servis taşımacılığına (Volt Lines) yönelmesi gibi, birikmiş tecrübeyle yeni bir işe yönelmeye ne denir?
 
@@ -374,7 +437,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 18
+### Soru 21
 
 Projelerin en azından kısa vadede batmasına sebep olabilecek maliyet türü hangisidir?
 
@@ -395,7 +458,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 19
+### Soru 22
 
 Steve Blank'in satın alma sürecindeki rollerine göre, kurum bütçesini kontrol eden ve bazen karar vericilerin kararını veto edebilen kişiler kimlerdir?
 
@@ -416,7 +479,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 20
+### Soru 23
 
 Bir iş modelinin değer yaratabilmesi için müşteri elde etme maliyeti (CAC) ile müşterinin ömür boyu değeri (LTV) arasındaki ilişki nasıl olmalıdır?
 
@@ -437,7 +500,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 21
+### Soru 24
 
 ABD'de 800 milyon dolardan fazla yatırım alıp halka arzından 7 ay sonra batan Webvan'ın başarısızlığı kitapta neye bağlanmıştır?
 
@@ -458,7 +521,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 22
+### Soru 25
 
 Ankara'daki emeklilere ürün satmayı planlayan girişimci örneğinde Türkiye'deki 8 milyon emeklinin ayda 10 TL harcamasıyla hesaplanan 960 milyon TL hangi pazar tanımıdır?
 
@@ -479,7 +542,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 23
+### Soru 26
 
 Büyük şirketlerin ilgisini çekecek kadar büyük olmayan, rekabetin az ve kâr marjının yüksek olabildiği küçük müşteri grubunu hedefleyen pazar türü hangisidir?
 
@@ -500,7 +563,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 24
+### Soru 27
 
 Xerox'un 1958'de ilk fotokopi makinesini satmakta başarısız olup sonra başarıya ulaşmasını sağlayan gelir modeli hangisidir?
 
@@ -521,7 +584,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 25
+### Soru 28
 
 Pareto (80-20) kuralına göre aşağıdakilerden hangisi doğrudur?
 
@@ -542,7 +605,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 26
+### Soru 29
 
 Kitaba göre sahibinden.com ve letgo gibi pazar yerleri ağırlıklı olarak hangi modelde çalışır?
 
@@ -563,7 +626,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 27
+### Soru 30
 
 Kitaba göre müşteriyi daha uzun süre tutarak LTV'yi artırmanın en başarılı yolu nedir?
 
@@ -584,7 +647,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 28
+### Soru 31
 
 Kitaptaki balıkçı benzetmesi girişimcilere ne anlatmaktadır?
 
@@ -605,7 +668,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 29
+### Soru 32
 
 Kitaba göre bir etkinliğin 'kilit etkinlik' sayılması için hangi özellik gerekir?
 
@@ -626,7 +689,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 30
+### Soru 33
 
 Müşterileri kişilik özellikleri, ilgi alanları, hobiler ve değerlere göre ayırmak hangi bölümleme yöntemidir?
 
@@ -647,7 +710,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 31
+### Soru 34
 
 Ücretsiz dağıtılan gazetelerde okuyucuların kullanıcı, reklam verenlerin müşteri olduğu pazar türü hangisidir?
 
@@ -668,7 +731,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 32
+### Soru 35
 
 Kitaba göre satışta fiyatın alt ve üst sınırları nasıl belirlenir?
 
@@ -689,7 +752,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 33
+### Soru 36
 
 Chris Anderson'a göre bedelsiz ve primli (freemium) modelde ürünün yaklaşık ne kadarı ücretli satılabilirse kârlı bir iş modeli olabilir?
 
@@ -710,7 +773,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 34
+### Soru 37
 
 Başka imkânı olmadığı için girişimciliğe yönelenlerin yaptığı ve genellikle fazla büyüme ihtimali olmayan girişimcilik türü hangisidir?
 
@@ -731,7 +794,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 35
+### Soru 38
 
 Kanvas İş Modeli'nin geliştiricisi kimdir?
 
@@ -752,7 +815,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 36
+### Soru 39
 
 Eric Ries'ten uyarlanan tanıma göre yüksek büyüme potansiyelli girişimciler kimlerdir?
 
@@ -773,7 +836,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 37
+### Soru 40
 
 Osterwalder'e göre iş modeli neyin tarifidir?
 
@@ -794,7 +857,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 38
+### Soru 41
 
 Bir iş fikrinin varsayımını hızlı ve ucuz şekilde sınamak için kullanılan araca ne ad verilir?
 
@@ -815,7 +878,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 39
+### Soru 42
 
 Farkındalık yaratma, değerlendirme, satın alma, dağıtım ve satış sonrası hizmet aşamalarında müşteriyle temas noktalarını ele alan yapı taşı hangisidir?
 
@@ -836,7 +899,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 40
+### Soru 43
 
 Kitaba göre yüksek belirsizlik ortamında başarısızlığın en büyük sebebi nedir?
 
@@ -857,7 +920,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 41
+### Soru 44
 
 Kanvas İş Modeli'nde modelin kalbi olan ve ilk olarak incelenmesi gereken yapı taşları hangileridir?
 
@@ -878,7 +941,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 42
+### Soru 45
 
 Kitaba göre iş fikrinin en önemli varsayımları hangileridir?
 
@@ -899,7 +962,7 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 43
+### Soru 46
 
 İş planlarının yenilikçi girişimciler açısından en büyük sorunu nedir?
 
@@ -917,5 +980,47 @@ Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
 İş planları genellikle 50-100 sayfalık durağan belgelerdir; yüksek belirsizlikte yapılır yapılmaz eskiyebilir. Bu yüzden iş modeliyle başlamak önerilir.
 
 Kaynak: Kitap Bölüm 4. Görüldüğü yer: ek-kitap.
+
+</details>
+
+### Soru 47
+
+İyi ücretli bir işi olan bir mühendis, pazarda karşılanmamış bir ihtiyaç gördüğü için işinden ayrılıp şirket kuruyor. Bu girişimcilik türü hangisidir?
+
+- a) Zorunluluk girişimciliği
+- b) İç girişimcilik
+- c) Fırsat girişimciliği
+- d) Sosyal girişimcilik
+- e) Teknoloji girişimciliği
+
+<details>
+<summary>Cevap</summary>
+
+**c) Fırsat girişimciliği**
+
+Başka seçeneği olduğu halde bir fırsat gördüğü için girişimi seçiyor.
+
+Kaynak: Kitap Bölüm 4 konusu. Görüldüğü yer: lab.
+
+</details>
+
+### Soru 48
+
+Aşağıdakilerden hangisi Business Model Canvas'ın dokuz bloğundan biri değildir?
+
+- a) Değer önerisi
+- b) Müşteri segmentleri
+- c) Gelir akışları
+- d) Anahtar ortaklar
+- e) Rakip analizi
+
+<details>
+<summary>Cevap</summary>
+
+**e) Rakip analizi**
+
+Rakip analizi (competitor analysis) pazar araştırmasının ve iş planının parçasıdır, kanvasın blokları arasında yoktur.
+
+Kaynak: Kitap Bölüm 4 konusu. Görüldüğü yer: lab.
 
 </details>

@@ -1,10 +1,10 @@
 # Video 6: Customer discovery and validation
 
-29 soru. Konu anlatımı: [video notu](../../resources/videos/06-customer-discovery-and-validation.html). Ek soruların geneli: [README](README.md).
+30 soru. Konu anlatımı: [video notu](../../resources/videos/06-customer-discovery-and-validation.html). Ek soruların geneli: [README](README.md).
 
 ## Video alıştırmaları
 
-Öğrencilerin videolardan hazırladığı Türkçe sorular, hocanın soruları değil.
+Videolardan hazırlanmış Türkçe sorular, hocanın soruları değil.
 
 ### Soru 1
 
@@ -583,5 +583,26 @@ Anlatıcı Tide bölümünden önce hangi uyarıyı yapıyor?
 Tıp gibi alanlarda kullanan (doktor) ile ödeyen farklı olabilir.
 
 Kaynak: Video 6, 19:08. Görüldüğü yer: video özeti.
+
+</details>
+
+### Soru 30
+
+Müşteri görüşmelerinden öğrendikleriyle hedef müşteri grubunu ya da çözümünü temelden değiştiren girişimci ne yapmış olur?
+
+- a) Pivot (yön değiştirme)
+- b) Persona oluşturma
+- c) Beachhead market seçme
+- d) Ölçeklenme
+- e) Penetrasyon fiyatlaması
+
+<details>
+<summary>Cevap</summary>
+
+**a) Pivot (yön değiştirme)**
+
+Pivot, öğrendiklerine göre segmenti ya da çözümü değiştirmektir. Product-market fit arayışının normal bir adımıdır.
+
+Kaynak: Video 6 konusu. Görüldüğü yer: lab.
 
 </details>

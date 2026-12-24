@@ -4,7 +4,7 @@
 
 ## Video alıştırmaları
 
-Öğrencilerin videolardan hazırladığı Türkçe sorular, hocanın soruları değil.
+Videolardan hazırlanmış Türkçe sorular, hocanın soruları değil.
 
 ### Soru 1
 

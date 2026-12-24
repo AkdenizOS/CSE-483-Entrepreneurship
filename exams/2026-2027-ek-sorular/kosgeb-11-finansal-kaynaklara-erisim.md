@@ -1,6 +1,6 @@
 # Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim
 
-14 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/11-finansal-kaynaklara-erisim.md). Ek soruların geneli: [README](README.md).
+15 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/11-finansal-kaynaklara-erisim.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -306,5 +306,30 @@ Banka kredileriyle ilgili hangisi doğrudur?
 Spot kredide faiz baştan sabitlenir, anapara ve faiz vade sonunda ödenir. Borçlu cari hesapta faiz değişkendir; muafiyet döviz kredisindedir.
 
 Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 11, Soru 9. Görüldüğü yer: lms.
+
+</details>
+
+## KOSGEB alıştırmaları
+
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
+
+### Soru 15
+
+Girişimciye geri ödeme yükü getirmeyen ve şirketten hisse almayan destek türü hangisidir?
+
+- a) Banka kredisi
+- b) Melek yatırım
+- c) Hibe
+- d) Risk sermayesi
+- e) Aile ve arkadaşlardan borç
+
+<details>
+<summary>Cevap</summary>
+
+**c) Hibe**
+
+Hibe (grant, teşvik) geri ödenmez ve hisse istemez. Şartları olabilir ama borç değildir.
+
+Kaynak: Kitap Bölüm 11 konusu. Görüldüğü yer: lab.
 
 </details>

@@ -1,6 +1,6 @@
 # Bölüm 12: Yenilik Yönetimi
 
-10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/12-yenilik-yonetimi.md). Ek soruların geneli: [README](README.md).
+11 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/12-yenilik-yonetimi.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -227,5 +227,30 @@ Yukarıdakilerden hangileri yenilikçi örgüt kültürünün inşası için ger
 Ödüllendirme, katılım, destekleyen yönetim, iç+dış bilgi. "Sadece" içeren ifadeler koşul değildir.
 
 Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 12, Soru 10. Görüldüğü yer: lms.
+
+</details>
+
+## KOSGEB alıştırmaları
+
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
+
+### Soru 11
+
+Yeni bir fikrin değere dönüştürülerek pazara sunulmasına ne ad verilir?
+
+- a) Yaratıcılık
+- b) Beyin fırtınası
+- c) İcat
+- d) Yenilik
+- e) Fizibilite
+
+<details>
+<summary>Cevap</summary>
+
+**d) Yenilik**
+
+Yenilik (innovation), fikrin değer üreten bir ürün, hizmet ya da sürece dönüşmesidir.
+
+Kaynak: Kitap Bölüm 12 konusu. Görüldüğü yer: lab.
 
 </details>

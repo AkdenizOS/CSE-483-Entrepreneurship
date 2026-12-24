@@ -1,6 +1,6 @@
 # Bölüm 5: Ekonomi, Endüstri, Rekabet ve Müşteri Analizi
 
-42 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/05-ekonomi-endustri-rekabet-musteri-analizi.md). Ek soruların geneli: [README](README.md).
+44 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/05-ekonomi-endustri-rekabet-musteri-analizi.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -262,11 +262,53 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 5 konusu. Görüldüğü yer: eğit
 
 </details>
 
+### Soru 13
+
+Hangisi pazarlık gücü yüksek müşterilerin izleyeceği yollardan değildir?
+
+- a) Girişimcinin markasını güçlü bir şekilde talep etmek
+- b) Kendi koşullarında satın almak
+- c) Girişimciyi ideal olmayan koşullara zorlamak
+- d) Kendi fiyatıyla satın almak
+- e) Kendi istediği nitelikte ürün almak
+
+<details>
+<summary>Cevap</summary>
+
+**a) Girişimcinin markasını güçlü bir şekilde talep etmek**
+
+Güçlü müşteri fiyatını, koşulunu ve niteliği dayatır; markaya talep girişimcinin lehinedir.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 5, Soru 4. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 14
+
+Beş faktör analizindeki beş kritik aktörden hangisi değildir?
+
+- a) Rakipler
+- b) Pazar dışı aktörler
+- c) İkame ürün üreticileri
+- d) Tedarikçiler
+- e) Müşteriler
+
+<details>
+<summary>Cevap</summary>
+
+**b) Pazar dışı aktörler**
+
+Beş aktör: rakipler, müşteriler, tedarikçiler, ikame ürün üreticileri ve pazara yeni girebilecek olanlar.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 5, Soru 8. Görüldüğü yer: lms.
+
+</details>
+
 ## KOSGEB alıştırmaları
 
-Öğrencilerin kitap metninden (Bölüm 1-8) hazırladığı sorular, hocanın soruları değil.
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 13
+### Soru 15
 
 Kitapta Tesla örneği hangi fikri vurgulamak için verilmiştir?
 
@@ -287,7 +329,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 14
+### Soru 16
 
 Talep tahmininde esas olan ilk adım nedir?
 
@@ -308,7 +350,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 15
+### Soru 17
 
 Mobil uygulama geliştiren şirketlerin büyük bilişim şirketlerinin uygulama mağazalarına bağımlı olması ve satış cirosu üzerinden ortalama %30 ödemesi hangi faktöre örnektir?
 
@@ -329,7 +371,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 16
+### Soru 18
 
 Kitaba göre otobüs ile yolcu taşımacılığı yapan şirketler için en tehlikeli rekabet nereden gelir?
 
@@ -350,7 +392,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 17
+### Soru 19
 
 Talebi ekonomik büyümeyle ters yönde hareket edebilen, kriz dönemlerinde artan pazara kitapta verilen örnek hangisidir?
 
@@ -371,7 +413,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 18
+### Soru 20
 
 Kitaba göre üretim sürecinin yalnızca bir tedarikçinin ürünleriyle uyumlu çalışması durumu neye yol açar?
 
@@ -392,7 +434,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 19
+### Soru 21
 
 Kitaba göre meşrubat sektöründe kritik başarı faktörleri hangileridir?
 
@@ -413,7 +455,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 20
+### Soru 22
 
 Ürünün geniş pazarı temsil eden küçük bir alanda deneme amaçlı sunularak tepkilerin gözlendiği deneysel araştırmaya ne ad verilir?
 
@@ -434,7 +476,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 21
+### Soru 23
 
 Faiz oranlarının çok yükselmesi ekonomide hangi sonucu doğurur?
 
@@ -455,7 +497,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 22
+### Soru 24
 
 Aşağıdakilerden hangisi rekabetin şiddetini artıran bir faktördür?
 
@@ -476,7 +518,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 23
+### Soru 25
 
 Kitaba göre tedarikçinin pazarlık gücü büyük oranda neden kaynaklanır?
 
@@ -497,7 +539,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 24
+### Soru 26
 
 'Ben zarar görsem bile rakiplerim daha çok zarar görecek' anlayışıyla yürütülen rekabet nasıl nitelendirilir?
 
@@ -518,7 +560,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 25
+### Soru 27
 
 Kitaba göre döviz kurlarının girişimleri etkilediği üç süreç hangisinde doğru verilmiştir?
 
@@ -539,7 +581,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 26
+### Soru 28
 
 Döviz kurları yükseldiğinde hangi tür işletmelerin daha kârlı ve rekabetçi konuma gelmesi beklenir?
 
@@ -560,7 +602,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 27
+### Soru 29
 
 Kitaba göre rekabet avantajı konumunun iki unsuru nelerdir?
 
@@ -581,7 +623,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 28
+### Soru 30
 
 Kitaba göre başarısız olan restoran ve lokantaların genel ortak özelliği nedir?
 
@@ -602,7 +644,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 29
+### Soru 31
 
 Aşağıdakilerden hangisi Porter'ın beş faktör analizindeki aktörlerden biridir?
 
@@ -623,7 +665,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 30
+### Soru 32
 
 Müşteriler nezdinde pazarlık gücü oluşturmanın yolları arasında hangisi yer alır?
 
@@ -644,7 +686,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 31
+### Soru 33
 
 Aşağıdakilerden hangisi yeni rakiplerin pazara girişini zorlaştıran bir durumdur?
 
@@ -665,7 +707,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 32
+### Soru 34
 
 Merdaneli çamaşır makinelerinin kırsalda tereyağı yapımında kullanıldığının fark edilmesi örneği, müşteriyi anlamaya yönelik hangi temel soruyla ilgilidir?
 
@@ -686,7 +728,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 33
+### Soru 35
 
 Endüstrinin Beş Faktör Analizi'ni geliştiren düşünür kimdir?
 
@@ -707,7 +749,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 34
+### Soru 36
 
 Otel işletmelerinde boş odaları doldurmak için ciddi fiyat indirimlerine gidilmesinin nedeni nedir?
 
@@ -728,7 +770,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 35
+### Soru 37
 
 Geniş bir kitleye talep tahmininin sorulduğu, sonuçların aynı kitleye bildirilip görüş birliği oluşana kadar tekrarlandığı yöntem hangisidir?
 
@@ -749,7 +791,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 36
+### Soru 38
 
 Kitaba göre girişimcilerin kendi mikro pazarları hakkında bilgi edinmek için mutlaka yapması gereken çalışma nedir?
 
@@ -770,7 +812,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 37
+### Soru 39
 
 Kitaba göre rekabet süreçlerinde kimin kazanıp kimin kaybedeceğini belirleyen nihai karar verici kimdir?
 
@@ -791,7 +833,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 38
+### Soru 40
 
 Reel milli gelirin, yani ekonomideki toplam üretimin uzun dönemli artışını ifade eden gösterge hangisidir?
 
@@ -812,7 +854,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 39
+### Soru 41
 
 Kitaba göre girişimin gerçekleştiği ekonomik ortam en başta neyi etkiler?
 
@@ -833,7 +875,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 40
+### Soru 42
 
 Kitaba göre endüstri analizinde pek çok girişimcinin yaptığı en büyük hatalardan biri nedir?
 
@@ -854,7 +896,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 41
+### Soru 43
 
 İş gücü konusunda kitabın girişimcilere uyarısı nedir?
 
@@ -875,7 +917,7 @@ Kaynak: Kitap Bölüm 5. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 42
+### Soru 44
 
 Benzer üretim süreçleri ve ürünlerle faaliyet gösteren işletmelerin toplamı hangi kavramla ifade edilir?
 

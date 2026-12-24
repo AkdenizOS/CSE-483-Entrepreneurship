@@ -1,6 +1,6 @@
 # Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme
 
-45 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md). Ek soruların geneli: [README](README.md).
+48 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -325,11 +325,53 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 2 konusu. Görüldüğü yer: eğit
 
 </details>
 
+### Soru 16
+
+İhtiyaçla ilgili hangisi yanlıştır?
+
+- a) Direkt olarak ihtiyacı gidermeye çalışmak girişimci için doğru bir hamledir
+- b) İhtiyaç trendlere göre değişebilir
+- c) Araçları değişse bile ihtiyaçlar devam eder
+- d) İhtiyaç zamana göre değişebilir
+- e) İhtiyaç bir kişinin eksikliğini hissettiği şeydir
+
+<details>
+<summary>Cevap</summary>
+
+**a) Direkt olarak ihtiyacı gidermeye çalışmak girişimci için doğru bir hamledir**
+
+İnsanlar ihtiyacını yanlış ifade edebilir (Ford'un "daha hızlı atlar" sözü). Doğrudan ihtiyacı gidermeye çalışmak yanlış yol olabilir.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 2, Soru 2. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 17
+
+Hangisi yanlıştır?
+
+- a) Girişimci olmak için mucit olmak gerekir
+- b) Ürüne dönüşeceği öngörülen tohuma fikir denir
+- c) Birine iyilik yapmaya çalışırken inovasyon yapılabilir
+- d) Doğru problemi bulmak fırsatları çoğaltır
+- e) Çevredeki bir probleme çözüm ararken inovasyon yapılabilir
+
+<details>
+<summary>Cevap</summary>
+
+**a) Girişimci olmak için mucit olmak gerekir**
+
+Girişimci olmak için mucit olmak gerekmez.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 2, Soru 4. Görüldüğü yer: lms.
+
+</details>
+
 ## KOSGEB alıştırmaları
 
-Öğrencilerin kitap metninden (Bölüm 1-8) hazırladığı sorular, hocanın soruları değil.
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 16
+### Soru 18
 
 Henry Ford'a atfedilen 'Eğer insanlara ne istediğini sorsaydım, daha hızlı giden atlar isterdi' sözü neyi göstermektedir?
 
@@ -350,7 +392,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 17
+### Soru 19
 
 Kitaba göre güneş enerjisi panelleri 1970'li yıllara kıyasla yaklaşık kaç kat ucuzlamıştır?
 
@@ -371,7 +413,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 18
+### Soru 20
 
 Önce empati kurup müşteriyi anlamaya, sonra probleme odaklanıp fikir ve prototip geliştirmeye dayanan yöntem hangisidir?
 
@@ -392,7 +434,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 19
+### Soru 21
 
 Kitaba göre en uzun vadede işe yarayan ve kopyalanması zor inovasyon kaynağı hangisidir?
 
@@ -413,7 +455,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 20
+### Soru 22
 
 Bir binadaki boş alanların ev sahibi için problem olduğunu fark eden girişimcilerin önce Green Desk, sonra kurduğu ortak çalışma alanı girişimi hangisidir?
 
@@ -434,7 +476,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 21
+### Soru 23
 
 Gençlerin sosyal medyayı rahat kullandığını gözlemleyen yeni nesil bankaların daha görsel ve sosyal uygulamalar çıkarması hangi fırsat kaynağını gösterir?
 
@@ -455,7 +497,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 22
+### Soru 24
 
 USB belleğini evde unutan Drew Houston'ın bu problemi çözmek için kurduğu girişim hangisidir?
 
@@ -476,7 +518,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 23
+### Soru 25
 
 BDDK'nın Ödeme Kuruluşları lisansıyla faturaların bakkallardan bile ödenebilir hale gelmesi hangi fırsat kaynağına örnektir?
 
@@ -497,7 +539,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 24
+### Soru 26
 
 Müşteri keşfi sırasında aşağıdakilerden hangisi yapılmamalıdır?
 
@@ -518,7 +560,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 25
+### Soru 27
 
 Snowboard satmak için uygun bir e-ticaret altyapısı bulamayan girişimcinin kurduğu online mağaza platformu hangisidir?
 
@@ -539,7 +581,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 26
+### Soru 28
 
 Kitaba göre bir fikir için asıl önemli olan nedir?
 
@@ -560,7 +602,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 27
+### Soru 29
 
 Kitaba göre Uber ve Lyft gibi firmaların ortaya çıkışı hangi yaklaşımla açıklanır?
 
@@ -581,7 +623,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 28
+### Soru 30
 
 Tasarım ajansı işleten iki girişimcinin, en sevmedikleri iş olan e-posta tasarımı problemini çözmek için kurduğu girişim hangisidir?
 
@@ -602,7 +644,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 29
+### Soru 31
 
 Potansiyel bir müşterinin veya müşteri grubunun yaşadığı sıkıntıya ne ad verilir?
 
@@ -623,7 +665,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 30
+### Soru 32
 
 Temel özellikleri ücretsiz sunup ekstra özellikleri ücretlendirmek hangi tür inovasyona örnektir?
 
@@ -644,7 +686,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 31
+### Soru 33
 
 Kolayca sıkılabilen paspas ve kaymayan askı gibi ürünleri gördüğü problemlerden yola çıkarak geliştiren girişimci kimdir?
 
@@ -665,7 +707,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 32
+### Soru 34
 
 Kitapta 'bir ürüne dönüşeceği öngörülen tohum' olarak tanımlanan kavram hangisidir?
 
@@ -686,7 +728,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 33
+### Soru 35
 
 Uygun pazar şartlarının oluşması, ürünü yapacak ortamın oluşması ve finansal desteğin bulunması hangi kavramı tanımlar?
 
@@ -707,7 +749,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 34
+### Soru 36
 
 Starbucks'ın şubelerini ev ortamına benzeterek farklı bir hizmet sunması hangi tür inovasyondur?
 
@@ -728,7 +770,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 35
+### Soru 37
 
 Kitapta inovasyon nasıl tanımlanmaktadır?
 
@@ -749,7 +791,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 36
+### Soru 38
 
 MP3 çalar ve müzik dinleme örneğinde asıl ihtiyaç hangisidir?
 
@@ -770,7 +812,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 37
+### Soru 39
 
 Alışveriş merkezlerinin vale hizmeti sunmaya başlaması kitapta hangi tespitin bir örneği olarak verilmiştir?
 
@@ -791,7 +833,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 38
+### Soru 40
 
 Sahibi tarafından tam kullanılmayan varlıkların başkalarınca da kullanılabilir hale getirilmesine dayanan pazar trendi hangisidir?
 
@@ -812,7 +854,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 39
+### Soru 41
 
 Köpek şampuanı örneğinde girişimcinin müşteriye sorması gereken daha anlamlı ve öğretici soru hangisidir?
 
@@ -833,7 +875,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 40
+### Soru 42
 
 Müşteri keşfinde müşterinin anlattığı hikâyeler neden değerlidir?
 
@@ -854,7 +896,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 41
+### Soru 43
 
 Kitapta verilen örneğe göre Türkiye'de 2010'dan itibaren İnternet üzerinden takı satmak için kurulan girişimlerin ne kadarı batmıştır?
 
@@ -875,7 +917,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 42
+### Soru 44
 
 Google'ın temel altyapısı, akademik makalelerdeki hangi mantığın İnternet'e uyarlanmasıyla ortaya çıkmıştır?
 
@@ -896,7 +938,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 43
+### Soru 45
 
 Kitaba göre inovasyonun en büyük düşmanı nedir?
 
@@ -917,7 +959,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 44
+### Soru 46
 
 Uzmanların problem ve çözüm ilişkisi konusundaki tavsiyesi hangisidir?
 
@@ -938,7 +980,7 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 45
+### Soru 47
 
 'Jobs to be done' olarak bilinen yöntemin temel yaklaşımı nedir?
 
@@ -956,5 +998,26 @@ Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
 Yapılacak işler yöntemi, duvara fotoğraf asmak isteyen kişinin çekice değil delik açmaya ihtiyacı olduğu örneğiyle, araca değil işe odaklanmayı anlatır.
 
 Kaynak: Kitap Bölüm 2. Görüldüğü yer: ek-kitap.
+
+</details>
+
+### Soru 48
+
+Bir iş fikrinin iş fırsatı sayılması için aşağıdakilerden hangisi gereklidir?
+
+- a) Fikrin daha önce hiç düşünülmemiş olması
+- b) Fikir için patent alınmış olması
+- c) Girişimcinin o alanda diplomasının olması
+- d) Büyük bir yatırımcının bulunmuş olması
+- e) Ürün için para ödemeye razı müşterilerin olması
+
+<details>
+<summary>Cevap</summary>
+
+**e) Ürün için para ödemeye razı müşterilerin olması**
+
+Fırsat, pazarı olan fikirdir: birileri ondan fayda görmeli ve bunun için ödemeli.
+
+Kaynak: Kitap Bölüm 2 konusu. Görüldüğü yer: lab.
 
 </details>

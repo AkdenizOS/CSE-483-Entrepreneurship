@@ -1,6 +1,6 @@
 # Bölüm 3: Yapılabilirlik Analizi
 
-43 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/03-yapilabilirlik-analizi.md). Ek soruların geneli: [README](README.md).
+48 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/03-yapilabilirlik-analizi.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -287,11 +287,95 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3 konusu. Görüldüğü yer: eğit
 
 </details>
 
+### Soru 14
+
+Mevcut bir pazarda ürünün tercih edilmesi ve satın alım gücünün olmasına ne denir?
+
+- a) İhtiyaç
+- b) Güdü
+- c) Talep
+- d) Değişim
+- e) İstek
+
+<details>
+<summary>Cevap</summary>
+
+**c) Talep**
+
+Talep = istek + satın alma gücü.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 1. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 15
+
+Yenilikleri Benimseme Teorisi'ne göre en az kişiden oluşan grup?
+
+- a) Geç çoğunluk
+- b) Yenilikçiler
+- c) Erken çoğunluk
+- d) Erken benimseyenler
+- e) Geriden gelenler
+
+<details>
+<summary>Cevap</summary>
+
+**b) Yenilikçiler**
+
+Yenilikçiler en küçük gruptur.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 5. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 16
+
+Hangisi girişimin başarısında rol alan önemli faktörlerden biri değildir?
+
+- a) Kurucuların kâr paylarının eşit olması
+- b) Ortaklık ve şirket yapısı
+- c) Kurucuların geçmişi
+- d) Kurucular arası iş bölümü
+- e) Kurucuların vizyonu
+
+<details>
+<summary>Cevap</summary>
+
+**a) Kurucuların kâr paylarının eşit olması**
+
+Hisse eşit değil, katkı ve risk oranında dağıtılmalı.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 6. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 17
+
+"Müşteriler ürünü değil faydayı satın alır; bunu göremeyen firmalar pazarlama körlüğü yaşar" sözü kimin?
+
+- a) Richard Bagozzi
+- b) Sidney Levy
+- c) Philip Kotler
+- d) Michael E. Porter
+- e) Theodore Levitt
+
+<details>
+<summary>Cevap</summary>
+
+**e) Theodore Levitt**
+
+Theodore Levitt (Marketing Myopia).
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 9. Görüldüğü yer: lms.
+
+</details>
+
 ## KOSGEB alıştırmaları
 
-Öğrencilerin kitap metninden (Bölüm 1-8) hazırladığı sorular, hocanın soruları değil.
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 14
+### Soru 18
 
 Levitt'in tanımladığı, firmanın müşterinin satın aldığı faydayı değil ürünün kendisini odağa alması durumuna ne ad verilir?
 
@@ -312,7 +396,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 15
+### Soru 19
 
 Pegasus'un otobüs fiyatlarına yakın fiyatlarla karayolu yolcularını havayoluna çekmesi kitapta neyin örneğidir?
 
@@ -333,7 +417,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 16
+### Soru 20
 
 Kitaba göre en büyük uçurum hangi iki grup arasındadır?
 
@@ -354,7 +438,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 17
+### Soru 21
 
 Girişimcinin hangi ayda ne kadar ciroyla yatırdığı parayı çıkarabileceğini gösteren hesap hangisidir?
 
@@ -375,7 +459,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 18
+### Soru 22
 
 Yatırımcılar iş planında girişimcilerden genellikle nasıl bir finansal tablo ister?
 
@@ -396,7 +480,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 19
+### Soru 23
 
 Alıcı ile satıcıları birleştiren ve aracıları ortadan kaldırarak erişilebilirliği artıran platformların genel adı nedir?
 
@@ -417,7 +501,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 20
+### Soru 24
 
 İstanbul'daki otellere hizmet vermek isteyen bir girişimci için 'İstanbul'daki tüm otellerin sayısı' hangi pazar tanımına karşılık gelir?
 
@@ -438,7 +522,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 21
+### Soru 25
 
 Butigo örneğinde, site açılmadan önce yapılan karşılama sayfası (landing page) kampanyası kısa sürede kaç üyeye ulaşmıştır?
 
@@ -459,7 +543,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 22
+### Soru 26
 
 Kitapta kurucuların değerlendirildiği dört başlık hangisinde doğru verilmiştir?
 
@@ -480,7 +564,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 23
+### Soru 27
 
 Yatırımcıların bir girişimde aradıkları özellikler arasında birinci sırada ne gelir?
 
@@ -501,7 +585,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 24
+### Soru 28
 
 Karşılanması ekstra memnuniyet yaratmayan ancak eksikliği büyük memnuniyetsizlik doğuran, 'hijyen faktörü' de denen ihtiyaç tipi hangisidir?
 
@@ -522,7 +606,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 25
+### Soru 29
 
 Bir süre çok hızlı talep görüp ardından talebi aniden düşen ürünlere (ahizeli telefon kulaklığı gibi) ne ad verilir?
 
@@ -543,7 +627,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 26
+### Soru 30
 
 Kitaba göre iyi girişimcilerin riske yaklaşımı nasıldır?
 
@@ -564,7 +648,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 27
+### Soru 31
 
 Yeniliklerin Benimsenmesi Teorisi'ne göre yeni bir teknolojiyle yeni bir pazara giren şirketin ilk müşterileri kimlerdir?
 
@@ -585,7 +669,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 28
+### Soru 32
 
 Butigo ekibinin sorunlarının cevabını bulduğu ve sonrasında 'Hadi test edelim' yaklaşımını benimsediği metodoloji hangisidir?
 
@@ -606,7 +690,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 29
+### Soru 33
 
 Cember.net örneği kitapta neyi göstermek için verilmiştir?
 
@@ -627,7 +711,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 30
+### Soru 34
 
 Kitaba göre başarılı girişimler için tavsiye edilen üçlü ekip yapısı hangisidir?
 
@@ -648,7 +732,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 31
+### Soru 35
 
 Ekibin sahip olduğu kaynak, yetenek ve vizyonun iş fikriyle uyumlu olmasına ne ad verilir?
 
@@ -669,7 +753,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 32
+### Soru 36
 
 Kitapta 'cahil cesareti' ile bilgiye dayalı cesaret arasındaki fark nasıl açıklanmıştır?
 
@@ -690,7 +774,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 33
+### Soru 37
 
 Kitaba göre henüz fikir aşamasındaki bir girişim nasıl nitelendirilir?
 
@@ -711,7 +795,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 34
+### Soru 38
 
 Ortaklık yapısı konusunda kitaptaki tavsiye hangisidir?
 
@@ -732,7 +816,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 35
+### Soru 39
 
 Bir kişi bir ürünü istiyor ancak satın alma gücü yetersizse bu durum nedir?
 
@@ -753,7 +837,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 36
+### Soru 40
 
 Bir işe 100.000 TL yatıran girişimci beşinci aydan itibaren ayda 10.000 TL kâr ediyorsa kitaba göre geri ödeme süresi kaç aydır?
 
@@ -774,7 +858,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 37
+### Soru 41
 
 Kitaba göre yeni girişimler için sermaye ihtiyacını karşılamanın en etkili yolu hangisidir?
 
@@ -795,7 +879,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 38
+### Soru 42
 
 Chobani kurucusu Hamdi Ulukaya'nın işe başlarken çalışanlarına önerdiği ilk iş neydi?
 
@@ -816,7 +900,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 39
+### Soru 43
 
 Butigo'nun lansmandan sonra ilk ayda yaşadığı hayal kırıklığının temel nedeni olarak kitapta hangisi öne çıkar?
 
@@ -837,7 +921,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 40
+### Soru 44
 
 Firmanın kendi kaynaklarıyla erişebileceği hedef kitleye ne ad verilir?
 
@@ -858,7 +942,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 41
+### Soru 45
 
 Simit Sarayı kurucusu Haluk Okutur'un vizyonu kitapta nasıl ifade edilmiştir?
 
@@ -879,7 +963,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 42
+### Soru 46
 
 Barbaros Özbugutu ve Tahsin Işın'ın kurduğu İyzico'nun başarısında kitaba göre en büyük etken nedir?
 
@@ -900,7 +984,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 43
+### Soru 47
 
 Kitaba göre girişimci neye âşık olmalıdır?
 
@@ -918,5 +1002,26 @@ Kitaba göre girişimci neye âşık olmalıdır?
 Birçok girişimci çözümüne âşık olup başka hiçbir şey görmez; oysa girişimci çözmek istediği soruna âşık olmalı ve buna dair vizyona sahip olmalıdır.
 
 Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
+
+</details>
+
+### Soru 48
+
+Bir kafe sahibi anket yerine bir hafta müşterilerini gözlemliyor ve çoğunun priz aradığını fark ediyor. Ankette kimse prizden söz etmemişti. Bulduğu ihtiyaç hangi tiptir?
+
+- a) İfade edilen ihtiyaç
+- b) Zorunlu ihtiyaç
+- c) Gizli ihtiyaç
+- d) Doğrusal ihtiyaç
+- e) Fiziksel ihtiyaç
+
+<details>
+<summary>Cevap</summary>
+
+**c) Gizli ihtiyaç**
+
+Müşterinin dile getirmediği, gözlemle bulunan ihtiyaç gizli ihtiyaçtır (latent need). Rakipler anketle bunu duymaz.
+
+Kaynak: Kitap Bölüm 3 konusu. Görüldüğü yer: lab.
 
 </details>

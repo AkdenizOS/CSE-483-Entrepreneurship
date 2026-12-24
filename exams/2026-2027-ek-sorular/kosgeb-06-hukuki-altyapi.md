@@ -1,6 +1,6 @@
 # Bölüm 6: Hukuki Altyapı
 
-39 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Ek soruların geneli: [README](README.md).
+45 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -207,11 +207,118 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 6 konusu. Görüldüğü yer: eğit
 
 </details>
 
+### Soru 10
+
+Teşebbüslerin kuruluş süreci hangi aşamayla tamamlanır?
+
+- a) Ticaret müdürlüğünce tescil
+- b) Sözleşmenin imzalanması
+- c) Sözleşmenin hazırlanması
+- d) Türkiye Ticaret Sicili Gazetesi'nde ilan
+- e) İmzaların notere tasdiki
+
+<details>
+<summary>Cevap</summary>
+
+**d) Türkiye Ticaret Sicili Gazetesi'nde ilan**
+
+İlanla tamamlanır. Tüzel kişilik ise tescille doğar.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 3. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 11
+
+I. Anonim  
+II. Limited  
+III. Kollektif. Hangilerinde ortağın şahsından çok koyduğu sermaye (pay) önemlidir?
+
+- a) I ve II
+- b) Yalnız II
+- c) I ve III
+- d) I, II ve III
+- e) II ve III
+
+<details>
+<summary>Cevap</summary>
+
+**a) I ve II**
+
+Sermaye şirketleri: anonim ve limited.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 4. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 12
+
+Bonoya ilişkin hangisi yanlıştır?
+
+- a) Yetkili temsilci imzası geçersizdir
+- b) Keşidecinin imzası yoksa bono geçersizdir
+- c) Düzenleyen kabul etmiş muhatap gibi sorumludur
+- d) İmza el yazısıyla olmalıdır
+- e) Düzenleyen bedeli vadede kayıtsız şartsız ödemeyi taahhüt eder
+
+<details>
+<summary>Cevap</summary>
+
+**a) Yetkili temsilci imzası geçersizdir**
+
+Yetkili temsilcinin imzası geçerlidir.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 5. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 13
+
+Kanunen gerekli organ yoksa ya da genel kurul toplanamıyorsa feshe karar veren mahkeme?
+
+- a) İstinaf
+- b) Bölge idare
+- c) Asliye ticaret
+- d) Ağır ceza
+- e) Asliye hukuk
+
+<details>
+<summary>Cevap</summary>
+
+**c) Asliye ticaret**
+
+Feshe, şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesi karar verir.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 6. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 14
+
+Limited şirketin yönetim ve temsiliyle ilgili hangisi yanlıştır?
+
+- a) Yönetim ve temsil şirket sözleşmesiyle düzenlenir
+- b) Uzun süre müdüre yetki tanımak, değişiklik için sözleşme değişikliği gerektirir
+- c) Müdürler genel kurula bırakılmamış konularda yetkilidir
+- d) Yönetim ve temsil yetkisi müdür sıfatını taşıyan üçüncü kişilere verilir
+- e) En az bir ortağın yönetim ve temsil yetkisi bulunmalıdır
+
+<details>
+<summary>Cevap</summary>
+
+**d) Yönetim ve temsil yetkisi müdür sıfatını taşıyan üçüncü kişilere verilir**
+
+En az bir ortağın yönetim ve temsil yetkisi olmalı; yetki yalnızca üçüncü kişilere verilmez.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 7. Görüldüğü yer: lms.
+
+</details>
+
 ## KOSGEB alıştırmaları
 
-Öğrencilerin kitap metninden (Bölüm 1-8) hazırladığı sorular, hocanın soruları değil.
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 10
+### Soru 15
 
 Ticari işletme ile esnaf işletmesi arasındaki sınır hangi düzenlemeyle belirlenir?
 
@@ -232,7 +339,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 11
+### Soru 16
 
 Kişilere teşebbüs kurma hakkı tanıyan ve girişimcileri 'herkes' olarak ifade eden Anayasa maddesi hangisidir?
 
@@ -253,7 +360,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 12
+### Soru 17
 
 Düzenlendiği yerde ödenecek bir çek kaç gün içinde muhatap bankaya ibraz edilmelidir?
 
@@ -274,7 +381,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 13
+### Soru 18
 
 Ana sözleşmede aksi belirtilmemişse limited şirket sözleşmesi hangi çoğunlukla değiştirilebilir?
 
@@ -295,7 +402,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 14
+### Soru 19
 
 Türk Borçlar Kanunu'na göre kurulan adi ortaklıklar hangi niteliktedir?
 
@@ -316,7 +423,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 15
+### Soru 20
 
 Kitaba göre bonoların temel işlevi nedir?
 
@@ -337,7 +444,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 16
+### Soru 21
 
 Nakit ve kişisel emek dışındaki ayni sermayenin şirkete konulmasından önce ne yapılmalıdır?
 
@@ -358,7 +465,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 17
+### Soru 22
 
 Bir senedin çek vasfına sahip olabilmesi için metninde hangisinin bulunması zorunludur?
 
@@ -379,7 +486,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 18
+### Soru 23
 
 6502 sayılı Kanun'a göre ayıplı mal satın alan tüketicinin seçimlik hakları arasında hangisi yer almaz?
 
@@ -400,7 +507,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 19
+### Soru 24
 
 Kitaba göre bir kişinin esnaf mı yoksa tacir mi olduğunu belirlemede belirleyici olan nedir?
 
@@ -421,7 +528,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 20
+### Soru 25
 
 Bankacılık ve sigortacılık gibi faaliyetler hangi yapılar tarafından yürütülebilir?
 
@@ -442,7 +549,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 21
+### Soru 26
 
 Kitaba göre unvan, işletme adı ve marka neyi birbirinden ayırır?
 
@@ -463,7 +570,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 22
+### Soru 27
 
 Esnaf ile tacir arasındaki yükümlülük farklarıyla ilgili hangisi doğrudur?
 
@@ -484,7 +591,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 23
+### Soru 28
 
 Tacirler arasında, fatura teslim tarihinden itibaren kaç gün içinde içeriğine itiraz edilmezse fatura içeriği kabul edilmiş sayılır?
 
@@ -505,7 +612,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 24
+### Soru 29
 
 TTK'ya göre aşağıdaki şirketlerden hangisi şahıs şirketidir?
 
@@ -526,7 +633,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 25
+### Soru 30
 
 Malın ayıplı olduğu teslim sırasında açıkça belli ise alıcı bu durumu kaç gün içinde satıcıya ihbar etmelidir?
 
@@ -547,7 +654,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 26
+### Soru 31
 
 Bir ticari işletme açtığını gazete, radyo vb. ilan araçlarıyla halka bildiren kimse, fiilen işletmeye başlamamış olsa bile hukuken nasıl kabul edilir?
 
@@ -568,7 +675,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 27
+### Soru 32
 
 Kitaba göre limited şirket ortaklarının sorumluluğu ile ilgili hangisi doğrudur?
 
@@ -589,7 +696,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 28
+### Soru 33
 
 Kitaba göre şirket ana sözleşmesi hakkında hangisi doğrudur?
 
@@ -610,7 +717,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 29
+### Soru 34
 
 Kişisel emeğin sermaye olarak konulmasıyla ilgili hangisi doğrudur?
 
@@ -631,7 +738,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 30
+### Soru 35
 
 Asgari sermayenin öngörüldüğü hallerde taahhüt edilen sermaye nasıl ödenir?
 
@@ -652,7 +759,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 31
+### Soru 36
 
 Kitaba göre bir işletmenin KOBİ sayılması ile işletme türü arasındaki ilişki nasıldır?
 
@@ -673,7 +780,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 32
+### Soru 37
 
 TTK'ya göre tacirin yükümlülükleri arasında hangisi yer alır?
 
@@ -694,7 +801,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 33
+### Soru 38
 
 Ticaret unvanlarıyla ilgili kitapta belirtilen kural hangisidir?
 
@@ -715,7 +822,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 34
+### Soru 39
 
 Kitaba göre aşağıdakilerden hangisi haksız rekabet kapsamında değerlendirilir?
 
@@ -736,7 +843,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 35
+### Soru 40
 
 Aşağıdakilerden hangisinin ortaklarından ayrı bir tüzel kişiliği vardır?
 
@@ -757,7 +864,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 36
+### Soru 41
 
 Limited şirkette müdürün şirketle rekabet oluşturan bir faaliyette bulunması hangi durumda mümkündür?
 
@@ -778,7 +885,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 37
+### Soru 42
 
 Ön yüzüne birbirine paralel iki çizgi çekilen çek nasıl ödenir?
 
@@ -799,7 +906,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 38
+### Soru 43
 
 Ödenmiş sermayenin büyük kısmı kuruluş masraflarına harcanırsa şirketin kredi kullanabilmesi için ortakların veya müdürün kefil olması hangi sonucu doğurur?
 
@@ -820,7 +927,7 @@ Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 39
+### Soru 44
 
 Limited şirket sözleşmesinde asgari olarak bulunması gereken unsurlardan biri hangisidir?
 
@@ -838,5 +945,26 @@ Limited şirket sözleşmesinde asgari olarak bulunması gereken unsurlardan bir
 TTK m.576'ya göre unvan ve merkez, işletme konusu, esas sermaye bilgileri, müdürlerin kimlikleri ve ilanların şekli sözleşmede yer almalıdır.
 
 Kaynak: Kitap Bölüm 6. Görüldüğü yer: ek-kitap.
+
+</details>
+
+### Soru 45
+
+Hangi yapıda işletme sahibi, işletmenin borçlarından kişisel mal varlığıyla sınırsız olarak sorumludur?
+
+- a) Limited şirket
+- b) Anonim şirket
+- c) Teknokentte kurulan limited şirket
+- d) Şahıs işletmesi
+- e) Halka açık anonim şirket
+
+<details>
+<summary>Cevap</summary>
+
+**d) Şahıs işletmesi**
+
+Şahıs işletmesinin ayrı bir tüzel kişiliği yoktur; işletme sahibinin kendisidir, borç da onundur.
+
+Kaynak: Kitap Bölüm 6 konusu. Görüldüğü yer: lab.
 
 </details>

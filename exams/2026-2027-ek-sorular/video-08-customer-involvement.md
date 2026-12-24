@@ -1,10 +1,10 @@
 # Video 8: Customer involvement
 
-12 soru. Konu anlatımı: [video notu](../../resources/videos/08-customer-involvement.html). Ek soruların geneli: [README](README.md).
+13 soru. Konu anlatımı: [video notu](../../resources/videos/08-customer-involvement.html). Ek soruların geneli: [README](README.md).
 
 ## Video alıştırmaları
 
-Öğrencilerin videolardan hazırladığı Türkçe sorular, hocanın soruları değil.
+Videolardan hazırlanmış Türkçe sorular, hocanın soruları değil.
 
 ### Soru 1
 
@@ -243,5 +243,26 @@ Kaynak: Video 8, 5:34. Görüldüğü yer: video özeti.
 Slaytta "Confirmatory hypothesis testing" başlığıyla veriliyor.
 
 Kaynak: Video 8, 7:01. Görüldüğü yer: video özeti.
+
+</details>
+
+### Soru 13
+
+Müşterinin, hizmetin arkasında henüz bir teknoloji değil insan emeği olduğunu bilmediği MVP türü hangisidir?
+
+- a) Concierge MVP
+- b) Landing page
+- c) Wizard of Oz MVP
+- d) Video MVP
+- e) Wireframe
+
+<details>
+<summary>Cevap</summary>
+
+**c) Wizard of Oz MVP**
+
+Müşteri bir web dükkanı görür, arkada bir insan çalışır. Zappos'un ayakkabı fotoğrafları bunun örneği.
+
+Kaynak: Video 8 konusu. Görüldüğü yer: lab.
 
 </details>

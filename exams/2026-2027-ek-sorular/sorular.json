@@ -13,21 +13,22 @@
   {
    "id": "ek-kitap",
    "title": "KOSGEB alıştırmaları",
-   "note": "Öğrencilerin kitap metninden (Bölüm 1-8) hazırladığı sorular, hocanın soruları değil"
+   "note": "Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil"
   },
   {
    "id": "ek-video",
    "title": "Video alıştırmaları",
-   "note": "Öğrencilerin videolardan hazırladığı Türkçe sorular, hocanın soruları değil"
+   "note": "Videolardan hazırlanmış Türkçe sorular, hocanın soruları değil"
   }
  ],
  "sources": {
   "kitap": "kitabın \"Kendimizi Sınayalım\" testleri; cevapları kitabın anahtarından",
   "eğitim": "csehavuz.vercel.app \"KOSGEB eğitim değerlendirme soruları\"",
-  "lms": "KOSGEB İleri Girişimcilik eğitiminin bölüm sınavları; soru metinleri kısaltılmış",
+  "lms": "KOSGEB Geleneksel ve İleri Girişimcilik eğitimlerinin bölüm sınavları; soru metinleri kısaltılmış",
   "ek-kitap": "csehavuz.vercel.app \"Kitap ek soruları\"; kitap metninden hazırlanmış",
   "ek-ders": "csehavuz.vercel.app \"CSE 483 ders soruları\"; videolardan hazırlanmış",
-  "video özeti": "bir öğrencinin video olay örgüsü çalışma sayfasındaki sorular"
+  "video özeti": "bir öğrencinin video olay örgüsü çalışma sayfasındaki sorular",
+  "lab": "AkdenizOS Lab için hazırlanmış alıştırma soruları"
  },
  "questions": [
   {
@@ -13783,6 +13784,866 @@
    "ref": "Video 15, 7:22",
    "sources": [
     "video özeti"
+   ]
+  },
+  {
+   "id": "q820",
+   "topic": "kosgeb-01",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "I. Uzun çalışma saatleri\nII. Düzensiz gelir\nIII. Stresli yaşam\nIV. Ölçüsüz büyüme. Hangileri girişimcilikte en çok karşılaşılan zorluklardandır?",
+   "options": [
+    "I, II ve IV",
+    "I ve III",
+    "I ve II",
+    "I, II, III ve IV",
+    "I, II ve III"
+   ],
+   "answer": 4,
+   "why": "Engeller uzun çalışma saatleri, düzensiz gelir ve stresli yaşamdır. Ölçüsüz büyüme bir zorluk değil, başarısızlık nedenidir.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 1",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q821",
+   "topic": "kosgeb-01",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "I. Tutarlı\nII. İş birliğine önem veren\nIII. Sorunlara geçici çözümler üreten. Hangileri etkili liderin özelliğidir?",
+   "options": [
+    "I ve III",
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II"
+   ],
+   "answer": 4,
+   "why": "Etkili lider sorunlara yaratıcı çözüm üretir, geçici değil.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 5",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q822",
+   "topic": "kosgeb-01",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Hangisi girişimcilik başarısızlığında bir sebep olduğu kadar çoğu zaman bir sonuçtur?",
+   "options": [
+    "Çevresel nedenler",
+    "Ölçüsüz büyüme",
+    "Girişimci ve ekip ile ilgili nedenler",
+    "Kuruluş öncesi yeterli araştırmanın yapılmaması",
+    "Nakit yetersizliği"
+   ],
+   "answer": 4,
+   "why": "Diğer nedenler sonunda nakit sorununa varır; nakit yetersizliği hem neden hem sonuçtur.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 8",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q823",
+   "topic": "kosgeb-01",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Girişimcinin en önemli fonksiyonu hangisidir?",
+   "options": [
+    "Finansal destek bulabilmesi",
+    "Öz sermayeye sahip olması",
+    "İş fikrini saklı tutması",
+    "Yenilik yapması ve yenilikçi bir işletme kurması",
+    "Başarıya karşı toleransının düşük olması"
+   ],
+   "answer": 3,
+   "why": "Girişimcinin en önemli sorumluluğu yeniliktir.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 9",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q824",
+   "topic": "kosgeb-01",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Hangisi girişimcilik hakkında doğru bir bilgi değildir?",
+   "options": [
+    "Yenilik sadece daha önce kimsede olmayan bir ürün değildir",
+    "Tek başına iş fikrinin bir değeri yoktur",
+    "Başarılı girişimci başarısızlıktan yılmaz",
+    "İş planı hazırlamadan girişim kurmak olanaksızdır",
+    "İş fikri çok karmaşık ise başarı garantidir"
+   ],
+   "answer": 4,
+   "why": "Bu bir girişimcilik efsanesi: başarılı fikirlerde basitlik öne çıkar.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 1, Soru 10",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q825",
+   "topic": "kosgeb-02",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "İhtiyaçla ilgili hangisi yanlıştır?",
+   "options": [
+    "Direkt olarak ihtiyacı gidermeye çalışmak girişimci için doğru bir hamledir",
+    "İhtiyaç trendlere göre değişebilir",
+    "Araçları değişse bile ihtiyaçlar devam eder",
+    "İhtiyaç zamana göre değişebilir",
+    "İhtiyaç bir kişinin eksikliğini hissettiği şeydir"
+   ],
+   "answer": 0,
+   "why": "İnsanlar ihtiyacını yanlış ifade edebilir (Ford'un \"daha hızlı atlar\" sözü). Doğrudan ihtiyacı gidermeye çalışmak yanlış yol olabilir.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 2, Soru 2",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q826",
+   "topic": "kosgeb-02",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Hangisi yanlıştır?",
+   "options": [
+    "Girişimci olmak için mucit olmak gerekir",
+    "Ürüne dönüşeceği öngörülen tohuma fikir denir",
+    "Birine iyilik yapmaya çalışırken inovasyon yapılabilir",
+    "Doğru problemi bulmak fırsatları çoğaltır",
+    "Çevredeki bir probleme çözüm ararken inovasyon yapılabilir"
+   ],
+   "answer": 0,
+   "why": "Girişimci olmak için mucit olmak gerekmez.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 2, Soru 4",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q827",
+   "topic": "kosgeb-03",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Mevcut bir pazarda ürünün tercih edilmesi ve satın alım gücünün olmasına ne denir?",
+   "options": [
+    "İhtiyaç",
+    "Güdü",
+    "Talep",
+    "Değişim",
+    "İstek"
+   ],
+   "answer": 2,
+   "why": "Talep = istek + satın alma gücü.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 1",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q828",
+   "topic": "kosgeb-03",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Yenilikleri Benimseme Teorisi'ne göre en az kişiden oluşan grup?",
+   "options": [
+    "Geç çoğunluk",
+    "Yenilikçiler",
+    "Erken çoğunluk",
+    "Erken benimseyenler",
+    "Geriden gelenler"
+   ],
+   "answer": 1,
+   "why": "Yenilikçiler en küçük gruptur.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 5",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q829",
+   "topic": "kosgeb-03",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Hangisi girişimin başarısında rol alan önemli faktörlerden biri değildir?",
+   "options": [
+    "Kurucuların kâr paylarının eşit olması",
+    "Ortaklık ve şirket yapısı",
+    "Kurucuların geçmişi",
+    "Kurucular arası iş bölümü",
+    "Kurucuların vizyonu"
+   ],
+   "answer": 0,
+   "why": "Hisse eşit değil, katkı ve risk oranında dağıtılmalı.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 6",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q830",
+   "topic": "kosgeb-03",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "\"Müşteriler ürünü değil faydayı satın alır; bunu göremeyen firmalar pazarlama körlüğü yaşar\" sözü kimin?",
+   "options": [
+    "Richard Bagozzi",
+    "Sidney Levy",
+    "Philip Kotler",
+    "Michael E. Porter",
+    "Theodore Levitt"
+   ],
+   "answer": 4,
+   "why": "Theodore Levitt (Marketing Myopia).",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 9",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q831",
+   "topic": "kosgeb-04",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Ana akım yerine aşırı uçlardaki farklı müşterilerin ihtiyacına odaklanan pazarlama?",
+   "options": [
+    "Uzun kuyruk pazarlama",
+    "Doğrudan pazarlama",
+    "Kitle pazarlama",
+    "Niş pazarlama",
+    "Çok yanlı pazarlama"
+   ],
+   "answer": 0,
+   "why": "Uzun kuyruk: çok satanlar yerine az satanlara odaklanır.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 4, Soru 3",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q832",
+   "topic": "kosgeb-04",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Satın almaya alternatif olarak ürünü bir süre kullanma hakkından elde edilen gelir modeli?",
+   "options": [
+    "Pazar yeri",
+    "Yem ve olta",
+    "Kullandıkça öde",
+    "Bedelsiz ve primli",
+    "Kiralama"
+   ],
+   "answer": 4,
+   "why": "Kiralamada ürün satılmaz, belli bir süre kullanma hakkı satılır; gelir bu haktan gelir.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 4, Soru 7",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q833",
+   "topic": "kosgeb-04",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Fayda, sadakat, kullanım sıklığına göre müşteri kesiti?",
+   "options": [
+    "Davranışsal",
+    "Bilişsel",
+    "Coğrafi",
+    "Demografik",
+    "Psikografik"
+   ],
+   "answer": 0,
+   "why": "Bu ölçütler müşterinin ürünle ilişkisini, yani davranışını anlatır. Yaş ve gelir demografik, kişilik ve hobiler psikografik ölçüttür.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 4, Soru 8",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q834",
+   "topic": "kosgeb-05",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Hangisi pazarlık gücü yüksek müşterilerin izleyeceği yollardan değildir?",
+   "options": [
+    "Girişimcinin markasını güçlü bir şekilde talep etmek",
+    "Kendi koşullarında satın almak",
+    "Girişimciyi ideal olmayan koşullara zorlamak",
+    "Kendi fiyatıyla satın almak",
+    "Kendi istediği nitelikte ürün almak"
+   ],
+   "answer": 0,
+   "why": "Güçlü müşteri fiyatını, koşulunu ve niteliği dayatır; markaya talep girişimcinin lehinedir.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 5, Soru 4",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q835",
+   "topic": "kosgeb-05",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Beş faktör analizindeki beş kritik aktörden hangisi değildir?",
+   "options": [
+    "Rakipler",
+    "Pazar dışı aktörler",
+    "İkame ürün üreticileri",
+    "Tedarikçiler",
+    "Müşteriler"
+   ],
+   "answer": 1,
+   "why": "Beş aktör: rakipler, müşteriler, tedarikçiler, ikame ürün üreticileri ve pazara yeni girebilecek olanlar.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 5, Soru 8",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q836",
+   "topic": "kosgeb-06",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Teşebbüslerin kuruluş süreci hangi aşamayla tamamlanır?",
+   "options": [
+    "Ticaret müdürlüğünce tescil",
+    "Sözleşmenin imzalanması",
+    "Sözleşmenin hazırlanması",
+    "Türkiye Ticaret Sicili Gazetesi'nde ilan",
+    "İmzaların notere tasdiki"
+   ],
+   "answer": 3,
+   "why": "İlanla tamamlanır. Tüzel kişilik ise tescille doğar.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 3",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q837",
+   "topic": "kosgeb-06",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "I. Anonim\nII. Limited\nIII. Kollektif. Hangilerinde ortağın şahsından çok koyduğu sermaye (pay) önemlidir?",
+   "options": [
+    "I ve II",
+    "Yalnız II",
+    "I ve III",
+    "I, II ve III",
+    "II ve III"
+   ],
+   "answer": 0,
+   "why": "Sermaye şirketleri: anonim ve limited.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 4",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q838",
+   "topic": "kosgeb-06",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Bonoya ilişkin hangisi yanlıştır?",
+   "options": [
+    "Yetkili temsilci imzası geçersizdir",
+    "Keşidecinin imzası yoksa bono geçersizdir",
+    "Düzenleyen kabul etmiş muhatap gibi sorumludur",
+    "İmza el yazısıyla olmalıdır",
+    "Düzenleyen bedeli vadede kayıtsız şartsız ödemeyi taahhüt eder"
+   ],
+   "answer": 0,
+   "why": "Yetkili temsilcinin imzası geçerlidir.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 5",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q839",
+   "topic": "kosgeb-06",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Kanunen gerekli organ yoksa ya da genel kurul toplanamıyorsa feshe karar veren mahkeme?",
+   "options": [
+    "İstinaf",
+    "Bölge idare",
+    "Asliye ticaret",
+    "Ağır ceza",
+    "Asliye hukuk"
+   ],
+   "answer": 2,
+   "why": "Feshe, şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesi karar verir.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 6",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q840",
+   "topic": "kosgeb-06",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Limited şirketin yönetim ve temsiliyle ilgili hangisi yanlıştır?",
+   "options": [
+    "Yönetim ve temsil şirket sözleşmesiyle düzenlenir",
+    "Uzun süre müdüre yetki tanımak, değişiklik için sözleşme değişikliği gerektirir",
+    "Müdürler genel kurula bırakılmamış konularda yetkilidir",
+    "Yönetim ve temsil yetkisi müdür sıfatını taşıyan üçüncü kişilere verilir",
+    "En az bir ortağın yönetim ve temsil yetkisi bulunmalıdır"
+   ],
+   "answer": 3,
+   "why": "En az bir ortağın yönetim ve temsil yetkisi olmalı; yetki yalnızca üçüncü kişilere verilmez.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 6, Soru 7",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q841",
+   "topic": "kosgeb-07",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "\"…… gerçek hayattaki davranışı değerlendirip yön verir, …… felsefenin dalı olarak ahlaki bağıntıların niteliğini inceler.\" Boşluklara sırasıyla ne gelir?",
+   "options": [
+    "Ahlak felsefesi – Etik",
+    "Ahlak – Etik",
+    "Ahlak – Ontoloji",
+    "Etik – Ahlak",
+    "Ontoloji – Epistemoloji"
+   ],
+   "answer": 1,
+   "why": "Ahlak yaşanan olgu, etik onun araştırılması.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 7, Soru 1",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q842",
+   "topic": "kosgeb-07",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Etik ilkelere aykırı sayılmaya en uzak olan?",
+   "options": [
+    "Daha fazla çalışma isteği",
+    "Kolay yoldan para kazanma isteği",
+    "Müşteriyi aldatma",
+    "Daha fazla kazanma hırsı",
+    "İşi önemsememe"
+   ],
+   "answer": 0,
+   "why": "Daha fazla çalışmak etik ihlal değildir.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 7, Soru 2",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q843",
+   "topic": "kosgeb-07",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Etik liderlik ve etik davranışın oluşumuyla ilgili hangisi yanlıştır?",
+   "options": [
+    "Hafif suçlar nispeten ehemmiyetsizdir",
+    "Etik liderlikte kurallardan çok tutum ve davranış önemlidir",
+    "Girişimci önce davranışlarıyla liderlik etmelidir",
+    "Kişiden kişiye geçen sahtekârlık aşındırıcıdır",
+    "Önemsenmeyen davranışlar kanıksanabilir"
+   ],
+   "answer": 0,
+   "why": "Sosyal bulaşma: küçük ihlaller birikip kanıksanır.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 7, Soru 7",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q844",
+   "topic": "kosgeb-07",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Bölgede bol bulunan madene rağmen geri dönüşüme azami gayret hangi ilke?",
+   "options": [
+    "Kaynakları etkin kullanma",
+    "Sorumluluk bilinci",
+    "Adil olma",
+    "Güvenilir olma",
+    "Dürüst olma"
+   ],
+   "answer": 0,
+   "why": "Bolluk israfı haklı çıkarmaz.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 7, Soru 9",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q845",
+   "topic": "kosgeb-08",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Devletin koyduğu kurallar ve değişiklikleri PEST'in hangi başlığında?",
+   "options": [
+    "Teknolojik",
+    "Politik",
+    "Sosyal",
+    "Ekonomik",
+    "Güçlü yönler"
+   ],
+   "answer": 1,
+   "why": "PEST'in politik başlığı devletin koyduğu kuralları ve bunlardaki değişiklikleri kapsar.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 8, Soru 2",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q846",
+   "topic": "kosgeb-08",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Pazarlama yönetim sürecinde planlara uygun faaliyetlerin yürütülmesi?",
+   "options": [
+    "Planlama",
+    "Düzenleme",
+    "Kontrol",
+    "Uygulama",
+    "Analiz"
+   ],
+   "answer": 3,
+   "why": "Süreç: analiz → planlama → uygulama → kontrol.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 8, Soru 5",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q847",
+   "topic": "kosgeb-08",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "Sürekli ürüne odaklanıp çevresel değişimi görmemek ve rekabet avantajını kaybetmek?",
+   "options": [
+    "Üretim odaklılık",
+    "Müşteri değeri",
+    "Pazarlama miyopluğu",
+    "Ürün odaklılık",
+    "İhtiyaç yanılgısı"
+   ],
+   "answer": 2,
+   "why": "Kodak bunun örneğidir: film üretimini geliştirirken dijital fotoğrafçılığı göremedi.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 8, Soru 6",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q848",
+   "topic": "kosgeb-08",
+   "group": "egitim",
+   "lang": "tr",
+   "stem": "\"Toplumun ihtiyaç ve isteklerini karşılamak için değer taşıyan ürün/hizmet ya da fikirlerin yaratılması, sunulması ve değişimi\" hangi kavram?",
+   "options": [
+    "Pazarlama",
+    "Tüketici",
+    "Müşteri",
+    "Satış",
+    "Tüketim"
+   ],
+   "answer": 0,
+   "why": "Değer taşıyan ürün, hizmet ya da fikrin yaratılması, sunulması ve değişimi pazarlamanın tanımıdır; satış bunun yalnızca bir parçasıdır.",
+   "ref": "KOSGEB çevrimiçi eğitimi, Bölüm 8, Soru 8",
+   "sources": [
+    "lms"
+   ]
+  },
+  {
+   "id": "q849",
+   "topic": "kosgeb-04",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "İyi ücretli bir işi olan bir mühendis, pazarda karşılanmamış bir ihtiyaç gördüğü için işinden ayrılıp şirket kuruyor. Bu girişimcilik türü hangisidir?",
+   "options": [
+    "Zorunluluk girişimciliği",
+    "İç girişimcilik",
+    "Fırsat girişimciliği",
+    "Sosyal girişimcilik",
+    "Teknoloji girişimciliği"
+   ],
+   "answer": 2,
+   "why": "Başka seçeneği olduğu halde bir fırsat gördüğü için girişimi seçiyor.",
+   "ref": "Kitap Bölüm 4 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q850",
+   "topic": "kosgeb-11",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Girişimciye geri ödeme yükü getirmeyen ve şirketten hisse almayan destek türü hangisidir?",
+   "options": [
+    "Banka kredisi",
+    "Melek yatırım",
+    "Hibe",
+    "Risk sermayesi",
+    "Aile ve arkadaşlardan borç"
+   ],
+   "answer": 2,
+   "why": "Hibe (grant, teşvik) geri ödenmez ve hisse istemez. Şartları olabilir ama borç değildir.",
+   "ref": "Kitap Bölüm 11 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q851",
+   "topic": "kosgeb-12",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Yeni bir fikrin değere dönüştürülerek pazara sunulmasına ne ad verilir?",
+   "options": [
+    "Yaratıcılık",
+    "Beyin fırtınası",
+    "İcat",
+    "Yenilik",
+    "Fizibilite"
+   ],
+   "answer": 3,
+   "why": "Yenilik (innovation), fikrin değer üreten bir ürün, hizmet ya da sürece dönüşmesidir.",
+   "ref": "Kitap Bölüm 12 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q852",
+   "topic": "video-08",
+   "group": "ek-video",
+   "lang": "tr",
+   "stem": "Müşterinin, hizmetin arkasında henüz bir teknoloji değil insan emeği olduğunu bilmediği MVP türü hangisidir?",
+   "options": [
+    "Concierge MVP",
+    "Landing page",
+    "Wizard of Oz MVP",
+    "Video MVP",
+    "Wireframe"
+   ],
+   "answer": 2,
+   "why": "Müşteri bir web dükkanı görür, arkada bir insan çalışır. Zappos'un ayakkabı fotoğrafları bunun örneği.",
+   "ref": "Video 8 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q853",
+   "topic": "kosgeb-02",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Bir iş fikrinin iş fırsatı sayılması için aşağıdakilerden hangisi gereklidir?",
+   "options": [
+    "Fikrin daha önce hiç düşünülmemiş olması",
+    "Fikir için patent alınmış olması",
+    "Girişimcinin o alanda diplomasının olması",
+    "Büyük bir yatırımcının bulunmuş olması",
+    "Ürün için para ödemeye razı müşterilerin olması"
+   ],
+   "answer": 4,
+   "why": "Fırsat, pazarı olan fikirdir: birileri ondan fayda görmeli ve bunun için ödemeli.",
+   "ref": "Kitap Bölüm 2 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q854",
+   "topic": "video-06",
+   "group": "ek-video",
+   "lang": "tr",
+   "stem": "Müşteri görüşmelerinden öğrendikleriyle hedef müşteri grubunu ya da çözümünü temelden değiştiren girişimci ne yapmış olur?",
+   "options": [
+    "Pivot (yön değiştirme)",
+    "Persona oluşturma",
+    "Beachhead market seçme",
+    "Ölçeklenme",
+    "Penetrasyon fiyatlaması"
+   ],
+   "answer": 0,
+   "why": "Pivot, öğrendiklerine göre segmenti ya da çözümü değiştirmektir. Product-market fit arayışının normal bir adımıdır.",
+   "ref": "Video 6 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q855",
+   "topic": "kosgeb-06",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Hangi yapıda işletme sahibi, işletmenin borçlarından kişisel mal varlığıyla sınırsız olarak sorumludur?",
+   "options": [
+    "Limited şirket",
+    "Anonim şirket",
+    "Teknokentte kurulan limited şirket",
+    "Şahıs işletmesi",
+    "Halka açık anonim şirket"
+   ],
+   "answer": 3,
+   "why": "Şahıs işletmesinin ayrı bir tüzel kişiliği yoktur; işletme sahibinin kendisidir, borç da onundur.",
+   "ref": "Kitap Bölüm 6 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q856",
+   "topic": "kosgeb-08",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Pazara güçlü yeni bir rakibin girmesi, SWOT analizinde hangi başlığa yazılır?",
+   "options": [
+    "Tehdit",
+    "Zayıf yön",
+    "Güçlü yön",
+    "Fırsat",
+    "Pazar payı"
+   ],
+   "answer": 0,
+   "why": "Tehdit (threat): dışarıdan gelen, senin kontrol edemediğin olumsuz etken.",
+   "ref": "Kitap Bölüm 8 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q857",
+   "topic": "kosgeb-10",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Aylık sabit gideri 45.000 TL olan bir atölye ürününü 150 TL'ye satıyor; birim değişken maliyet 60 TL. Başabaş noktası aylık kaç adettir?",
+   "options": [
+    "300",
+    "500",
+    "750",
+    "214",
+    "90"
+   ],
+   "answer": 1,
+   "why": "Katkı payı 150 − 60 = 90 TL, 45.000 / 90 = 500. Kontrol: 500 adette gelir 75.000 TL, maliyet 45.000 + 30.000 = 75.000 TL.",
+   "ref": "Kitap Bölüm 10 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q858",
+   "topic": "kosgeb-10",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Gelir tablosunda kâr eden bir girişim, yine de çalışanlarının maaşını ödeyemiyor. En olası sebep hangisidir?",
+   "options": [
+    "Başabaş noktasının altında satış yapması",
+    "Bilançosunda hiç varlık olmaması",
+    "Müşterilerin geç ödemesi, tedarikçilerin peşin istemesiyle nakdin bitmesi",
+    "Fiyatı maliyetin altında belirlemesi",
+    "Hukuki yapısının şahıs işletmesi olması"
+   ],
+   "answer": 2,
+   "why": "Kâr satışın yazıldığı anda görünür, nakit ise tahsil edilince gelir. Kâr nakit değildir; bunu nakit akışı tablosu gösterir.",
+   "ref": "Kitap Bölüm 10 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q859",
+   "topic": "kosgeb-04",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Aşağıdakilerden hangisi Business Model Canvas'ın dokuz bloğundan biri değildir?",
+   "options": [
+    "Değer önerisi",
+    "Müşteri segmentleri",
+    "Gelir akışları",
+    "Anahtar ortaklar",
+    "Rakip analizi"
+   ],
+   "answer": 4,
+   "why": "Rakip analizi (competitor analysis) pazar araştırmasının ve iş planının parçasıdır, kanvasın blokları arasında yoktur.",
+   "ref": "Kitap Bölüm 4 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q860",
+   "topic": "video-09",
+   "group": "ek-video",
+   "lang": "tr",
+   "stem": "Bir şirket hiç iş makinesi sahibi olmadan, iş makinesi sahipleri ile makine kiralamak isteyen firmaları online bir platformda buluşturuyor. Bu iş modeli yapısı hangisidir?",
+   "options": [
+    "Make-sell",
+    "Reseller",
+    "Simetrik platform (pazaryeri)",
+    "Lisanslama / franchising",
+    "Abonelik"
+   ],
+   "answer": 2,
+   "why": "İki taraf birbirine eşit değerde; platform aracılık eder. TTE01x'teki FLOOW2 örneği; KOSGEB'in adıyla pazaryeri iş modeli.",
+   "ref": "Video 9 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q861",
+   "topic": "kosgeb-07",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Bir girişimci daha çok emek veren çalışanına daha yüksek ücret, büyük sipariş veren müşterisine daha yüksek indirim veriyor. Bölüm 7'ye göre bu durum için hangisi doğrudur?",
+   "options": [
+    "Adil olma ilkesine aykırıdır, çünkü herkese eşit davranılmıyor.",
+    "Adil olma ilkesine uygundur; ilke hak edene hak ettiğini vermektir.",
+    "Dürüstlük ilkesine aykırıdır.",
+    "Güvenilirlik ilkesine aykırıdır, çünkü öngörülemez.",
+    "Kaynakları etkin kullanma ilkesine aykırıdır."
+   ],
+   "answer": 1,
+   "why": "Kitap açıkça söylüyor: adil olma, çalışanlara eşit ücret ödememeyi ve müşterilere farklı indirim uygulamayı gerektirebilir.",
+   "ref": "Kitap Bölüm 7 konusu",
+   "sources": [
+    "lab"
+   ]
+  },
+  {
+   "id": "q862",
+   "topic": "kosgeb-03",
+   "group": "ek-kitap",
+   "lang": "tr",
+   "stem": "Bir kafe sahibi anket yerine bir hafta müşterilerini gözlemliyor ve çoğunun priz aradığını fark ediyor. Ankette kimse prizden söz etmemişti. Bulduğu ihtiyaç hangi tiptir?",
+   "options": [
+    "İfade edilen ihtiyaç",
+    "Zorunlu ihtiyaç",
+    "Gizli ihtiyaç",
+    "Doğrusal ihtiyaç",
+    "Fiziksel ihtiyaç"
+   ],
+   "answer": 2,
+   "why": "Müşterinin dile getirmediği, gözlemle bulunan ihtiyaç gizli ihtiyaçtır (latent need). Rakipler anketle bunu duymaz.",
+   "ref": "Kitap Bölüm 3 konusu",
+   "sources": [
+    "lab"
    ]
   }
  ]

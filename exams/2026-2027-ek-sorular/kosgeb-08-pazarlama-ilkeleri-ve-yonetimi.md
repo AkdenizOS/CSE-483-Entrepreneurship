@@ -1,6 +1,6 @@
 # Bölüm 8: Pazarlama İlkeleri ve Yönetimi
 
-39 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Ek soruların geneli: [README](README.md).
+44 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -223,11 +223,95 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 8 konusu. Görüldüğü yer: eğit
 
 </details>
 
+### Soru 11
+
+Devletin koyduğu kurallar ve değişiklikleri PEST'in hangi başlığında?
+
+- a) Teknolojik
+- b) Politik
+- c) Sosyal
+- d) Ekonomik
+- e) Güçlü yönler
+
+<details>
+<summary>Cevap</summary>
+
+**b) Politik**
+
+PEST'in politik başlığı devletin koyduğu kuralları ve bunlardaki değişiklikleri kapsar.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 8, Soru 2. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 12
+
+Pazarlama yönetim sürecinde planlara uygun faaliyetlerin yürütülmesi?
+
+- a) Planlama
+- b) Düzenleme
+- c) Kontrol
+- d) Uygulama
+- e) Analiz
+
+<details>
+<summary>Cevap</summary>
+
+**d) Uygulama**
+
+Süreç: analiz → planlama → uygulama → kontrol.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 8, Soru 5. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 13
+
+Sürekli ürüne odaklanıp çevresel değişimi görmemek ve rekabet avantajını kaybetmek?
+
+- a) Üretim odaklılık
+- b) Müşteri değeri
+- c) Pazarlama miyopluğu
+- d) Ürün odaklılık
+- e) İhtiyaç yanılgısı
+
+<details>
+<summary>Cevap</summary>
+
+**c) Pazarlama miyopluğu**
+
+Kodak bunun örneğidir: film üretimini geliştirirken dijital fotoğrafçılığı göremedi.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 8, Soru 6. Görüldüğü yer: lms.
+
+</details>
+
+### Soru 14
+
+"Toplumun ihtiyaç ve isteklerini karşılamak için değer taşıyan ürün/hizmet ya da fikirlerin yaratılması, sunulması ve değişimi" hangi kavram?
+
+- a) Pazarlama
+- b) Tüketici
+- c) Müşteri
+- d) Satış
+- e) Tüketim
+
+<details>
+<summary>Cevap</summary>
+
+**a) Pazarlama**
+
+Değer taşıyan ürün, hizmet ya da fikrin yaratılması, sunulması ve değişimi pazarlamanın tanımıdır; satış bunun yalnızca bir parçasıdır.
+
+Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 8, Soru 8. Görüldüğü yer: lms.
+
+</details>
+
 ## KOSGEB alıştırmaları
 
-Öğrencilerin kitap metninden (Bölüm 1-8) hazırladığı sorular, hocanın soruları değil.
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 11
+### Soru 15
 
 Kotler ve Keller'in 'müşteri değer üçlüsü' hangi unsurlardan oluşur?
 
@@ -248,7 +332,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 12
+### Soru 16
 
 Üzerinde kişinin resmi olan doğum günü pastası üretimi gibi, her müşteriye özel ürün tasarlanan 'terzi işi' hedefleme stratejisi hangisidir?
 
@@ -269,7 +353,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 13
+### Soru 17
 
 Fiyatın, müşterilerin ödemeyi kabul edecekleri ve ürüne algıladıkları değere göre belirlendiği yöntem hangisidir?
 
@@ -290,7 +374,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 14
+### Soru 18
 
 Anadolu Efes'in 'Ritmix' malt içeceğinin 4 milyon dolarlık yatırıma rağmen başarısız olmasının en göze çarpan nedeni nedir?
 
@@ -311,7 +395,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 15
+### Soru 19
 
 Ürün ile tüketici arasında hiçbir aracı olmadan, örneğin firmanın kendi web sitesinden doğrudan satış yapılan kanal tasarımı hangisidir?
 
@@ -332,7 +416,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 16
+### Soru 20
 
 Tek ve Özgül'ün tanımına göre pazarlama nedir?
 
@@ -353,7 +437,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 17
+### Soru 21
 
 Kodak'ın sürekli daha iyi fotoğraf filmleri üretirken dijital fotoğrafçılıktaki gelişmeleri öngörememesi hangi kavrama örnektir?
 
@@ -374,7 +458,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 18
+### Soru 22
 
 Bisiklet kullanıcılarının bir kısmının zayıflama, bir kısmının ulaşım, bir kısmının eğlence amacıyla bisiklet talep etmesi hangi bölümlendirmeye örnektir?
 
@@ -395,7 +479,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 19
+### Soru 23
 
 T-Box markasının tişörtleri küçük ambalajlara sıkıştırıp para üstünü ambalajın içine yerleştirmesi hangi fırsat kaynağının örneğidir?
 
@@ -416,7 +500,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 20
+### Soru 24
 
 Almanya'da susayan birinin soda, Anadolu insanının ayran içmeyi tercih etmesi hangi kavramın örneğidir?
 
@@ -437,7 +521,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 21
+### Soru 25
 
 Kitaba göre pazarlama faaliyetlerinin özü nedir?
 
@@ -458,7 +542,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 22
+### Soru 26
 
 Engel, Blackwell ve Miniard'a göre ihtiyaç en özet biçimde nasıl tanımlanır?
 
@@ -479,7 +563,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 23
+### Soru 27
 
 Tutundurma karmasının dört temel unsuru hangisinde doğru verilmiştir?
 
@@ -500,7 +584,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 24
+### Soru 28
 
 Kitaba göre bir ürünün tüketiciye sağladığı değer nasıl tanımlanır?
 
@@ -521,7 +605,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 25
+### Soru 29
 
 Kitapta araba örneğiyle anlatılan ihtiyaç türlerinden 'tüketicilerin satış fiyatı ucuz değil, yakıt ve bakım giderleri az olan arabaları istemesi' hangisidir?
 
@@ -542,7 +626,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 26
+### Soru 30
 
 Kitapta 'ürünün raftaki satış elemanı' olarak nitelendirilen unsur hangisidir?
 
@@ -563,7 +647,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 27
+### Soru 31
 
 Politik, ekonomik, sosyal ve teknolojik çevre faktörlerinin analizine ne ad verilir?
 
@@ -584,7 +668,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 28
+### Soru 32
 
 Kitaba göre ihtiyaç ve istek sayısı hakkında hangisi doğrudur?
 
@@ -605,7 +689,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 29
+### Soru 33
 
 Gıda gibi sık tüketilen ürünlerde tercih edilen, satış hacmi yüksek ancak dağıtım maliyetinin en yüksek olduğu dağıtım stratejisi hangisidir?
 
@@ -626,7 +710,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 30
+### Soru 34
 
 Pazarlama yönetim sürecinin başından sonuna kadar tüm aşamalarda devam etmesi gereken faaliyet hangisidir?
 
@@ -647,7 +731,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 31
+### Soru 35
 
 e-bebek'in 2003 yılında e-ticaretin yanında fiziki mağazacılığa da başlayarak uyguladığı iş modeli hangisidir?
 
@@ -668,7 +752,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 32
+### Soru 36
 
 Kitaba göre müşteri tatmini nasıl tanımlanır?
 
@@ -689,7 +773,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 33
+### Soru 37
 
 Çocuk bezi talebini bebek sayısı, doğum oranı ve ortalama kullanım miktarı gibi değişkenler üzerinden hesaplayan tahmin yöntemi hangisidir?
 
@@ -710,7 +794,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 34
+### Soru 38
 
 Kitaba göre Coca-Cola açısından meyve suyu markası Dimes nasıl bir rakiptir?
 
@@ -731,7 +815,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 35
+### Soru 39
 
 Kafelere talep arttığı için yeni bir kafe açmak veya yağmurlu havada şemsiye satmak hangi pazar fırsatı kaynağına örnektir?
 
@@ -752,7 +836,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 36
+### Soru 40
 
 Etkili bir pazar bölümlemesinde aranan özellikler hangisinde doğru verilmiştir?
 
@@ -773,7 +857,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 37
+### Soru 41
 
 GZFT analizinde güçlü ve zayıf yönler nasıl belirlenir?
 
@@ -794,7 +878,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 38
+### Soru 42
 
 İlaç sektöründe doktorları ziyaret ederek ilaçlar hakkında bilgi veren ve reçeteye yazılmasına yardımcı olan satış elemanlarının yaptığı satış türüne ne ad verilir?
 
@@ -815,7 +899,7 @@ Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 39
+### Soru 43
 
 Vestel'in benzer özellikteki ürünlerini Regal markasıyla daha düşük fiyata sunması, kitapta fırsat tespit yöntemlerinden hangisine örnek verilmiştir?
 
@@ -833,5 +917,26 @@ Vestel'in benzer özellikteki ürünlerini Regal markasıyla daha düşük fiyat
 İtibarlı markaların benzer özellikte daha düşük kaliteli alternatif ürün sunması bu yöntemin en yaygın örneğidir; ancak kârlılığı düşürebilir.
 
 Kaynak: Kitap Bölüm 8. Görüldüğü yer: ek-kitap.
+
+</details>
+
+### Soru 44
+
+Pazara güçlü yeni bir rakibin girmesi, SWOT analizinde hangi başlığa yazılır?
+
+- a) Tehdit
+- b) Zayıf yön
+- c) Güçlü yön
+- d) Fırsat
+- e) Pazar payı
+
+<details>
+<summary>Cevap</summary>
+
+**a) Tehdit**
+
+Tehdit (threat): dışarıdan gelen, senin kontrol edemediğin olumsuz etken.
+
+Kaynak: Kitap Bölüm 8 konusu. Görüldüğü yer: lab.
 
 </details>

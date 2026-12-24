@@ -1,10 +1,10 @@
 # Video 9: The business model
 
-18 soru. Konu anlatımı: [video notu](../../resources/videos/09-business-model.html). Ek soruların geneli: [README](README.md).
+19 soru. Konu anlatımı: [video notu](../../resources/videos/09-business-model.html). Ek soruların geneli: [README](README.md).
 
 ## Video alıştırmaları
 
-Öğrencilerin videolardan hazırladığı Türkçe sorular, hocanın soruları değil.
+Videolardan hazırlanmış Türkçe sorular, hocanın soruları değil.
 
 ### Soru 1
 
@@ -363,5 +363,26 @@ BE Connect Tool'un iş modeli kanvasından farkı nedir?
 Kanvas kutunun içine, BE Connect kutunun dışına odaklanır.
 
 Kaynak: Video 9, 11:25. Görüldüğü yer: video özeti.
+
+</details>
+
+### Soru 19
+
+Bir şirket hiç iş makinesi sahibi olmadan, iş makinesi sahipleri ile makine kiralamak isteyen firmaları online bir platformda buluşturuyor. Bu iş modeli yapısı hangisidir?
+
+- a) Make-sell
+- b) Reseller
+- c) Simetrik platform (pazaryeri)
+- d) Lisanslama / franchising
+- e) Abonelik
+
+<details>
+<summary>Cevap</summary>
+
+**c) Simetrik platform (pazaryeri)**
+
+İki taraf birbirine eşit değerde; platform aracılık eder. TTE01x'teki FLOOW2 örneği; KOSGEB'in adıyla pazaryeri iş modeli.
+
+Kaynak: Video 9 konusu. Görüldüğü yer: lab.
 
 </details>

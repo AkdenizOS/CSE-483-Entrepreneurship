@@ -1,6 +1,6 @@
 # Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi
 
-8 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Ek soruların geneli: [README](README.md).
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -176,5 +176,51 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 10, Soru 3. Görüldüğü yer: lms
 Günlük satış 7.200/320 = 22,5 → kasa 5,3 + alacak 2,6 + stok 1,7 ≈ 9,6 gün; 2019 günlük satış ≈ 46,8 → 9,6 × 46,8 ≈ 450 (kitabın yuvarlama tarzıyla; yuvarlamasız ≈ 458).
 
 Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 10, Soru 8. Görüldüğü yer: lms.
+
+</details>
+
+## KOSGEB alıştırmaları
+
+Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
+
+### Soru 9
+
+Aylık sabit gideri 45.000 TL olan bir atölye ürününü 150 TL'ye satıyor; birim değişken maliyet 60 TL. Başabaş noktası aylık kaç adettir?
+
+- a) 300
+- b) 500
+- c) 750
+- d) 214
+- e) 90
+
+<details>
+<summary>Cevap</summary>
+
+**b) 500**
+
+Katkı payı 150 − 60 = 90 TL, 45.000 / 90 = 500. Kontrol: 500 adette gelir 75.000 TL, maliyet 45.000 + 30.000 = 75.000 TL.
+
+Kaynak: Kitap Bölüm 10 konusu. Görüldüğü yer: lab.
+
+</details>
+
+### Soru 10
+
+Gelir tablosunda kâr eden bir girişim, yine de çalışanlarının maaşını ödeyemiyor. En olası sebep hangisidir?
+
+- a) Başabaş noktasının altında satış yapması
+- b) Bilançosunda hiç varlık olmaması
+- c) Müşterilerin geç ödemesi, tedarikçilerin peşin istemesiyle nakdin bitmesi
+- d) Fiyatı maliyetin altında belirlemesi
+- e) Hukuki yapısının şahıs işletmesi olması
+
+<details>
+<summary>Cevap</summary>
+
+**c) Müşterilerin geç ödemesi, tedarikçilerin peşin istemesiyle nakdin bitmesi**
+
+Kâr satışın yazıldığı anda görünür, nakit ise tahsil edilince gelir. Kâr nakit değildir; bunu nakit akışı tablosu gösterir.
+
+Kaynak: Kitap Bölüm 10 konusu. Görüldüğü yer: lab.
 
 </details>

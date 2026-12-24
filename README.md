@@ -56,7 +56,8 @@ previous student collected for an exam on it. [`exams/2026-2027-quiz-havuzu/`](e
 has the Moodle quiz questions with answers, sorted by course video and KOSGEB chapter; solve them as a
 quiz on the [lab page](https://akdenizos.org/lab/cse-483/quiz-havuzu.html).
 Practice questions that have not appeared in a quiz are kept apart in
-[`exams/2026-2027-ek-sorular/`](exams/2026-2027-ek-sorular/).
+[`exams/2026-2027-ek-sorular/`](exams/2026-2027-ek-sorular/). Read the chapter notes, each with a link to
+its own questions, on the [lab's KOSGEB page](https://akdenizos.org/lab/cse-483/kosgeb.html).
 
 **5. Write under your own `## Notes — <Name> (<term>)` heading** at the bottom of each week note.
 
@@ -76,6 +77,13 @@ resources/       Syllabus PDF
 resources/videos/  Illustrated notes on the 15 course videos, one HTML page each; Turkish in tr/
 kosgeb/          KOSGEB handbook (PDF) and chapter notes in Turkish: geleneksel/ (midterm), ileri/ (final)
 ```
+
+## Source of truth
+
+This repository holds the questions, KOSGEB notes and video notes. The
+[lab](https://akdenizos.org/lab/cse-483/) reads them from the `main` branch and keeps no copy, so
+write and correct them here. The interactive topic lessons are the one exception: they live in the
+lab's own repository because their animations depend on its code.
 
 ## Taking notes
 
