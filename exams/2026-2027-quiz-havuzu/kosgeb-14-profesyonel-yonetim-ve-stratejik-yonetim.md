@@ -1,10 +1,10 @@
 # Bölüm 14: Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim
 
-6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md). Havuzun geneli: [README](README.md).
+7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 Stratejik yönetimle ilgili aşağıdakilerden hangisi yanlıştır?
 
@@ -27,7 +27,30 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S8; LMS Bölüm 14 S10. Görüldüğ
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
+
+Aşağıdakilerden hangisi farklılaştırma stratejisinin araçları arasında yer alır?
+
+- a) Ölçek ekonomilerine ulaşma
+- b) Saldırgan fiyatlandırma ve tutundurma faaliyetleri
+- c) Çıktı temelli çalışan denetimi
+- d) Müşterilere tamamlayıcı ürünler sunma
+- e) Süreç yeniliği
+
+<details>
+<summary>Cevap</summary>
+
+**d) Müşterilere tamamlayıcı ürünler sunma**
+
+Farklılaştırma, müşteriye rakiplerin vermediği özgün bir değer sunmaktır; tamamlayıcı ürünler bunu sağlar. Ölçek ekonomisi ve saldırgan fiyatlandırma gibi araçlar ise maliyet liderliğine yöneliktir.
+
+Kaynak: Kitap s. 335, Kendimizi Sınayalım S10. Görüldüğü yer: deneme 10.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 0/11 deneme
 
 Aşağıdakilerden hangisi biçimselleşmenin üstünlükleri arasında yer almaz?
 
@@ -48,9 +71,9 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S2; LMS Bölüm 14 S9. Görüldüğ�
 
 </details>
 
-## Soru 3
+## Soru 4
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 0/11 deneme
 
 Karar alma sürecinde yeni fikirlere en fazla ihtiyaç duyulan aşama aşağıdakilerden hangisidir?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S5; LMS Bölüm 14 S6. Görüldüğ�
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 0/11 deneme
 
 Aşağıdakilerden hangisi işlevsel yapının üstünlükleri arasında yer alır?
 
@@ -94,9 +117,9 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 0/11 deneme
 
 Aşağıdakilerden hangisi özendirici bir ücret sistemidir?
 
@@ -117,9 +140,9 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 6
+## Soru 7
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 0/11 deneme
 
 İşlevsel ve çok bölümlü yapıları bir arada uygulama olanağı sağlayan yapı aşağıdakilerden hangisidir?
 

@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 6/9 deneme
+**Kaç kez soruldu:** 6/11 deneme
 
 A car wash at a Shell station and the audit services of the big four firms deliver services rather than physical products. Which of the five business model structures does the lecture on business models place them in?
 
@@ -27,7 +27,7 @@ Kaynak: Video 9. Görüldüğü yer: derleme, deneme 1, deneme 3, deneme 4, dene
 
 ## Soru 2
 
-**Kaç kez soruldu:** 4/9 deneme
+**Kaç kez soruldu:** 6/11 deneme
 
 Flow2 connects owners of expensive industrial equipment with companies that want to rent it. Waze gives drivers a free navigation app and sells the traffic data they generate to local governments and road authorities. What makes Waze an asymmetric rather than a symmetric platform?
 
@@ -44,13 +44,13 @@ Flow2 connects owners of expensive industrial equipment with companies that want
 
 Flow2 iki tarafı doğrudan buluşturur: sahipler kullanıcılara kiralar. Waze'de ise sürücüler ile yol idareleri birbiriyle etkileşmez; sürücülerin verisi idareler için değer yaratmakta kullanılır.
 
-Kaynak: Video 9. Görüldüğü yer: derleme, deneme 1, deneme 3, deneme 5, deneme 7.
+Kaynak: Video 9. Görüldüğü yer: derleme, deneme 1, deneme 3, deneme 5, deneme 7, deneme 10, deneme 11.
 
 </details>
 
 ## Soru 3
 
-**Kaç kez soruldu:** 4/9 deneme
+**Kaç kez soruldu:** 6/11 deneme
 
 A Netflix customer pays every month and may watch as much as they like. Which of the lecture's value-capturing add-ons describe this arrangement?
 
@@ -67,13 +67,13 @@ A Netflix customer pays every month and may watch as much as they like. Which of
 
 Her ay ödeme yapmak tekrarlanan ödemedir (abonelik); istediği kadar izlemek ise sınırsız miktardır. Müşteri sahiplik değil, erişim satın alır.
 
-Kaynak: Video 9. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, deneme 6.
+Kaynak: Video 9. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, deneme 6, deneme 10, deneme 11.
 
 </details>
 
 ## Soru 4
 
-**Kaç kez soruldu:** 4/9 deneme
+**Kaç kez soruldu:** 4/11 deneme
 
 McDonald's and Repair Café both use the licensing or franchising business model structure. According to the lecture, what does this structure give the focal organisation?
 

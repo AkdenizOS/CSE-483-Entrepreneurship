@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 6/9 deneme
+**Kaç kez soruldu:** 6/11 deneme
 
 After several rounds of pivoting based on talks with real-life examples of its persona, a team notices that the persona's needs no longer represent the beachhead market as a whole. What risk does the lecture warn about?
 
@@ -27,7 +27,7 @@ Kaynak: Video 5. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 4, dene
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/9 deneme
+**Kaç kez soruldu:** 4/11 deneme
 
 A replacement rubber ring for a dripping faucet costs about one euro cent to make, yet a customer kept awake at night will gladly pay one euro fifty for it. Which pricing principle does the lecture use this example to illustrate?
 
@@ -44,13 +44,13 @@ A replacement rubber ring for a dripping faucet costs about one euro cent to mak
 
 Müşteri bir sentlik lastiğe değil, rahat bir uykuya para öder. Bu yüzden fiyat maliyeti değil, giderilen sıkıntının değerini izleyebilir.
 
-Kaynak: Video 5. Görüldüğü yer: derleme, deneme 3, deneme 5.
+Kaynak: Video 5. Görüldüğü yer: derleme, deneme 3, deneme 5, deneme 10, deneme 11.
 
 </details>
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 Holland Container Innovations, a TU Delft start-up with a foldable 40-foot cargo container, quantified its customers' financial gain in a business case before re-engineering the folding process. Why does the lecture say this order matters?
 

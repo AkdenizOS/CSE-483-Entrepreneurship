@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 7/9 deneme
+**Kaç kez soruldu:** 8/11 deneme
 
 When presenting a business plan in a pitch, the lecture says two questions need to be answered. Which two?
 
@@ -21,13 +21,36 @@ When presenting a business plan in a pitch, the lecture says two questions need 
 
 Bir sunum, teklifi gerçekten isteyen birilerinin olduğunu (kimin umurunda?) ve bunu sunacak doğru kişinin siz olduğunuzu (neden siz?) göstermelidir. Para, teknoloji ve rakipler bu iki cevabı destekleyen ayrıntılardır.
 
-Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 4, deneme 5, deneme 6, deneme 7.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 4, deneme 5, deneme 6, deneme 7, deneme 10.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 6/9 deneme
+**Kaç kez soruldu:** 6/11 deneme
+
+The closing lecture reviews the value proposition, the MVP, the business model, funding and the ecosystem. Why does it say these steps should be treated as iterative rather than as a staged process?
+
+- a) Each step must be finished and signed off before the next one starts
+- b) Investors require the steps to be completed in a fixed legal order
+- c) Iteration is needed only when the founder lacks technical skills
+- d) A start-up is a search, so steps repeat until a eureka moment comes
+- e) Repeating a step shows that the plan was badly written at the start
+
+<details>
+<summary>Cevap</summary>
+
+**d) A start-up is a search, so steps repeat until a eureka moment comes**
+
+Start-up hâlâ işe yarayan şeyi arayan bir yapıdır. Bir adımda öğrenilen, diğerlerini değiştirir; bu yüzden adımlar taşlar yerine oturana kadar tekrarlanır.
+
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 8, deneme 9, deneme 10, deneme 11.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 6/11 deneme
 
 The lecture describes a paradox in founding a start-up, which also explains why juries value the team behind an idea so highly. What is this paradox?
 
@@ -48,32 +71,9 @@ Kaynak: Video 15. Görüldüğü yer: derleme, deneme 3, deneme 5, deneme 6, den
 
 </details>
 
-## Soru 3
-
-**Kaç kez soruldu:** 4/9 deneme
-
-The closing lecture reviews the value proposition, the MVP, the business model, funding and the ecosystem. Why does it say these steps should be treated as iterative rather than as a staged process?
-
-- a) Each step must be finished and signed off before the next one starts
-- b) Investors require the steps to be completed in a fixed legal order
-- c) Iteration is needed only when the founder lacks technical skills
-- d) A start-up is a search, so steps repeat until a eureka moment comes
-- e) Repeating a step shows that the plan was badly written at the start
-
-<details>
-<summary>Cevap</summary>
-
-**d) A start-up is a search, so steps repeat until a eureka moment comes**
-
-Start-up hâlâ işe yarayan şeyi arayan bir yapıdır. Bir adımda öğrenilen, diğerlerini değiştirir; bu yüzden adımlar taşlar yerine oturana kadar tekrarlanır.
-
-Kaynak: Video 15. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 8, deneme 9.
-
-</details>
-
 ## Soru 4
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 2/11 deneme
 
 A founder lacks some skills the venture needs and plans to develop all of them personally before starting. The closing lecture cites Howard Stevenson's 1984 definition of entrepreneurship against this plan. What is that definition?
 
@@ -90,6 +90,6 @@ A founder lacks some skills the venture needs and plans to develop all of them p
 
 Stevenson girişimciliği, kontrol edilen kaynakların ötesinde fırsat peşinde koşmak olarak tanımlar. Yani eksik beceriler başkalarında bulunabilir; hepsini önce kendinizde geliştirmeniz gerekmez.
 
-Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1, deneme 11.
 
 </details>

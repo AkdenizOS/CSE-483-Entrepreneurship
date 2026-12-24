@@ -1,10 +1,10 @@
 # Bölüm 6: Hukuki Altyapı
 
-6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Havuzun geneli: [README](README.md).
+7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/9 deneme
+**Kaç kez soruldu:** 2/11 deneme
 
 Aşağıdakilerden hangisi marka olabilir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S10. Görüldüğü yer: derleme, de
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 Limited şirkette yönetim ve temsil yetkisi kime aittir?
 
@@ -50,7 +50,30 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S7; LMS Bölüm 6 S10. Görüldüğ�
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
+
+Aşağıdakilerden hangisi “basiretli davranma” kavramına en yakındır?
+
+- a) Gerekli yere risk alan
+- b) Tutum ve davranışında ölçülü olan
+- c) Girişimci
+- d) Gereksiz yere risk alan
+- e) Cesur olan
+
+<details>
+<summary>Cevap</summary>
+
+**b) Tutum ve davranışında ölçülü olan**
+
+Basiretli davranmak öngörülü, dikkatli ve ölçülü olmaktır. Risk almak veya cesur olmak bu kavramın karşılığı değildir.
+
+Kaynak: Kitap s. 138, Kendimizi Sınayalım S9. Görüldüğü yer: derleme, deneme 10.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/11 deneme
 
 Aşağıdaki teşebbüslerden hangisini gerçek kişi tacirler kuramaz?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 137, Kendimizi Sınayalım S2. Görüldüğü yer: derleme, den
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 Aşağıdakilerden hangisi KOBİ olabilir?
 
@@ -94,9 +117,32 @@ Kaynak: Kitap s. 137, Kendimizi Sınayalım S5; LMS Bölüm 6 S1. Görüldüğü
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
+
+Aşağıdakilerden hangisinde ortağın sorumluluğu sınırlıdır?
+
+- a) Kollektif şirket
+- b) Limited şirket
+- c) Adi ortaklık
+- d) Gerçek kişi tacir
+- e) Komandit şirket
+
+<details>
+<summary>Cevap</summary>
+
+**b) Limited şirket**
+
+Limited şirkette ortak yalnızca koymayı taahhüt ettiği sermayeyle sorumludur. Adi ortaklıkta, kollektif şirkette ve gerçek kişi tacirde sorumluluk sınırsızdır; komandit şirkette ise ortaklardan en az biri sınırsız sorumludur.
+
+Kaynak: Kitap s. 137, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 11.
+
+</details>
+
+## Soru 7
+
+**Kaç kez soruldu:** 0/11 deneme
 
 Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?
 
@@ -114,28 +160,5 @@ Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?
 Cevap anahtarına göre "sermayenin tamamının taahhüt edilmesi gerekir" anlamı, sermaye taahhüdünden çıkarılamaz. Taahhüt, belirli bir tutarı koyma sözüdür ve sorumluluk bu tutarla ilişkilendirilir.
 
 Kaynak: Kitap s. 138, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 6
-
-**Kaç kez soruldu:** 0/9 deneme
-
-Aşağıdakilerden hangisi “basiretli davranma” kavramına en yakındır?
-
-- a) Gerekli yere risk alan
-- b) Tutum ve davranışında ölçülü olan
-- c) Girişimci
-- d) Gereksiz yere risk alan
-- e) Cesur olan
-
-<details>
-<summary>Cevap</summary>
-
-**b) Tutum ve davranışında ölçülü olan**
-
-Basiretli davranmak öngörülü, dikkatli ve ölçülü olmaktır. Risk almak veya cesur olmak bu kavramın karşılığı değildir.
-
-Kaynak: Kitap s. 138, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>

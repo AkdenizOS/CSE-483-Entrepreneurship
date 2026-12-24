@@ -1,10 +1,10 @@
 # Bölüm 1: Girişimcilikte Temel Kavramlar
 
-6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Havuzun geneli: [README](README.md).
+7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 Aşağıdakilerden hangisi başarılı bir girişimcinin sahip olması gereken en temel özelliklerinden biri değildir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S4. Görüldüğü yer: derleme, dene
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 Kişinin kendisinin ve ailesinin geleceğini güvence altına almak amacıyla girişimci olmaya karar vermesi hangi tür girişimcilik motivasyonunun kapsamına girmektedir?
 
@@ -50,7 +50,30 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 3.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
+
+Aşağıdakilerden hangisi girişimcilik sürecinin aşamaları arasında yer almamaktadır?
+
+- a) İş planının oluşturulması
+- b) Büyüme ve çıkış
+- c) Kaynakların bulunması
+- d) Örgütleme
+- e) Fırsatların tespiti
+
+<details>
+<summary>Cevap</summary>
+
+**d) Örgütleme**
+
+Süreç fırsatların tespiti, iş planının oluşturulması, kaynakların bulunması ile büyüme ve çıkış aşamalarından oluşur. Örgütleme ise bu sürecin aşaması değil, bir yönetim fonksiyonudur.
+
+Kaynak: Kitap s. 45, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, deneme 10.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/11 deneme
 
 Aşağıdakilerden hangisi yönetim fonksiyonlarından biri değildir?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 44, Kendimizi Sınayalım S3. Görüldüğü yer: deneme 4.
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 45 çalışanı ve 20 milyon TL ciroya sahip olan bir işletmenin büyüklüğü, mevcut yasalarımızda ne şekilde tanımlanmıştır?
 
@@ -94,9 +117,9 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S8. Görüldüğü yer: deneme 7.
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 Aşağıdakilerden hangisi KOBİ'lerin avantajlarından biri değildir?
 
@@ -117,25 +140,25 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S9. Görüldüğü yer: deneme 9.
 
 </details>
 
-## Soru 6
+## Soru 7
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
-Aşağıdakilerden hangisi girişimcilik sürecinin aşamaları arasında yer almamaktadır?
+Yönetici ve lider ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
-- a) İş planının oluşturulması
-- b) Büyüme ve çıkış
-- c) Kaynakların bulunması
-- d) Örgütleme
-- e) Fırsatların tespiti
+- a) Yöneticinin bir görev tanımı vardır, liderin ise bir görev tanımı yoktur.
+- b) Liderlik, çoğu zaman bir yönetsel makamı ifade etmektedir.
+- c) Yönetici, sahip olduğu makama verilen yetkileri kullanarak iş yaptırır.
+- d) Liderlik, insanları etkileme ve harekete geçirme faaliyetleridir.
+- e) Yönetici, işleri doğru yapan, lider ise doğru işleri yapan kişidir.
 
 <details>
 <summary>Cevap</summary>
 
-**d) Örgütleme**
+**b) Liderlik, çoğu zaman bir yönetsel makamı ifade etmektedir.**
 
-Süreç fırsatların tespiti, iş planının oluşturulması, kaynakların bulunması ile büyüme ve çıkış aşamalarından oluşur. Örgütleme ise bu sürecin aşaması değil, bir yönetim fonksiyonudur.
+Yönetsel makamı ifade eden yöneticiliktir. Liderlik makama değil, insanları etkileme ve harekete geçirme gücüne dayanır.
 
-Kaynak: Kitap s. 45, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
+Kaynak: Kitap s. 45, Kendimizi Sınayalım S5. Görüldüğü yer: deneme 11.
 
 </details>

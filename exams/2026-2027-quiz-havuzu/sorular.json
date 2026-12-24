@@ -10,6 +10,8 @@
   "deneme 7": "25 soruluk Moodle denemesinin metin dökümü, doğru cevapları yazılı",
   "deneme 8": "csehavuz.vercel.app \"Çıkmış quiz\" grubunda bir kişide çıktığı işaretli 25 soru, doğru cevapları görünür",
   "deneme 9": "25 soruluk denemenin metin dökümü, doğru cevapları yazılı",
+  "deneme 10": "25 soruluk Moodle inceleme sayfası, doğru cevapları görünür",
+  "deneme 11": "25 soruluk denemenin metin dökümü, doğru cevapları yazılı",
   "csehavuz": "csehavuz.vercel.app \"Çıkmış quiz\" grubunun kalan 13 sorusu; hangi denemede çıktıkları belli değil, sayıma girmiyor"
  },
  "topics": [
@@ -281,7 +283,9 @@
    "sources": [
     "derleme",
     "deneme 2",
-    "deneme 6"
+    "deneme 6",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -326,7 +330,8 @@
     "deneme 2",
     "deneme 5",
     "deneme 6",
-    "deneme 9"
+    "deneme 9",
+    "deneme 11"
    ]
   },
   {
@@ -347,7 +352,8 @@
    "sources": [
     "derleme",
     "deneme 3",
-    "deneme 4"
+    "deneme 4",
+    "deneme 10"
    ]
   },
   {
@@ -370,7 +376,9 @@
     "deneme 1",
     "deneme 3",
     "deneme 6",
-    "deneme 7"
+    "deneme 7",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -393,7 +401,8 @@
     "deneme 1",
     "deneme 2",
     "deneme 6",
-    "deneme 8"
+    "deneme 8",
+    "deneme 10"
    ]
   },
   {
@@ -442,7 +451,8 @@
     "deneme 5",
     "deneme 7",
     "csehavuz",
-    "deneme 9"
+    "deneme 9",
+    "deneme 11"
    ]
   },
   {
@@ -466,7 +476,9 @@
     "deneme 3",
     "deneme 4",
     "deneme 5",
-    "deneme 9"
+    "deneme 9",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -535,7 +547,9 @@
    "sources": [
     "derleme",
     "deneme 3",
-    "deneme 5"
+    "deneme 5",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -580,7 +594,9 @@
     "deneme 2",
     "deneme 3",
     "deneme 6",
-    "deneme 8"
+    "deneme 8",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -651,7 +667,9 @@
     "deneme 5",
     "deneme 6",
     "deneme 7",
-    "deneme 8"
+    "deneme 8",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -674,7 +692,8 @@
     "deneme 1",
     "deneme 2",
     "deneme 4",
-    "deneme 9"
+    "deneme 9",
+    "deneme 11"
    ]
   },
   {
@@ -699,7 +718,8 @@
     "deneme 4",
     "deneme 5",
     "deneme 8",
-    "deneme 9"
+    "deneme 9",
+    "deneme 10"
    ]
   },
   {
@@ -722,7 +742,8 @@
     "deneme 3",
     "deneme 6",
     "deneme 7",
-    "csehavuz"
+    "csehavuz",
+    "deneme 10"
    ]
   },
   {
@@ -745,7 +766,8 @@
     "deneme 1",
     "deneme 5",
     "deneme 7",
-    "deneme 8"
+    "deneme 8",
+    "deneme 11"
    ]
   },
   {
@@ -793,7 +815,9 @@
     "deneme 1",
     "deneme 3",
     "deneme 5",
-    "deneme 7"
+    "deneme 7",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -816,7 +840,9 @@
     "deneme 2",
     "deneme 4",
     "deneme 5",
-    "deneme 6"
+    "deneme 6",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -864,7 +890,9 @@
     "deneme 4",
     "deneme 5",
     "deneme 8",
-    "deneme 9"
+    "deneme 9",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -933,7 +961,8 @@
     "deneme 3",
     "deneme 5",
     "deneme 7",
-    "deneme 8"
+    "deneme 8",
+    "deneme 10"
    ]
   },
   {
@@ -957,7 +986,8 @@
     "deneme 4",
     "deneme 6",
     "csehavuz",
-    "deneme 9"
+    "deneme 9",
+    "deneme 11"
    ]
   },
   {
@@ -980,7 +1010,9 @@
     "deneme 2",
     "deneme 4",
     "deneme 5",
-    "deneme 7"
+    "deneme 7",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -1028,7 +1060,9 @@
     "deneme 1",
     "deneme 4",
     "deneme 6",
-    "csehavuz"
+    "csehavuz",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -1054,7 +1088,8 @@
     "deneme 4",
     "deneme 5",
     "deneme 6",
-    "deneme 7"
+    "deneme 7",
+    "deneme 10"
    ]
   },
   {
@@ -1077,7 +1112,9 @@
     "deneme 2",
     "deneme 4",
     "deneme 8",
-    "deneme 9"
+    "deneme 9",
+    "deneme 10",
+    "deneme 11"
    ]
   },
   {
@@ -1122,7 +1159,8 @@
    "ref": "Video 15",
    "sources": [
     "derleme",
-    "deneme 1"
+    "deneme 1",
+    "deneme 11"
    ]
   },
   {
@@ -1181,7 +1219,8 @@
    "why": "Süreç fırsatların tespiti, iş planının oluşturulması, kaynakların bulunması ile büyüme ve çıkış aşamalarından oluşur. Örgütleme ise bu sürecin aşaması değil, bir yönetim fonksiyonudur.",
    "ref": "Kitap s. 45, Kendimizi Sınayalım S7",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 10"
    ]
   },
   {
@@ -1719,7 +1758,8 @@
    "why": "Basiretli davranmak öngörülü, dikkatli ve ölçülü olmaktır. Risk almak veya cesur olmak bu kavramın karşılığı değildir.",
    "ref": "Kitap s. 138, Kendimizi Sınayalım S9",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 10"
    ]
   },
   {
@@ -2053,7 +2093,8 @@
    "why": "Ekonomik sipariş miktarı = √(2 × yıllık talep × sipariş maliyeti ÷ birim stok bulundurma maliyeti). Bulundurma maliyeti 30 × %20 = 6 TL'dir. √(2 × 3000 × 200 ÷ 6) = √200.000 ≈ 447 birim.",
    "ref": "Kitap metni s. 228; LMS Bölüm 10 S1 (aynı veri, farklı istenen)",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 10"
    ]
   },
   {
@@ -2406,7 +2447,8 @@
    "why": "Daha önce olmayan bir şey geliştirmek radikal yeniliktir; aşamalı yenilik var olanı kademeli olarak iyileştirir.",
    "ref": "Kitap s. 294, Kendimizi Sınayalım S3; LMS Bölüm 12 S4",
    "sources": [
-    "deneme 2"
+    "deneme 2",
+    "deneme 10"
    ]
   },
   {
@@ -2501,7 +2543,8 @@
    "why": "İçsel kaynak işletmenin kendi içindedir; seçeneklerden yalnızca pazarlama birimi böyledir. Tedarikçiler, üniversiteler, müşteriler ve yenilik toplulukları dışsal kaynaklardır.",
    "ref": "Kitap s. 295, Kendimizi Sınayalım S9",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 10"
    ]
   },
   {
@@ -2946,7 +2989,8 @@
    "why": "Porter'ın jenerik stratejileri maliyet liderliği, farklılaştırma ve odaklanmadır. İletişim ağını genişletme ve teknolojiden yararlanma bunların arasında değildir.",
    "ref": "Kitap metni s. 343",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 10"
    ]
   },
   {
@@ -3215,7 +3259,8 @@
    "why": "KOSGEB, TÜBİTAK ve kalkınma ajansları girişimcilere destek verir; İŞGEM de KOSGEB'in destek yapılarındandır. RTÜK ise radyo ve televizyon yayınlarını denetler, girişimci desteklemez.",
    "ref": "Kitap metni s. 265-267",
    "sources": [
-    "deneme 7"
+    "deneme 7",
+    "deneme 11"
    ]
   },
   {
@@ -3387,6 +3432,139 @@
    "ref": "Kitap s. 335, Kendimizi Sınayalım S8; LMS Bölüm 14 S10",
    "sources": [
     "deneme 9"
+   ]
+  },
+  {
+   "id": "q157",
+   "topic": "kosgeb-14",
+   "lang": "tr",
+   "stem": "Aşağıdakilerden hangisi farklılaştırma stratejisinin araçları arasında yer alır?",
+   "options": [
+    "Ölçek ekonomilerine ulaşma",
+    "Saldırgan fiyatlandırma ve tutundurma faaliyetleri",
+    "Çıktı temelli çalışan denetimi",
+    "Müşterilere tamamlayıcı ürünler sunma",
+    "Süreç yeniliği"
+   ],
+   "answer": 3,
+   "why": "Farklılaştırma, müşteriye rakiplerin vermediği özgün bir değer sunmaktır; tamamlayıcı ürünler bunu sağlar. Ölçek ekonomisi ve saldırgan fiyatlandırma gibi araçlar ise maliyet liderliğine yöneliktir.",
+   "ref": "Kitap s. 335, Kendimizi Sınayalım S10",
+   "sources": [
+    "deneme 10"
+   ]
+  },
+  {
+   "id": "q158",
+   "topic": "kosgeb-10",
+   "lang": "tr",
+   "stem": "İşletmenin belirli bir süre içindeki hasılatı, giderleri, faaliyet dışı kazanç ve kayıplar ile net kar veya zararını ortaya koyan finansal tablo aşağıdakilerden hangisidir?",
+   "options": [
+    "nakit akış tablosu",
+    "özkaynak değişim tablosu",
+    "gelir tablosu",
+    "bilanço",
+    "dipnotlar"
+   ],
+   "answer": 2,
+   "why": "Belirli bir süredeki hasılatı, giderleri ve net kâr veya zararı gelir tablosu gösterir. Bilanço ise belirli bir andaki varlıkları ve kaynakları gösterir.",
+   "ref": "Kitap s. 237, Kendimizi Sınayalım S7; LMS Bölüm 10 S9",
+   "sources": [
+    "deneme 11"
+   ]
+  },
+  {
+   "id": "q159",
+   "topic": "kosgeb-08",
+   "lang": "tr",
+   "stem": "Sektörde deneyim ve uzmanlığı olan kişilerin fikirlerinden yararlanılarak yapılan tahminleme yöntemi aşağıdakilerden hangisidir?",
+   "options": [
+    "Trend analizi yöntemi",
+    "Yargısal tahmin yöntemi",
+    "Faktör yönetimi yöntemi",
+    "Pazar testi yöntemi",
+    "Tüketici anketi yöntemi"
+   ],
+   "answer": 1,
+   "why": "Yargısal tahmin, sektörde deneyimli uzmanların görüşüne dayanan en eski ve en hızlı tahmin yöntemidir. Tüketici anketinde uzmanlara değil alıcılara sorulur.",
+   "ref": "Kitap s. 185, Kendimizi Sınayalım S5",
+   "sources": [
+    "deneme 11"
+   ]
+  },
+  {
+   "id": "q160",
+   "topic": "kosgeb-06",
+   "lang": "tr",
+   "stem": "Aşağıdakilerden hangisinde ortağın sorumluluğu sınırlıdır?",
+   "options": [
+    "Kollektif şirket",
+    "Limited şirket",
+    "Adi ortaklık",
+    "Gerçek kişi tacir",
+    "Komandit şirket"
+   ],
+   "answer": 1,
+   "why": "Limited şirkette ortak yalnızca koymayı taahhüt ettiği sermayeyle sorumludur. Adi ortaklıkta, kollektif şirkette ve gerçek kişi tacirde sorumluluk sınırsızdır; komandit şirkette ise ortaklardan en az biri sınırsız sorumludur.",
+   "ref": "Kitap s. 137, Kendimizi Sınayalım S4",
+   "sources": [
+    "deneme 11"
+   ]
+  },
+  {
+   "id": "q161",
+   "topic": "kosgeb-01",
+   "lang": "tr",
+   "stem": "Yönetici ve lider ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "options": [
+    "Yöneticinin bir görev tanımı vardır, liderin ise bir görev tanımı yoktur.",
+    "Liderlik, çoğu zaman bir yönetsel makamı ifade etmektedir.",
+    "Yönetici, sahip olduğu makama verilen yetkileri kullanarak iş yaptırır.",
+    "Liderlik, insanları etkileme ve harekete geçirme faaliyetleridir.",
+    "Yönetici, işleri doğru yapan, lider ise doğru işleri yapan kişidir."
+   ],
+   "answer": 1,
+   "why": "Yönetsel makamı ifade eden yöneticiliktir. Liderlik makama değil, insanları etkileme ve harekete geçirme gücüne dayanır.",
+   "ref": "Kitap s. 45, Kendimizi Sınayalım S5",
+   "sources": [
+    "deneme 11"
+   ]
+  },
+  {
+   "id": "q162",
+   "topic": "kosgeb-12",
+   "lang": "tr",
+   "stem": "Yenilik altyapısının tesisinde girişimcinin işletme dışı aktörler ile kurduğu bağlantıların hangisinden herhangi bir izin, maliyet veya telif transferine ihtiyaç duyulmayan bilgileri temin etmesi söz konusudur?",
+   "options": [
+    "Yenilik işbirlikleri",
+    "Açık bilgi kaynakları",
+    "Karar",
+    "Bilgi ve teknoloji transferi",
+    "Ar-Ge"
+   ],
+   "answer": 1,
+   "why": "Açık bilgi kaynakları herkese açıktır; izin, maliyet veya telif transferi gerektirmez. Örneğin arama motoruyla bulunan genel bilgiler böyledir.",
+   "ref": "Kitap s. 294, Kendimizi Sınayalım S5",
+   "sources": [
+    "deneme 11"
+   ]
+  },
+  {
+   "id": "q163",
+   "topic": "kosgeb-08",
+   "lang": "tr",
+   "stem": "Hedef kitlede yer alan tüketicilerin zihinlerinde rakiplerden farklı ve potansiyel müşteri için anlamlı bir yer edinmeye yönelik faaliyetler aşağıdakilerden hangisini ifade etmektedir?",
+   "options": [
+    "Konumlama",
+    "Hedef pazar seçimi",
+    "Pazar bölümleme",
+    "Talep tahminleme",
+    "Fırsatların değerlendirilmesi"
+   ],
+   "answer": 0,
+   "why": "Bu, kitaptaki konumlama tanımının kendisidir. Pazar bölümleme müşterileri gruplara ayırmak, hedef pazar seçimi ise bu gruplardan hangisine yönelineceğine karar vermektir.",
+   "ref": "Kitap s. 186, Kendimizi Sınayalım S8",
+   "sources": [
+    "deneme 11"
    ]
   }
  ]

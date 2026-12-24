@@ -1,10 +1,10 @@
 # Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi
 
-10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Havuzun geneli: [README](README.md).
+11 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/9 deneme
+**Kaç kez soruldu:** 2/11 deneme
 
 İşletmenin net çalışma sermayesi hakkında bilgi veren oran aşağıdakilerden hangisidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S10; LMS Bölüm 10 S5. Görüldüğ
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 İşletmenin bir an için alacaklarını tahsil edilememesi durumunda kısa vadeli borçlarını ödeme gücü hakkında bilgi veren oran aşağıdakilerden hangisidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S8. Görüldüğü yer: derleme, den
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 İşletmenin sahip olduğu varlıkları ve bunların kaynaklarını gösteren tabloya ne ad verilir?
 
@@ -73,7 +73,31 @@ Kaynak: Kitap s. 236, Kendimizi Sınayalım S1; LMS Bölüm 10 S6. Görüldüğ�
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
+
+Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.  
+Dgn işletmesinin ekonomik sipariş miktarı ne olur?
+
+- a) 358
+- b) 372
+- c) 485
+- d) 513
+- e) 447
+
+<details>
+<summary>Cevap</summary>
+
+**e) 447**
+
+Ekonomik sipariş miktarı = √(2 × yıllık talep × sipariş maliyeti ÷ birim stok bulundurma maliyeti). Bulundurma maliyeti 30 × %20 = 6 TL'dir. √(2 × 3000 × 200 ÷ 6) = √200.000 ≈ 447 birim.
+
+Kaynak: Kitap metni s. 228; LMS Bölüm 10 S1 (aynı veri, farklı istenen). Görüldüğü yer: derleme, deneme 10.
+
+</details>
+
+## Soru 5
+
+**Kaç kez soruldu:** 1/11 deneme
 
 Sabit sermaye yatırımları olarak da ifade edilebilen, girişimcinin gerçekleştirmeyi düşündüğü proje ile ilgili ya da devam eden işletmecilik faaliyetleri içerisinde bilançonun duran varlıklarının finansmanını ifade eden kavram aşağıdakilerden hangisidir?
 
@@ -94,9 +118,9 @@ Kaynak: Kitap metni s. 223. Görüldüğü yer: derleme, deneme 8.
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 Aşağıdakilerden hangisi işletmenin bir an için stoklarını satamaması durumunda kısa vadeli borç ödeme kabiliyeti hakkında bilgi vermektedir?
 
@@ -117,33 +141,32 @@ Kaynak: Kitap s. 238, Kendimizi Sınayalım S9. Görüldüğü yer: derleme, den
 
 </details>
 
-## Soru 6
+## Soru 7
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
-Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.  
-Dgn işletmesinin ekonomik sipariş miktarı ne olur?
+İşletmenin belirli bir süre içindeki hasılatı, giderleri, faaliyet dışı kazanç ve kayıplar ile net kar veya zararını ortaya koyan finansal tablo aşağıdakilerden hangisidir?
 
-- a) 358
-- b) 372
-- c) 485
-- d) 513
-- e) 447
+- a) nakit akış tablosu
+- b) özkaynak değişim tablosu
+- c) gelir tablosu
+- d) bilanço
+- e) dipnotlar
 
 <details>
 <summary>Cevap</summary>
 
-**e) 447**
+**c) gelir tablosu**
 
-Ekonomik sipariş miktarı = √(2 × yıllık talep × sipariş maliyeti ÷ birim stok bulundurma maliyeti). Bulundurma maliyeti 30 × %20 = 6 TL'dir. √(2 × 3000 × 200 ÷ 6) = √200.000 ≈ 447 birim.
+Belirli bir süredeki hasılatı, giderleri ve net kâr veya zararı gelir tablosu gösterir. Bilanço ise belirli bir andaki varlıkları ve kaynakları gösterir.
 
-Kaynak: Kitap metni s. 228; LMS Bölüm 10 S1 (aynı veri, farklı istenen). Görüldüğü yer: derleme.
+Kaynak: Kitap s. 237, Kendimizi Sınayalım S7; LMS Bölüm 10 S9. Görüldüğü yer: deneme 11.
 
 </details>
 
-## Soru 7
+## Soru 8
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 0/11 deneme
 
 Ⅰ. bilanço  
 Ⅱ. gelir tablosu  
@@ -169,9 +192,9 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S4; LMS Bölüm 10 S7. Görüldüğ�
 
 </details>
 
-## Soru 8
+## Soru 9
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 0/11 deneme
 
 Bilanço eşitliğinde kaynaklara karşılık gelen kalemler toplamı aşağıdakilerden hangisidir?
 
@@ -192,9 +215,9 @@ Kaynak: Kitap metni s. 234. Görüldüğü yer: derleme, csehavuz.
 
 </details>
 
-## Soru 9
+## Soru 10
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 0/11 deneme
 
 Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.  
 Dgn işletmesinin ekonomik sipariş miktarı için toplam stok maliyeti aşağıdakilerden hangisidir?
@@ -216,9 +239,9 @@ Kaynak: Kitap metni s. 228; LMS Bölüm 10 S2. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 10
+## Soru 11
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 0/11 deneme
 
 Bütçelerin oluşturulmasında başlangıç noktası aşağıdakilerden hangisidir?
 

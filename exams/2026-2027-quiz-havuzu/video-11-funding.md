@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 5/9 deneme
+**Kaç kez soruldu:** 6/11 deneme
+
+Banks provide most of the capital that businesses borrow, yet a young start-up often struggles to get a bank loan. What reason does the lecture give?
+
+- a) Banks lend only in return for an ownership share and a board seat
+- b) A start-up has little proven ability to generate cash to repay debt
+- c) Banks may only lend to firms that have existed for at least ten years
+- d) Banks prefer the riskiest ventures, and start-ups are not risky enough
+- e) Banks fund only the idea phase, and start-ups approach them too late
+
+<details>
+<summary>Cevap</summary>
+
+**b) A start-up has little proven ability to generate cash to repay debt**
+
+Banka faiz kazanır ve kredisinin geri ödenmesini ister, bu yüzden kanıtlanmış nakit akışı arar. Genç bir start-up'ın bunu gösterecek geçmişi azdır.
+
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, deneme 7, deneme 10, deneme 11.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 5/11 deneme
 
 The lecture advises defining key performance indicators already in the proposition phase, before a prototype exists. Why do they matter at this point?
 
@@ -25,9 +48,9 @@ Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, den
 
 </details>
 
-## Soru 2
+## Soru 3
 
-**Kaç kez soruldu:** 4/9 deneme
+**Kaç kez soruldu:** 5/11 deneme
 
 A founder with only an early idea and no customers asks a venture capitalist for the first money to get started. Why is this unlikely to succeed, according to the lecture?
 
@@ -44,13 +67,13 @@ A founder with only an early idea and no customers asks a venture capitalist for
 
 Risk sermayedarları büyüme işaretleri arar: kanıtlanmış talep, rekabet üstünlüğü veya korunabilir bir fikir. Müşterisi olmayan erken bir fikir henüz bunları sunmaz.
 
-Kaynak: Video 11. Görüldüğü yer: derleme, deneme 3, deneme 5, deneme 7, deneme 8.
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 3, deneme 5, deneme 7, deneme 8, deneme 10.
 
 </details>
 
-## Soru 3
+## Soru 4
 
-**Kaç kez soruldu:** 4/9 deneme
+**Kaç kez soruldu:** 5/11 deneme
 
 A student has a new technology idea but no customers or prototype yet. According to the lecture on funding, where does money at this idea stage typically come from, and what is it meant to achieve?
 
@@ -67,29 +90,6 @@ A student has a new technology idea but no customers or prototype yet. According
 
 Fikir aşamasında kredi ödeyecek veya yatırımcı çekecek bir şey henüz yoktur. Üniversite veya kamu hibeleri uygundur, çünkü ilkenin çalıştığını göstermeyi (proof of principle) finanse eder.
 
-Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1, deneme 4, deneme 6, csehavuz, deneme 9.
-
-</details>
-
-## Soru 4
-
-**Kaç kez soruldu:** 4/9 deneme
-
-Banks provide most of the capital that businesses borrow, yet a young start-up often struggles to get a bank loan. What reason does the lecture give?
-
-- a) Banks lend only in return for an ownership share and a board seat
-- b) A start-up has little proven ability to generate cash to repay debt
-- c) Banks may only lend to firms that have existed for at least ten years
-- d) Banks prefer the riskiest ventures, and start-ups are not risky enough
-- e) Banks fund only the idea phase, and start-ups approach them too late
-
-<details>
-<summary>Cevap</summary>
-
-**b) A start-up has little proven ability to generate cash to repay debt**
-
-Banka faiz kazanır ve kredisinin geri ödenmesini ister, bu yüzden kanıtlanmış nakit akışı arar. Genç bir start-up'ın bunu gösterecek geçmişi azdır.
-
-Kaynak: Video 11. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, deneme 7.
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1, deneme 4, deneme 6, csehavuz, deneme 9, deneme 11.
 
 </details>

@@ -1,10 +1,10 @@
 # Bölüm 8: Pazarlama İlkeleri ve Yönetimi
 
-5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Havuzun geneli: [README](README.md).
+7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/9 deneme
+**Kaç kez soruldu:** 2/11 deneme
 
 Döviz kurları, faiz, kredi, enflasyon oranları, büyüme verileri gibi makroekonomik göstergeler hangi çevre faktörünün kapsamına girmektedir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 185, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 2, de
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/9 deneme
+**Kaç kez soruldu:** 2/11 deneme
 
 Aşağıdakilerden hangisi pazarlama yönetimi sürecinin aşamalarından biri değildir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 185, Kendimizi Sınayalım S2. Görüldüğü yer: derleme, den
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
 
 Aşağıdakilerden hangisi pazarlama karması bileşenlerinden biri değildir?
 
@@ -73,7 +73,53 @@ Kaynak: Kitap s. 186, Kendimizi Sınayalım S9. Görüldüğü yer: deneme 8.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 1/11 deneme
+
+Sektörde deneyim ve uzmanlığı olan kişilerin fikirlerinden yararlanılarak yapılan tahminleme yöntemi aşağıdakilerden hangisidir?
+
+- a) Trend analizi yöntemi
+- b) Yargısal tahmin yöntemi
+- c) Faktör yönetimi yöntemi
+- d) Pazar testi yöntemi
+- e) Tüketici anketi yöntemi
+
+<details>
+<summary>Cevap</summary>
+
+**b) Yargısal tahmin yöntemi**
+
+Yargısal tahmin, sektörde deneyimli uzmanların görüşüne dayanan en eski ve en hızlı tahmin yöntemidir. Tüketici anketinde uzmanlara değil alıcılara sorulur.
+
+Kaynak: Kitap s. 185, Kendimizi Sınayalım S5. Görüldüğü yer: deneme 11.
+
+</details>
+
+## Soru 5
+
+**Kaç kez soruldu:** 1/11 deneme
+
+Hedef kitlede yer alan tüketicilerin zihinlerinde rakiplerden farklı ve potansiyel müşteri için anlamlı bir yer edinmeye yönelik faaliyetler aşağıdakilerden hangisini ifade etmektedir?
+
+- a) Konumlama
+- b) Hedef pazar seçimi
+- c) Pazar bölümleme
+- d) Talep tahminleme
+- e) Fırsatların değerlendirilmesi
+
+<details>
+<summary>Cevap</summary>
+
+**a) Konumlama**
+
+Bu, kitaptaki konumlama tanımının kendisidir. Pazar bölümleme müşterileri gruplara ayırmak, hedef pazar seçimi ise bu gruplardan hangisine yönelineceğine karar vermektir.
+
+Kaynak: Kitap s. 186, Kendimizi Sınayalım S8. Görüldüğü yer: deneme 11.
+
+</details>
+
+## Soru 6
+
+**Kaç kez soruldu:** 0/11 deneme
 
 İşletmenin sadece pazarın bir bölümüne yönelerek orada üstünlüğü ele geçirmeye yönelmesi hangi hedef pazar stratejisini ifade etmektedir?
 
@@ -94,9 +140,9 @@ Kaynak: Kitap s. 186, Kendimizi Sınayalım S7; LMS Bölüm 8 S10. Görüldüğ�
 
 </details>
 
-## Soru 5
+## Soru 7
 
-**Kaç kez soruldu:** 0/9 deneme
+**Kaç kez soruldu:** 0/11 deneme
 
 Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildir?
 
