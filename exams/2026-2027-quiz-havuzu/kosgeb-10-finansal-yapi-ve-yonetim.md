@@ -1,6 +1,6 @@
 # Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi
 
-11 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Havuzun geneli: [README](README.md).
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -165,7 +165,7 @@ Yukarıdakilerden hangisinde temel finansal tablolar seti doğru sıralanmışt�
 
 Tam bir finansal tablo seti bilanço, gelir tablosu, nakit akış tablosu, özkaynak değişim tablosu ve dipnotlardan oluşur; yani beşi de gerekir.
 
-Kaynak: Kitap s. 237, Kendimizi Sınayalım S4; LMS Bölüm 10 S7. Görüldüğü yer: derleme.
+Kaynak: Kitap s. 237, Kendimizi Sınayalım S4; LMS Bölüm 10 S7. Görüldüğü yer: derleme, csehavuz.
 
 </details>
 
@@ -236,33 +236,5 @@ Bütçelerin oluşturulmasında başlangıç noktası aşağıdakilerden hangisi
 Bütçeleme satış bütçesiyle başlar, çünkü ne kadar üretileceğini veya satın alınacağını beklenen satışlar belirler. Satışların maliyeti, gider ve nakit bütçeleri bunun üzerine kurulur.
 
 Kaynak: Kitap s. 237, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 11
-
-**Kaç kez soruldu:** 0/8 deneme
-
-I. bilanço  
-II. gelir tablosu  
-III. nakit akış tablosu  
-IV. özkaynak değişim tablosu  
-V. dipnotlar  
-Yukarıdakilerden hangisinde temel finansal tablolar seti doğru sıralanmıştır?
-
-- a) I ve II
-- b) I ve III
-- c) I, II, III, IV ve V
-- d) III ve V
-- e) II, III ve V
-
-<details>
-<summary>Cevap</summary>
-
-**c) I, II, III, IV ve V**
-
-Temel finansal tablolar seti bu beş parçanın tamamıdır. Dipnotlar da sete dahildir.
-
-Kaynak: Kitap s. 237, Kendimizi Sınayalım S4; LMS Bölüm 10 S7. Görüldüğü yer: csehavuz.
 
 </details>

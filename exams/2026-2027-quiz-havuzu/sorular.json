@@ -2052,7 +2052,8 @@
    "why": "Tam bir finansal tablo seti bilanço, gelir tablosu, nakit akış tablosu, özkaynak değişim tablosu ve dipnotlardan oluşur; yani beşi de gerekir.",
    "ref": "Kitap s. 237, Kendimizi Sınayalım S4; LMS Bölüm 10 S7",
    "sources": [
-    "derleme"
+    "derleme",
+    "csehavuz"
    ]
   },
   {
@@ -3306,25 +3307,6 @@
    "ref": "Kitap s. 216, Kendimizi Sınayalım S5; LMS Bölüm 9 S5",
    "sources": [
     "deneme 8"
-   ]
-  },
-  {
-   "id": "q154",
-   "topic": "kosgeb-10",
-   "lang": "tr",
-   "stem": "I. bilanço\nII. gelir tablosu\nIII. nakit akış tablosu\nIV. özkaynak değişim tablosu\nV. dipnotlar\nYukarıdakilerden hangisinde temel finansal tablolar seti doğru sıralanmıştır?",
-   "options": [
-    "I ve II",
-    "I ve III",
-    "I, II, III, IV ve V",
-    "III ve V",
-    "II, III ve V"
-   ],
-   "answer": 2,
-   "why": "Temel finansal tablolar seti bu beş parçanın tamamıdır. Dipnotlar da sete dahildir.",
-   "ref": "Kitap s. 237, Kendimizi Sınayalım S4; LMS Bölüm 10 S7",
-   "sources": [
-    "csehavuz"
    ]
   }
  ]

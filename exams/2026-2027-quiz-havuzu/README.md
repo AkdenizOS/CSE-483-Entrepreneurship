@@ -1,6 +1,6 @@
 # Quiz soru havuzu (2026-2027)
 
-CSE 483 Moodle quizlerinden sınıfça toplanan **154 benzersiz soru**. Hoca quiz sorularını havuzdan seçiyor,
+CSE 483 Moodle quizlerinden sınıfça toplanan **153 benzersiz soru**. Hoca quiz sorularını havuzdan seçiyor,
 final için aynı havuzdan soru gelebilir. Soruların paylaşılmasına hoca izin verdi.
 
 **[Quiz olarak çöz](https://akdenizos.org/lab/cse-483/quiz-havuzu.html)** (lab sayfası soruları bu klasördeki `sorular.json` dosyasından okur).
@@ -44,14 +44,14 @@ Tablolarda D1, D2… o denemede konudan kaç soru çıktığını gösterir.
 | [Bölüm 7: Girişimin Etik Temelleri](kosgeb-07-girisimin-etik-temelleri.md) | 7 | 1 | 0 | 0 | 2 | 1 | 1 | 0 | 1 |
 | [Bölüm 8: Pazarlama İlkeleri ve Yönetimi](kosgeb-08-pazarlama-ilkeleri-ve-yonetimi.md) | 5 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 1 |
 | [Bölüm 9: Networking (Ağ Kurma)](kosgeb-09-networking.md) | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi](kosgeb-10-finansal-yapi-ve-yonetim.md) | 11 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 2 |
+| [Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi](kosgeb-10-finansal-yapi-ve-yonetim.md) | 10 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 2 |
 | [Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim](kosgeb-11-finansal-kaynaklara-erisim.md) | 11 | 0 | 0 | 0 | 0 | 1 | 1 | 2 | 0 |
 | [Bölüm 12: Yenilik Yönetimi](kosgeb-12-yenilik-yonetimi.md) | 8 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | [Bölüm 13: Fikri Mülkiyet Hakları](kosgeb-13-fikri-mulkiyet-haklari.md) | 9 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 1 |
 | [Bölüm 14: Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim](kosgeb-14-profesyonel-yonetim-ve-stratejik-yonetim.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Bölüm 15: Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri](kosgeb-15-buyume-sureci-ve-stratejileri.md) | 15 | 0 | 1 | 4 | 2 | 1 | 1 | 1 | 0 |
 | [Bölüm 16: İş Planı Geliştirme](kosgeb-16-is-plani-gelistirme.md) | 3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| **Toplam** | **115** | **7** | **7** | **7** | **7** | **7** | **5** | **7** | **7** |
+| **Toplam** | **114** | **7** | **7** | **7** | **7** | **7** | **5** | **7** | **7** |
 
 ## En çok sorulanlar
 
@@ -65,7 +65,7 @@ Tablolarda D1, D2… o denemede konudan kaç soru çıktığını gösterir.
 | 3/8 | 10 |
 | 2/8 | 11 |
 | 1/8 | 43 |
-| 0/8 | 68 |
+| 0/8 | 67 |
 
 0 olanlar yalnızca derlemede veya csehavuz'da var; bunlar tek bir deneme olmadığı için sayıma girmiyor. Birden çok kez çıkanlar:
 
@@ -141,7 +141,7 @@ Tablolarda D1, D2… o denemede konudan kaç soru çıktığını gösterir.
 | deneme 8 | csehavuz.vercel.app "Çıkmış quiz" grubunda bir kişide çıktığı işaretli 25 soru, doğru cevapları görünür |
 | csehavuz | csehavuz.vercel.app "Çıkmış quiz" grubunun kalan 13 sorusu; hangi denemede çıktıkları belli değil, sayıma girmiyor |
 
-- 115 KOSGEB sorusunun 99 tanesi kitabın "Kendimizi Sınayalım" testlerinde de var ve cevapları kitap anahtarıyla aynı. Kalan 16 sorunun dayanağı kitap metni.
+- 114 KOSGEB sorusunun 98 tanesi kitabın "Kendimizi Sınayalım" testlerinde de var ve cevapları kitap anahtarıyla aynı. Kalan 16 sorunun dayanağı kitap metni.
 - Video sorularının resmî bir anahtarı yok. "deneme" etiketi olanların cevabı deneme çıktısında görünüyor; yalnız "derleme" etiketi olanlarınki çalışma sayfasından geliyor.
 
 ## Soru eklemek

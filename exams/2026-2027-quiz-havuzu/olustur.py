@@ -7,6 +7,7 @@ import collections
 import json
 import pathlib
 import re
+import unicodedata
 
 HERE = pathlib.Path(__file__).parent
 LAB = "https://akdenizos.org/lab/cse-483/quiz-havuzu.html"
@@ -19,7 +20,8 @@ ND = len(attempts)
 
 
 def key(text):
-    """Büyük/küçük harf, noktalama ve boşluk farkını yok sayan karşılaştırma anahtarı."""
+    """Büyük/küçük harf, noktalama, boşluk ve özel karakter (Ⅰ = I) farkını yok sayan karşılaştırma anahtarı."""
+    text = unicodedata.normalize("NFKC", text)
     return re.sub(r"[\W_]+", "", text.replace("İ", "i").replace("I", "ı").lower().replace("ı", "i"))
 
 
