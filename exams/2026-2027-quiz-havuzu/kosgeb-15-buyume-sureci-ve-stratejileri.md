@@ -1,6 +1,6 @@
 # Bölüm 15 — Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri
 
-10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/15-buyume-sureci-ve-stratejileri.md). Havuzun geneli: [README](README.md).
+13 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/15-buyume-sureci-ve-stratejileri.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -25,6 +25,27 @@ Kaynak: kitap s. 355, Kendimizi Sınayalım S10 (anahtarla aynı); görüldüğ�
 
 ## Soru 2
 
+Firmanın "faaliyette bulunduğu mevcut iş alanları içinde veya benzer konularda yeni işlere girişmesi" durumunda firmanın hangi büyüme stratejisini uyguladığını iddia edebiliriz?
+
+- a) İşbirliği stratejisi
+- b) Yatay büyüme stratejisi
+- c) İlgili çeşitlendirme stratejisi
+- d) İlgisiz çeşitlendirme stratejisi
+- e) Dikey büyüme stratejisi
+
+<details>
+<summary>Cevap</summary>
+
+**c) İlgili çeşitlendirme stratejisi**
+
+Mevcut işe benzer alanlarda yeni işlere girmek ilgili çeşitlendirmedir. Yeni işin mevcut işle bağı olmasaydı ilgisiz çeşitlendirme, tedarikçinin veya dağıtıcının işine girilseydi dikey büyüme olurdu.
+
+Kaynak: kitap s. 355, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme, deneme 3.
+
+</details>
+
+## Soru 3
+
 Aşağıdakilerden hangisi büyümenin yönetimi ile ilgili doğru değildir?
 
 - a) büyümeyi kalıcı hale getirebilmek için girişimcinin içyapıyı büyüme ile uyumlu hale getirmesi önemlidir.
@@ -44,7 +65,7 @@ Kaynak: kitap s. 355, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 3
+## Soru 4
 
 “İki veya daha fazla bağımsız işletmenin ortak stratejik amaçlar doğrultusunda oluşturduğu, her bir üyenin kimliklerini/ özerkliklerini koruduğu ancak her bir üyeye mülkiyet, operasyonel sorumluluklar ve finansal riskler ve ödüller veren bağımsız bir işletmenin kurulması” olarak tanımlanan işbirliği türü aşağıdakilerden hangisidir?
 
@@ -65,7 +86,7 @@ Kaynak: kitap s. 355, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 4
+## Soru 5
 
 Yeni ve küçük işletmelerin büyümesinde etkili olan girişimcilik yönelimini oluşturan unsurlar hangileridir?
 
@@ -86,7 +107,7 @@ Kaynak: kitap s. 354, Kendimizi Sınayalım S2 (anahtarla aynı); görüldüğü
 
 </details>
 
-## Soru 5
+## Soru 6
 
 I. maliyet liderliği  
 II. iletişim ağını genişletme  
@@ -108,27 +129,6 @@ Yukarıda sıralanan ifadelerden hangileri Porter'ın, rekabet avantajına ulaş
 Porter'ın jenerik stratejileri maliyet liderliği, farklılaştırma ve odaklanmadır. İletişim ağını genişletme ve teknolojiden yararlanma bunların arasında değildir.
 
 Kaynak: kitap metni s. 343; görüldüğü yer: derleme.
-
-</details>
-
-## Soru 6
-
-Firmanın "faaliyette bulunduğu mevcut iş alanları içinde veya benzer konularda yeni işlere girişmesi" durumunda firmanın hangi büyüme stratejisini uyguladığını iddia edebiliriz?
-
-- a) İşbirliği stratejisi
-- b) Yatay büyüme stratejisi
-- c) İlgili çeşitlendirme stratejisi
-- d) İlgisiz çeşitlendirme stratejisi
-- e) Dikey büyüme stratejisi
-
-<details>
-<summary>Cevap</summary>
-
-**c) İlgili çeşitlendirme stratejisi**
-
-Mevcut işe benzer alanlarda yeni işlere girmek ilgili çeşitlendirmedir. Yeni işin mevcut işle bağı olmasaydı ilgisiz çeşitlendirme, tedarikçinin veya dağıtıcının işine girilseydi dikey büyüme olurdu.
-
-Kaynak: kitap s. 355, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
 
 </details>
 
@@ -213,5 +213,69 @@ Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde ya
 Greiner'in büyüme modelinde işletme sırasıyla liderlik, otonomi, kontrol ve bürokrasi krizlerinden geçer. İnovasyon krizi bunlardan biri değildir.
 
 Kaynak: kitap s. 354, Kendimizi Sınayalım S4 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 11
+
+X işletmesinin resmi bir örgüt yapısının ve pek çok örgütsel sistemlerin de oluşturulmaya başlandığı bilinmektedir. ayrıca işletmenin, muhasebe, üretim, insan kaynakları, satın alma ve pazarlama sistemlerinin de kurulmaya başlandığı bilinmektedir. diğer taraftan iletişimin resmileşmeye ve kurumsallaşmaya başlamıştır.  
+Bu ifadelerden hareketle ilgili işletme için aşağıdakilerden hangisi söylenebilir?
+
+- a) yetki devri aşamasındadır
+- b) yönelme aşamasındadır
+- c) işbirliği aşamasındadır
+- d) yaratıcılık aşamasındadır
+- e) fikir aşamasındadır
+
+<details>
+<summary>Cevap</summary>
+
+**b) yönelme aşamasındadır**
+
+Resmî örgüt yapısının ve muhasebe, üretim, insan kaynakları gibi sistemlerin kurulması, iletişimin resmîleşmesi büyümenin ikinci aşaması olan yönelmeyi anlatır. Bu aşamanın krizi otonomi krizidir.
+
+Kaynak: kitap metni s. 345; görüldüğü yer: deneme 3.
+
+</details>
+
+## Soru 12
+
+Firmaların gelişmiş ülkedeki teknolojisi ve yetkinlikleri daha gelişmiş bir firmanın, iş gücü ve diğer kaynakların daha ucuz olduğu gelişmekte olan bir ülkede faaliyet gösteren bir firma ile üretim yapmak üzere yeteneklerini birleştirme yoluyla uluslararası pazarlara açılma stratejisi hangisidir?
+
+- a) ortak girişim
+- b) üretimi paylaşma
+- c) şirket birleşmeleri ve satın almaları
+- d) yönetim sözleşmeleri
+- e) lisans sözleşmeleri
+
+<details>
+<summary>Cevap</summary>
+
+**b) üretimi paylaşma**
+
+Gelişmiş ülkedeki teknolojisi güçlü firma ile iş gücü ucuz olan ülkedeki firmanın üretim için yeteneklerini birleştirmesi üretimi paylaşmadır. Ortak girişimde ise ayrı, bağımsız bir işletme kurulur.
+
+Kaynak: kitap metni s. 352; LMS sınavında da var: Bölüm 15 S2; görüldüğü yer: deneme 3.
+
+</details>
+
+## Soru 13
+
+Uluslararası pazarlara ilk defa girecek hızla büyüyen şirket için en az riskli ve maliyetli metod aşağıdakilerden hangisidir?
+
+- a) Ortak girişim
+- b) Satın alma
+- c) İhracat
+- d) Şirket birleşmesi
+- e) Doğrudan yatırım
+
+<details>
+<summary>Cevap</summary>
+
+**c) İhracat**
+
+İhracat yabancı ülkede tesis veya ortaklık gerektirmez, bu yüzden ilk adım için en az riskli ve maliyetli yoldur. Doğrudan yatırım ise en riskli ve maliyetli olandır.
+
+Kaynak: kitap s. 355, Kendimizi Sınayalım S8 (anahtarla aynı); görüldüğü yer: deneme 3.
 
 </details>

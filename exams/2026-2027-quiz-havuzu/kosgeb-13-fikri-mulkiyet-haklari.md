@@ -1,6 +1,6 @@
 # Bölüm 13 — Fikri Mülkiyet Hakları
 
-8 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/13-fikri-mulkiyet-haklari.md). Havuzun geneli: [README](README.md).
+9 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/13-fikri-mulkiyet-haklari.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -167,5 +167,26 @@ Tescilli tasarımların koruma süresine ilişkin olarak aşağıdaki ifadelerde
 Türkiye'de tescilli tasarım, başvuru tarihinden itibaren 5 yıl korunur ve beşer yıllık yenilemelerle toplam 25 yıla kadar uzatılabilir. 10 yılda bir yenilenen marka ile karıştırmayın.
 
 Kaynak: kitap s. 313, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S8; görüldüğü yer: derleme.
+
+</details>
+
+## Soru 9
+
+Buluşları korumak için kullanılan Patent ile Faydalı Model arasındaki temel fark aşağıdakilerden hangisidir?
+
+- a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.
+- b) Patentlenemeyecek bazı konular Faydalı Model başvurusuna konu olabilir.
+- c) Patent koruma süresi, Faydalı Modele göre daha kısadır.
+- d) Faydalı Model de sanayiye uygulanabilirlik söz konusu değildir.
+- e) Faydalı Model tescili için başvuru gerekmemektedir.
+
+<details>
+<summary>Cevap</summary>
+
+**a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.**
+
+Patent yenilik, buluş basamağı ve sanayiye uygulanabilirlik ister; faydalı modelde buluş basamağı aranmaz. Koruma süresi patentte 20, faydalı modelde 10 yıldır, yani patentinki daha uzundur.
+
+Kaynak: kitap s. 312, Kendimizi Sınayalım S2 (anahtarla aynı); LMS sınavında da var: Bölüm 13 S5; görüldüğü yer: deneme 3.
 
 </details>

@@ -19,11 +19,32 @@ The lecture advises defining key performance indicators already in the propositi
 
 Erken belirlenen anahtar performans göstergeleri (KPI, Key Performance Indicators) bir başlangıç noktası sağlar. Zaman içinde izlenmeleri hangi adımların iyileştirileceğini gösterir ve yatırımcıya ilerleme kanıtı sunar.
 
-Kaynak: video 11; görüldüğü yer: derleme, deneme 1, deneme 2.
+Kaynak: video 11; görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
 
 </details>
 
 ## Soru 2
+
+A founder with only an early idea and no customers asks a venture capitalist for the first money to get started. Why is this unlikely to succeed, according to the lecture?
+
+- a) Venture capitalists only lend money and always charge fixed interest
+- b) Venture capitalists never take a share of ownership in a business
+- c) Venture capitalists back ideas only and avoid companies with revenue
+- d) They prefer firms with proven demand, an edge or a protectable idea
+- e) They are not permitted to invest in companies founded by students
+
+<details>
+<summary>Cevap</summary>
+
+**d) They prefer firms with proven demand, an edge or a protectable idea**
+
+Risk sermayedarları büyüme işaretleri arar: kanıtlanmış talep, rekabet üstünlüğü veya korunabilir bir fikir. Müşterisi olmayan erken bir fikir henüz bunları sunmaz.
+
+Kaynak: video 11; görüldüğü yer: derleme, deneme 3.
+
+</details>
+
+## Soru 3
 
 A student has a new technology idea but no customers or prototype yet. According to the lecture on funding, where does money at this idea stage typically come from, and what is it meant to achieve?
 
@@ -44,7 +65,7 @@ Kaynak: video 11; görüldüğü yer: derleme, deneme 1.
 
 </details>
 
-## Soru 3
+## Soru 4
 
 Banks provide most of the capital that businesses borrow, yet a young start-up often struggles to get a bank loan. What reason does the lecture give?
 
@@ -62,26 +83,5 @@ Banks provide most of the capital that businesses borrow, yet a young start-up o
 Banka faiz kazanır ve kredisinin geri ödenmesini ister, bu yüzden kanıtlanmış nakit akışı arar. Genç bir start-up'ın bunu gösterecek geçmişi azdır.
 
 Kaynak: video 11; görüldüğü yer: derleme, deneme 2.
-
-</details>
-
-## Soru 4
-
-A founder with only an early idea and no customers asks a venture capitalist for the first money to get started. Why is this unlikely to succeed, according to the lecture?
-
-- a) Venture capitalists only lend money and always charge fixed interest
-- b) Venture capitalists never take a share of ownership in a business
-- c) Venture capitalists back ideas only and avoid companies with revenue
-- d) They prefer firms with proven demand, an edge or a protectable idea
-- e) They are not permitted to invest in companies founded by students
-
-<details>
-<summary>Cevap</summary>
-
-**d) They prefer firms with proven demand, an edge or a protectable idea**
-
-Risk sermayedarları büyüme işaretleri arar: kanıtlanmış talep, rekabet üstünlüğü veya korunabilir bir fikir. Müşterisi olmayan erken bir fikir henüz bunları sunmaz.
-
-Kaynak: video 11; görüldüğü yer: derleme.
 
 </details>

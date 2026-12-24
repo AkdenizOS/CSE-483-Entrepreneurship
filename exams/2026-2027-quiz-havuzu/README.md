@@ -1,6 +1,6 @@
 # Quiz soru havuzu (2026-2027)
 
-CSE 483 Moodle quizlerinden sınıfça toplanan **134 benzersiz soru**. Hoca quiz sorularını havuzdan seçiyor,
+CSE 483 Moodle quizlerinden sınıfça toplanan **140 benzersiz soru**. Hoca quiz sorularını havuzdan seçiyor,
 final için aynı havuzdan soru gelebilir. Soruların paylaşılmasına hoca izin verdi.
 
 Sorular iki kaynaktan geliyor: *Entrepreneurship for Engineers* videoları (İngilizce) ve *KOSGEB Girişimcilik
@@ -31,7 +31,7 @@ El Kitabı* (Türkçe). Her video ve bölüm ayrı dosyada. Cevaplar kapalı dur
 
 | Konu | Soru |
 |------|------|
-| [Bölüm 1 — Girişimcilikte Temel Kavramlar](kosgeb-01-girisimcilikte-temel-kavramlar.md) | 2 |
+| [Bölüm 1 — Girişimcilikte Temel Kavramlar](kosgeb-01-girisimcilikte-temel-kavramlar.md) | 3 |
 | [Bölüm 2 — Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme](kosgeb-02-firsatlar-ve-fikir-gelistirme.md) | 5 |
 | [Bölüm 3 — Yapılabilirlik Analizi](kosgeb-03-yapilabilirlik-analizi.md) | 6 |
 | [Bölüm 4 — İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları](kosgeb-04-is-modelleri-musteriler-deger-onerileri.md) | 6 |
@@ -43,11 +43,11 @@ El Kitabı* (Türkçe). Her video ve bölüm ayrı dosyada. Cevaplar kapalı dur
 | [Bölüm 10 — Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi](kosgeb-10-finansal-yapi-ve-yonetim.md) | 10 |
 | [Bölüm 11 — Yeni Girişimler için Finansal Kaynaklara Erişim](kosgeb-11-finansal-kaynaklara-erisim.md) | 9 |
 | [Bölüm 12 — Yenilik Yönetimi](kosgeb-12-yenilik-yonetimi.md) | 7 |
-| [Bölüm 13 — Fikri Mülkiyet Hakları](kosgeb-13-fikri-mulkiyet-haklari.md) | 8 |
+| [Bölüm 13 — Fikri Mülkiyet Hakları](kosgeb-13-fikri-mulkiyet-haklari.md) | 9 |
 | [Bölüm 14 — Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim](kosgeb-14-profesyonel-yonetim-ve-stratejik-yonetim.md) | 5 |
-| [Bölüm 15 — Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri](kosgeb-15-buyume-sureci-ve-stratejileri.md) | 10 |
-| [Bölüm 16 — İş Planı Geliştirme](kosgeb-16-is-plani-gelistirme.md) | 2 |
-| **Toplam** | **95** |
+| [Bölüm 15 — Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri](kosgeb-15-buyume-sureci-ve-stratejileri.md) | 13 |
+| [Bölüm 16 — İş Planı Geliştirme](kosgeb-16-is-plani-gelistirme.md) | 3 |
+| **Toplam** | **101** |
 
 ## Kaynaklar ve doğrulama
 
@@ -56,11 +56,12 @@ El Kitabı* (Türkçe). Her video ve bölüm ayrı dosyada. Cevaplar kapalı dur
 | derleme | 127 soruluk HTML çalışma sayfası; açıklamaların çoğu buradan |
 | deneme 1 | 25 soruluk Moodle denemesi, doğru cevapları görünür |
 | deneme 2 | 25 soruluk Moodle denemesi, doğru cevapları görünür |
+| deneme 3 | 25 soruluk Moodle denemesi, doğru cevapları işaretli |
 
-- Aynı soru tek kayıtta. 7 soru iki denemede de çıktı; bunlar dosyalarda en üstte.
+- Aynı soru tek kayıtta. 14 soru birden çok denemede çıktı (3 tanesi üçünde de); dosyalarda en çok görülenler üstte.
 - Kaynaklar arasında cevap çelişkisi yok.
-- 95 KOSGEB sorusunun 84'ü kitabın "Kendimizi Sınayalım" testlerinde de var ve cevapları kitap anahtarıyla aynı. Kalan 11'inde dayanak kitap metni.
-- Video sorularının resmî bir anahtarı yok. "deneme" etiketi olanların cevabını Moodle gösterdi; yalnız "derleme" etiketi olanlarınki çalışma sayfasından geliyor.
+- 101 KOSGEB sorusunun 88 tanesi kitabın "Kendimizi Sınayalım" testlerinde de var ve cevapları kitap anahtarıyla aynı. Kalan 13 sorunun dayanağı kitap metni.
+- Video sorularının resmî bir anahtarı yok. "deneme" etiketi olanların cevabı deneme çıktısında görünüyor; yalnız "derleme" etiketi olanlarınki çalışma sayfasından geliyor.
 
 ## Soru eklemek
 

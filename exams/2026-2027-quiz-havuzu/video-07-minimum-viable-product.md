@@ -19,7 +19,7 @@ At BitSensor, a new feature such as hacker profiles is first released as a very 
 
 Küçük bir ilk sürüm, müşterilerin özelliği kullanıp kullanmadığını ve nasıl kullandığını gösterir. Kararlı hale getirmek için gereken haftalar ancak işe yaradığı görülen özelliğe harcanır.
 
-Kaynak: video 7; görüldüğü yer: derleme, deneme 2.
+Kaynak: video 7; görüldüğü yer: derleme, deneme 2, deneme 3.
 
 </details>
 

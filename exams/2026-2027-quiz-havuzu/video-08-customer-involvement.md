@@ -25,27 +25,6 @@ Kaynak: video 8; görüldüğü yer: derleme, deneme 1, deneme 2.
 
 ## Soru 2
 
-Zappos and the early Airbnb are both MVPs in which customers receive a real solution that is delivered by human effort rather than technology. The lecture calls the first a Wizard of Oz MVP and the second a concierge MVP. What distinguishes the two?
-
-- a) Concierge MVPs charge customers; Wizard of Oz MVPs are offered free
-- b) Wizard of Oz MVPs are run by founders; concierge MVPs by hired staff
-- c) Concierge MVPs suit physical products; Wizard of Oz MVPs suit software
-- d) Wizard of Oz MVPs need a landing page; concierge MVPs need a video
-- e) Whether the customer knows that people, not technology, deliver it
-
-<details>
-<summary>Cevap</summary>
-
-**e) Whether the customer knows that people, not technology, deliver it**
-
-Wizard of Oz MVP'de müşteri işi teknolojinin yaptığını sanır, oysa perde arkasında insanlar yapar. Concierge MVP'de ise müşteri hizmeti insanların verdiğini bilir.
-
-Kaynak: video 8; görüldüğü yer: derleme, deneme 1.
-
-</details>
-
-## Soru 3
-
 A team puts up a landing page that describes its planned product and counts how many visitors sign up for more information. What is the logic behind using a landing page as an MVP?
 
 - a) People who won't even sign up for information are unlikely to pay
@@ -61,11 +40,11 @@ A team puts up a landing page that describes its planned product and counts how 
 
 Kayıt olmak neredeyse bedavadır. İnsanlar bunu bile yapmıyorsa ileride ödeme yapmaları pek olası değildir; bu yüzden sayfa ilgiyi ucuza test eder.
 
-Kaynak: video 8; görüldüğü yer: derleme, deneme 2.
+Kaynak: video 8; görüldüğü yer: derleme, deneme 2, deneme 3.
 
 </details>
 
-## Soru 4
+## Soru 3
 
 The lecture defines a minimum viable product as a prototype with a minimum feature set that addresses the right set of problems. What does it name as the main goal of an MVP?
 
@@ -82,6 +61,27 @@ The lecture defines a minimum viable product as a prototype with a minimum featu
 
 MVP (Minimum Viable Product, minimum uygulanabilir ürün) bir öğrenme aracıdır. Müşteriden çözüm hakkında erken geri bildirim almak için az özellikle yapılır; büyük ölçekte satış sonraki iştir.
 
-Kaynak: video 8; görüldüğü yer: derleme.
+Kaynak: video 8; görüldüğü yer: derleme, deneme 3.
+
+</details>
+
+## Soru 4
+
+Zappos and the early Airbnb are both MVPs in which customers receive a real solution that is delivered by human effort rather than technology. The lecture calls the first a Wizard of Oz MVP and the second a concierge MVP. What distinguishes the two?
+
+- a) Concierge MVPs charge customers; Wizard of Oz MVPs are offered free
+- b) Wizard of Oz MVPs are run by founders; concierge MVPs by hired staff
+- c) Concierge MVPs suit physical products; Wizard of Oz MVPs suit software
+- d) Wizard of Oz MVPs need a landing page; concierge MVPs need a video
+- e) Whether the customer knows that people, not technology, deliver it
+
+<details>
+<summary>Cevap</summary>
+
+**e) Whether the customer knows that people, not technology, deliver it**
+
+Wizard of Oz MVP'de müşteri işi teknolojinin yaptığını sanır, oysa perde arkasında insanlar yapar. Concierge MVP'de ise müşteri hizmeti insanların verdiğini bilir.
+
+Kaynak: video 8; görüldüğü yer: derleme, deneme 1.
 
 </details>

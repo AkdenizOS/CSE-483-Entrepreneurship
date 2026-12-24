@@ -4,6 +4,27 @@
 
 ## Soru 1
 
+A founder finds potential customers who clearly suffer from a pain, yet they hesitate to adopt the founder's better offer. How does the lecture explain this reluctance?
+
+- a) They never had the pain at all, so the customer interviews were done badly
+- b) Change brings unknowns, risk, time and money, and requires learning
+- c) They are waiting for prices to drop once more competitors have arrived
+- d) Customers only adopt offers they have designed together with the founder
+- e) The offer must lack pain relievers, since a real pain guarantees adoption
+
+<details>
+<summary>Cevap</summary>
+
+**b) Change brings unknowns, risk, time and money, and requires learning**
+
+Sorun gerçek olsa bile değişimin kendi maliyeti vardır: belirsizlik, risk, zaman, para ve öğrenme. Müşterinin değişmesi için teklifin bu maliyeti aşması gerekir.
+
+Kaynak: video 3; görüldüğü yer: derleme, deneme 1, deneme 3.
+
+</details>
+
+## Soru 2
+
 Suppose travel to Mars becomes possible and many companies start offering trips and hotel stays there. According to the lecture, what happens to the hotel-on-Mars opportunity, and what general property does this show?
 
 - a) It becomes less attractive: opportunities are temporal, unlike ideas
@@ -23,7 +44,7 @@ Kaynak: video 3; görüldüğü yer: derleme, deneme 1, deneme 2.
 
 </details>
 
-## Soru 2
+## Soru 3
 
 A student says that a hotel on Mars is already an entrepreneurial opportunity, because many people have had the idea and it is clearly exciting. What does the lecture on entrepreneurial opportunities say is still missing?
 
@@ -44,27 +65,6 @@ Kaynak: video 3; görüldüğü yer: derleme, deneme 2.
 
 </details>
 
-## Soru 3
-
-A founder finds potential customers who clearly suffer from a pain, yet they hesitate to adopt the founder's better offer. How does the lecture explain this reluctance?
-
-- a) They never had the pain at all, so the customer interviews were done badly
-- b) Change brings unknowns, risk, time and money, and requires learning
-- c) They are waiting for prices to drop once more competitors have arrived
-- d) Customers only adopt offers they have designed together with the founder
-- e) The offer must lack pain relievers, since a real pain guarantees adoption
-
-<details>
-<summary>Cevap</summary>
-
-**b) Change brings unknowns, risk, time and money, and requires learning**
-
-Sorun gerçek olsa bile değişimin kendi maliyeti vardır: belirsizlik, risk, zaman, para ve öğrenme. Müşterinin değişmesi için teklifin bu maliyeti aşması gerekir.
-
-Kaynak: video 3; görüldüğü yer: derleme, deneme 1.
-
-</details>
-
 ## Soru 4
 
 The lecture stresses maintaining an information asymmetry: keeping hidden the specific knowledge by which value is delivered and what delivering it costs. Why does this matter for an opportunity?
@@ -82,6 +82,6 @@ The lecture stresses maintaining an information asymmetry: keeping hidden the sp
 
 Müşteri maliyeti bilirse fiyatı aşağı çeker; rakip işin nasıl yapıldığını bilirse kopyalar. Bu bilgiyi saklı tutmak fırsatı korur.
 
-Kaynak: video 3; görüldüğü yer: derleme.
+Kaynak: video 3; görüldüğü yer: derleme, deneme 3.
 
 </details>

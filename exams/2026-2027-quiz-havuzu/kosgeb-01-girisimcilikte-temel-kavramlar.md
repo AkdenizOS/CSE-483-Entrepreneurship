@@ -1,6 +1,6 @@
 # Bölüm 1 — Girişimcilikte Temel Kavramlar
 
-2 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Havuzun geneli: [README](README.md).
+3 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -41,5 +41,26 @@ Aşağıdakilerden hangisi girişimcilik sürecinin aşamaları arasında yer al
 Süreç fırsatların tespiti, iş planının oluşturulması, kaynakların bulunması ile büyüme ve çıkış aşamalarından oluşur. Örgütleme ise bu sürecin aşaması değil, bir yönetim fonksiyonudur.
 
 Kaynak: kitap s. 45, Kendimizi Sınayalım S7 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 3
+
+Kişinin kendisinin ve ailesinin geleceğini güvence altına almak amacıyla girişimci olmaya karar vermesi hangi tür girişimcilik motivasyonunun kapsamına girmektedir?
+
+- a) Bağımsızlığa yönelik motivasyonlar
+- b) Maddi (Dışsal) motivasyonlar
+- c) Çevresel motivasyonlar
+- d) Güvenliğe yönelik motivasyonlar
+- e) Bireysel (İçsel) motivasyonlar
+
+<details>
+<summary>Cevap</summary>
+
+**d) Güvenliğe yönelik motivasyonlar**
+
+Kendisinin ve ailesinin geleceğini güvence altına alma isteği güvenliğe yönelik motivasyondur. "Çevresel motivasyonlar" kitaptaki dört grup arasında yoktur.
+
+Kaynak: kitap s. 45, Kendimizi Sınayalım S6 (anahtarla aynı); görüldüğü yer: deneme 3.
 
 </details>

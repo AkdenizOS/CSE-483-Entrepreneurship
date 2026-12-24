@@ -25,27 +25,6 @@ Kaynak: video 5; görüldüğü yer: derleme, deneme 1, deneme 2.
 
 ## Soru 2
 
-Holland Container Innovations, a TU Delft start-up with a foldable 40-foot cargo container, quantified its customers' financial gain in a business case before re-engineering the folding process. Why does the lecture say this order matters?
-
-- a) Patent offices require a business case before they grant a new patent
-- b) Re-engineering is cheap, so it can safely wait until after pricing
-- c) A business case is needed only to impress investors, not customers
-- d) If the gain is too small, no clever design will make customers buy
-- e) Customers judge only on price, so product design does not affect sales
-
-<details>
-<summary>Cevap</summary>
-
-**d) If the gain is too small, no clever design will make customers buy**
-
-İş gerekçesi (business case), müşterinin satın almaya değecek kadar kazanıp kazanmadığını gösterir. Kazanç çok küçükse zekice bir katlama tasarımına harcanan para boşa gider.
-
-Kaynak: video 5; görüldüğü yer: derleme.
-
-</details>
-
-## Soru 3
-
 A replacement rubber ring for a dripping faucet costs about one euro cent to make, yet a customer kept awake at night will gladly pay one euro fifty for it. Which pricing principle does the lecture use this example to illustrate?
 
 - a) Price follows the pain relieved or gain provided, not the cost price
@@ -60,6 +39,27 @@ A replacement rubber ring for a dripping faucet costs about one euro cent to mak
 **a) Price follows the pain relieved or gain provided, not the cost price**
 
 Müşteri bir sentlik lastiğe değil, rahat bir uykuya para öder. Bu yüzden fiyat maliyeti değil, giderilen sıkıntının değerini izleyebilir.
+
+Kaynak: video 5; görüldüğü yer: derleme, deneme 3.
+
+</details>
+
+## Soru 3
+
+Holland Container Innovations, a TU Delft start-up with a foldable 40-foot cargo container, quantified its customers' financial gain in a business case before re-engineering the folding process. Why does the lecture say this order matters?
+
+- a) Patent offices require a business case before they grant a new patent
+- b) Re-engineering is cheap, so it can safely wait until after pricing
+- c) A business case is needed only to impress investors, not customers
+- d) If the gain is too small, no clever design will make customers buy
+- e) Customers judge only on price, so product design does not affect sales
+
+<details>
+<summary>Cevap</summary>
+
+**d) If the gain is too small, no clever design will make customers buy**
+
+İş gerekçesi (business case), müşterinin satın almaya değecek kadar kazanıp kazanmadığını gösterir. Kazanç çok küçükse zekice bir katlama tasarımına harcanan para boşa gider.
 
 Kaynak: video 5; görüldüğü yer: derleme.
 

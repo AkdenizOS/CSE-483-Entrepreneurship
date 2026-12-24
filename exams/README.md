@@ -12,7 +12,7 @@ this course yet. The exam material is the quiz question pool and the KOSGEB set 
 
 | File | Term | What it is |
 |------|------|------------|
-| [2026-2027-quiz-havuzu/](./2026-2027-quiz-havuzu/) | Fall 2026-2027 | 134 Moodle quiz questions with answers, one file per video or KOSGEB chapter |
+| [2026-2027-quiz-havuzu/](./2026-2027-quiz-havuzu/) | Fall 2026-2027 | 140 Moodle quiz questions with answers, one file per video or KOSGEB chapter |
 | [undated-kosgeb-sinav3/](./undated-kosgeb-sinav3/) | undated | KOSGEB exam material collected by a previous student |
 
 ### `undated-kosgeb-sinav3/`

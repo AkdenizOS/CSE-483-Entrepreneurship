@@ -19,7 +19,7 @@ When presenting a business plan in a pitch, the lecture says two questions need 
 
 Bir sunum, teklifi gerçekten isteyen birilerinin olduğunu (kimin umurunda?) ve bunu sunacak doğru kişinin siz olduğunuzu (neden siz?) göstermelidir. Para, teknoloji ve rakipler bu iki cevabı destekleyen ayrıntılardır.
 
-Kaynak: video 15; görüldüğü yer: derleme, deneme 1, deneme 2.
+Kaynak: video 15; görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
 
 </details>
 
@@ -46,6 +46,27 @@ Kaynak: video 15; görüldüğü yer: derleme, deneme 2.
 
 ## Soru 3
 
+The lecture describes a paradox in founding a start-up, which also explains why juries value the team behind an idea so highly. What is this paradox?
+
+- a) Investors want detailed plans but never read the business plan itself
+- b) Start-ups need money to grow but should never accept outside funding
+- c) Founders must work in teams, yet investors back only individual heroes
+- d) A plan must be final before pitching, yet juries ignore all the plans
+- e) Founding needs planning, yet it is basically an unplannable event
+
+<details>
+<summary>Cevap</summary>
+
+**e) Founding needs planning, yet it is basically an unplannable event**
+
+Plan yapmak gerekir, ama yeni bir girişim hiçbir zaman plana göre ilerlemez. İyi bir ekip değişime uyum sağlayabilir; jüriler ekibe bu yüzden çok değer verir.
+
+Kaynak: video 15; görüldüğü yer: derleme, deneme 3.
+
+</details>
+
+## Soru 4
+
 A founder lacks some skills the venture needs and plans to develop all of them personally before starting. The closing lecture cites Howard Stevenson's 1984 definition of entrepreneurship against this plan. What is that definition?
 
 - a) Making the best use of only those resources one already controls
@@ -62,26 +83,5 @@ A founder lacks some skills the venture needs and plans to develop all of them p
 Stevenson girişimciliği, kontrol edilen kaynakların ötesinde fırsat peşinde koşmak olarak tanımlar. Yani eksik beceriler başkalarında bulunabilir; hepsini önce kendinizde geliştirmeniz gerekmez.
 
 Kaynak: video 15; görüldüğü yer: derleme, deneme 1.
-
-</details>
-
-## Soru 4
-
-The lecture describes a paradox in founding a start-up, which also explains why juries value the team behind an idea so highly. What is this paradox?
-
-- a) Investors want detailed plans but never read the business plan itself
-- b) Start-ups need money to grow but should never accept outside funding
-- c) Founders must work in teams, yet investors back only individual heroes
-- d) A plan must be final before pitching, yet juries ignore all the plans
-- e) Founding needs planning, yet it is basically an unplannable event
-
-<details>
-<summary>Cevap</summary>
-
-**e) Founding needs planning, yet it is basically an unplannable event**
-
-Plan yapmak gerekir, ama yeni bir girişim hiçbir zaman plana göre ilerlemez. İyi bir ekip değişime uyum sağlayabilir; jüriler ekibe bu yüzden çok değer verir.
-
-Kaynak: video 15; görüldüğü yer: derleme.
 
 </details>

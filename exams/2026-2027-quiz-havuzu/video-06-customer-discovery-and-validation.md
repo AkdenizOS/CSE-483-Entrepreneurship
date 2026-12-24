@@ -19,7 +19,7 @@ Amsterdam Airport Schiphol told the founder of a snow-compressing machine that t
 
 Havalimanı teknolojiyi beğenmiş, etrafında kurgulanan makineyi beğenmemiştir. Teknolojinin ayrıca müşterinin koşullarına uygun bir ürüne dönüştürülmesi gerekir.
 
-Kaynak: video 6; görüldüğü yer: derleme, deneme 1, deneme 2.
+Kaynak: video 6; görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3.
 
 </details>
 

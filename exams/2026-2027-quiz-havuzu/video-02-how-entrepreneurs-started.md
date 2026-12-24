@@ -61,6 +61,6 @@ The founder of Tide Microfluidics developed a technology for making small partic
 
 Dışarıdan kurulan temaslar ihtiyacı netleştirmemişti. Bir ilaç şirketinin içinde danışman olarak çalışmak, kurucunun sorunu müşterinin gözünden görmesini sağladı.
 
-Kaynak: video 2; görüldüğü yer: derleme.
+Kaynak: video 2; görüldüğü yer: derleme, deneme 3.
 
 </details>

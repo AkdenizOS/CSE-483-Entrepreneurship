@@ -1,6 +1,6 @@
 # Bölüm 16 — İş Planı Geliştirme
 
-2 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/16-is-plani-gelistirme.md). Havuzun geneli: [README](README.md).
+3 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/16-is-plani-gelistirme.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -41,5 +41,26 @@ Kaynak: kitap s. 371, Kendimizi Sınayalım S10 (anahtarla aynı); LMS sınavın
 İş planında baştan önemsiz sayılabilecek bir bölüm yoktur. Hangisinin öne çıkacağı girişime ve okuyana göre değişir: yatırımcı önce ekibe, banka önce finansal plana bakabilir.
 
 Kaynak: kitap s. 370, Kendimizi Sınayalım S9 (anahtarla aynı); görüldüğü yer: derleme.
+
+</details>
+
+## Soru 3
+
+“Yönetici Özeti” bölümünde mutlaka olması gerekmez diyebileceğiniz bilgi aşağıdakilerden hangisidir?
+
+- a) Girişimcinin eğitim bilgileri
+- b) Kârlılık hedefleri
+- c) Ürün ve hizmetlerin özellikleri
+- d) İş fikrinin özeti
+- e) Hedef müşteriler
+
+<details>
+<summary>Cevap</summary>
+
+**a) Girişimcinin eğitim bilgileri**
+
+Yönetici özeti planın en kısa özetidir: iş fikri, ürün ve hizmetler, hedef müşteriler ve kârlılık hedefleri yer alır. Eğitim bilgisi girişim ekibi bölümünün ayrıntısıdır.
+
+Kaynak: kitap s. 369, Kendimizi Sınayalım S3 (anahtarla aynı); görüldüğü yer: deneme 3.
 
 </details>

@@ -40,6 +40,6 @@ Nowi Energy weighs two options: selling its sensors to customers in bulk, or off
 
 Her iki durumda da Nowi bir şey üretip kendi müşterisine satar, yani yapı üret-sat (make-sell) modelidir. Toplu satış veya abonelik yalnızca değer yaratma ve değer yakalama eklentilerini değiştirir.
 
-Kaynak: video 10; görüldüğü yer: derleme.
+Kaynak: video 10; görüldüğü yer: derleme, deneme 3.
 
 </details>

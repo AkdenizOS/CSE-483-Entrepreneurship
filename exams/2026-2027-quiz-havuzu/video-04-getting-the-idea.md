@@ -19,7 +19,7 @@ A building could save about 10% on energy costs by installing many more temperat
 
 Çok sayıda sensör, çok sayıda pil demektir. Pilleri birkaç ayda bir değiştirmek, sağlanan %10 enerji tasarrufundan pahalıya geldiği için iş mantığı çökmüştür.
 
-Kaynak: video 4; görüldüğü yer: derleme, deneme 2.
+Kaynak: video 4; görüldüğü yer: derleme, deneme 2, deneme 3.
 
 </details>
 
