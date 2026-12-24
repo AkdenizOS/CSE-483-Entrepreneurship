@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/13 deneme
+**Kaç kez soruldu:** 2/14 deneme
 
 Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1, de
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/13 deneme
+**Kaç kez soruldu:** 2/14 deneme
 
 Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme, den
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın düzenlenmesine yönelik kurallara işaret etmektedir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, den
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 “Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 4.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 “Girişimcinin öngörülebilir olması” aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 
@@ -119,6 +119,29 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 8.
 
 ## Soru 6
 
+**Kaç kez soruldu:** 1/14 deneme
+
+Ahlaki problemler ve bunlara ilişkin yargıların yorumlanmasına yönelik felsefi alan aşağıdakilerden hangisidir?
+
+- a) Gelenek
+- b) Etik
+- c) Ahlak
+- d) Örf
+- e) İnanç
+
+<details>
+<summary>Cevap</summary>
+
+**b) Etik**
+
+Etik, ahlaki problemleri ve yargıları inceleyen felsefe alanıdır. Ahlak ise toplumda yaşanan kurallar ve değerlerdir.
+
+Kaynak: Kitap s. 152, Kendimizi Sınayalım S2. Görüldüğü yer: deneme 14, kitap.
+
+</details>
+
+## Soru 7
+
 **Kaç kez soruldu:** henüz çıkmadı
 
 Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zamanında ödeme sorumluluğu aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
@@ -140,7 +163,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 7
+## Soru 8
 
 **Kaç kez soruldu:** henüz çıkmadı
 
@@ -160,29 +183,6 @@ Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim,
 Bunlar girişimin kendi iş konusu için yürüttüğü görevlerdir, bu yüzden bireysel sorumluluk sayılır. Sosyal sorumluluk toplumun geneline, yasal sorumluluk ise yasalara uymaya ilişkindir.
 
 Kaynak: Kitap s. 152, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 8
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Ahlaki problemler ve bunlara ilişkin yargıların yorumlanmasına yönelik felsefi alan aşağıdakilerden hangisidir?
-
-- a) Gelenek
-- b) Etik
-- c) Ahlak
-- d) Örf
-- e) İnanç
-
-<details>
-<summary>Cevap</summary>
-
-**b) Etik**
-
-Etik, ahlaki problemleri ve yargıları inceleyen felsefe alanıdır. Ahlak ise toplumda yaşanan kurallar ve değerlerdir.
-
-Kaynak: Kitap s. 152, Kendimizi Sınayalım S2. Görüldüğü yer: kitap.
 
 </details>
 

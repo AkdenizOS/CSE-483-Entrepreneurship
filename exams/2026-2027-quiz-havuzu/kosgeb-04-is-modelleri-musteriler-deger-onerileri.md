@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Aşağıdakilerden hangisi Müşteri Kesitleri tanımlamak için yaygın olarak kullanılan kriterlerden değildir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 98, Kendimizi Sınayalım S3; LMS Bölüm 4 S4. Görüldüğü 
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Kişilik, İlgi alanları, Hobiler, Değerler gibi özelliklere göre yapılan müşteri kesitlerine ayırma aşağıdakilerden hangisine göre yapılmıştır?
 
@@ -50,6 +50,30 @@ Kaynak: Kitap s. 99, Kendimizi Sınayalım S4; LMS Bölüm 4 S2. Görüldüğü 
 
 ## Soru 3
 
+**Kaç kez soruldu:** 1/14 deneme
+
+Bir ürünü ucuza satarak başka bir ürünün düzenli olarak kullanılmasını ve oradan gelir elde edilmesini sağlamak.  
+Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?
+
+- a) Hizmet Olarak Yazılım (SaaS)
+- b) Pazar yeri
+- c) Reklam Destekli
+- d) Yem ve Olta
+- e) Bedelsiz ve Primli
+
+<details>
+<summary>Cevap</summary>
+
+**d) Yem ve Olta**
+
+Bu, yem ve olta modelidir: ilk ürün ucuza satılır (yem), gelir düzenli olarak alınması gereken üründen (olta) gelir. Ucuz yazıcı ve pahalı kartuş tipik bir örnektir.
+
+Kaynak: Kitap s. 99, Kendimizi Sınayalım S9. Görüldüğü yer: derleme, deneme 14.
+
+</details>
+
+## Soru 4
+
 **Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi Kanvas İş Modelinin yapıtaşlarından değildir?
@@ -71,7 +95,7 @@ Kaynak: Kitap s. 98, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 4
+## Soru 5
 
 **Kaç kez soruldu:** henüz çıkmadı
 
@@ -95,7 +119,7 @@ Kaynak: Kitap s. 99, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 6
 
 **Kaç kez soruldu:** henüz çıkmadı
 
@@ -116,30 +140,6 @@ Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?
 Kullanıcı ödeme yapmaz; gelir, ona ürününü tanıtmak isteyen başkalarından gelir. Bu, reklam destekli modeldir.
 
 Kaynak: Kitap s. 99, Kendimizi Sınayalım S8; LMS Bölüm 4 S10. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 6
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Bir ürünü ucuza satarak başka bir ürünün düzenli olarak kullanılmasını ve oradan gelir elde edilmesini sağlamak.  
-Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?
-
-- a) Hizmet Olarak Yazılım (SaaS)
-- b) Pazar yeri
-- c) Reklam Destekli
-- d) Yem ve Olta
-- e) Bedelsiz ve Primli
-
-<details>
-<summary>Cevap</summary>
-
-**d) Yem ve Olta**
-
-Bu, yem ve olta modelidir: ilk ürün ucuza satılır (yem), gelir düzenli olarak alınması gereken üründen (olta) gelir. Ucuz yazıcı ve pahalı kartuş tipik bir örnektir.
-
-Kaynak: Kitap s. 99, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>
 

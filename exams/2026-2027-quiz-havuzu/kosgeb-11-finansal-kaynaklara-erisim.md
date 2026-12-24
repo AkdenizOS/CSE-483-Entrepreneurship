@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/13 deneme
+**Kaç kez soruldu:** 2/14 deneme
 
 Aşağıdakilerden hangisi girişimcilere destek veren kamu kurum ve kuruluşları arasında yer almaz?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap metni s. 265-267. Görüldüğü yer: deneme 7, deneme 11.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Girişimcinin sattığı mal veya hizmetin bedelinin ödeme vadesinin, girişimcinin faaliyetlerini yürütmek üzere satın aldığı mal veya hizmetin ödeme vadesinden fazla olması neticesinde daha fazla fon ihtiyacının doğması durumunu ifade eden kavram aşağıdakilerden hangisidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap metni s. 252; LMS Bölüm 11 S6. Görüldüğü yer: derleme, dene
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Girişimcinin bir grup insan tarafından internet aracılığıyla finanse edilmesine ne denir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 270, Kendimizi Sınayalım S8. Görüldüğü yer: derleme, den
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değildir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, den
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Aşağıdakilerden hangisi özsermaye bulmaya yönelik finansman türlerindendir?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap metni s. 255. Görüldüğü yer: derleme, deneme 6.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Faktoring şirketinin girişimciye sadece finansman hizmeti sunduğu, faktoring firmasının faturadan vadeye kadar olan faiz ve masrafı düşerek girişimciye ön ödeme yaptığı, tahsilatı girişimcinin yürüttüğü faktoring türü aşağıdakilerden hangisidir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap metni s. 262. Görüldüğü yer: deneme 7.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Uzun vadeli yatırım malının ihracatı işlemlerinin finansmanında kullanılan finansman kaynağı hangisidir?
 

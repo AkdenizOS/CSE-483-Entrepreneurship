@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/13 deneme
+**Kaç kez soruldu:** 2/14 deneme
 
 Aşağıdakilerden hangisi girişimcinin iki kişiyi tanıştırmasıyla ilgili doğru değildir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 217, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Business Networking Akademi araştırmalarına göre insanlar ilişkilerini yönetmediklerinde cep telefonlarına kayıtlı kişilerin en fazla yüzde kaçıyla görüşürler?
 
@@ -50,6 +50,29 @@ Kaynak: Kitap s. 216, Kendimizi Sınayalım S5; LMS Bölüm 9 S5. Görüldüğü
 
 ## Soru 3
 
+**Kaç kez soruldu:** 1/14 deneme
+
+Aşağıdakilerden hangisi etkili networking yani ağ kurma kavramı için söylenebilir?
+
+- a) Networking, tanışmaktır.
+- b) Networking, tanıştırmaktır.
+- c) Networking, tanınmaktır.
+- d) Networking, güçlü ve güven odaklı bir çevre yönetmektir.
+- e) Hepsi
+
+<details>
+<summary>Cevap</summary>
+
+**e) Hepsi**
+
+Networking tanışmayı, tanıştırmayı, tanınmayı ve güven odaklı bir çevre yönetmeyi kapsar.
+
+Kaynak: Kitap s. 216, Kendimizi Sınayalım S1. Görüldüğü yer: deneme 14, kitap.
+
+</details>
+
+## Soru 4
+
 **Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi girişimcinin sosyal ağlarda etkili bir çevre oluşturmasıyla ilgili doğru değildir?
@@ -71,7 +94,7 @@ Kaynak: Kitap s. 217, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 4
+## Soru 5
 
 **Kaç kez soruldu:** henüz çıkmadı
 
@@ -99,7 +122,7 @@ Kaynak: Kitap s. 216, Kendimizi Sınayalım S3; LMS Bölüm 9 S9. Görüldüğü
 
 </details>
 
-## Soru 5
+## Soru 6
 
 **Kaç kez soruldu:** henüz çıkmadı
 
@@ -119,29 +142,6 @@ Kaynak: Kitap s. 216, Kendimizi Sınayalım S3; LMS Bölüm 9 S9. Görüldüğü
 Ortaklar mülkiyeti, kararları ve riski baştan itibaren paylaşır. Bu yüzden ortak seçimi girişimin geleceğini diğer paydaşlardan daha çok etkiler.
 
 Kaynak: Kitap s. 217, Kendimizi Sınayalım S10; LMS Bölüm 9 S1. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 6
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Aşağıdakilerden hangisi etkili networking yani ağ kurma kavramı için söylenebilir?
-
-- a) Networking, tanışmaktır.
-- b) Networking, tanıştırmaktır.
-- c) Networking, tanınmaktır.
-- d) Networking, güçlü ve güven odaklı bir çevre yönetmektir.
-- e) Hepsi
-
-<details>
-<summary>Cevap</summary>
-
-**e) Hepsi**
-
-Networking tanışmayı, tanıştırmayı, tanınmayı ve güven odaklı bir çevre yönetmeyi kapsar.
-
-Kaynak: Kitap s. 216, Kendimizi Sınayalım S1. Görüldüğü yer: kitap.
 
 </details>
 

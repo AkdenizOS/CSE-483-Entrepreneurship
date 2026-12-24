@@ -14,6 +14,7 @@
   "deneme 11": "25 soruluk denemenin metin dökümü, doğru cevapları yazılı",
   "deneme 12": "25 soruluk denemenin metin dökümü, cevap anahtarı sonunda",
   "deneme 13": "25 soruluk denemenin metin dökümü, doğru cevapları işaretli",
+  "deneme 14": "25 soruluk denemenin metin dökümü, doğru cevapları yeşil renkle işaretli",
   "csehavuz": "csehavuz.vercel.app \"Çıkmış quiz\" grubunun kalan 13 sorusu; hangi denemede çıktıkları belli değil, sayıma girmiyor",
   "kitap": "kitabın \"Kendimizi Sınayalım\" testlerinden doğrudan eklenen 51 soru; cevapları kitabın anahtarından"
  },
@@ -290,7 +291,8 @@
     "deneme 6",
     "deneme 10",
     "deneme 11",
-    "deneme 12"
+    "deneme 12",
+    "deneme 14"
    ]
   },
   {
@@ -337,7 +339,8 @@
     "deneme 6",
     "deneme 9",
     "deneme 11",
-    "deneme 12"
+    "deneme 12",
+    "deneme 14"
    ]
   },
   {
@@ -386,7 +389,8 @@
     "deneme 7",
     "deneme 10",
     "deneme 11",
-    "deneme 12"
+    "deneme 12",
+    "deneme 14"
    ]
   },
   {
@@ -461,9 +465,10 @@
     "deneme 4",
     "deneme 5",
     "deneme 7",
-    "csehavuz",
     "deneme 9",
-    "deneme 11"
+    "deneme 11",
+    "deneme 14",
+    "csehavuz"
    ]
   },
   {
@@ -490,7 +495,8 @@
     "deneme 9",
     "deneme 10",
     "deneme 11",
-    "deneme 13"
+    "deneme 13",
+    "deneme 14"
    ]
   },
   {
@@ -583,9 +589,10 @@
    "ref": "Video 5",
    "sources": [
     "derleme",
-    "csehavuz",
     "deneme 9",
-    "deneme 12"
+    "deneme 12",
+    "deneme 14",
+    "csehavuz"
    ]
   },
   {
@@ -611,7 +618,8 @@
     "deneme 6",
     "deneme 8",
     "deneme 10",
-    "deneme 11"
+    "deneme 11",
+    "deneme 14"
    ]
   },
   {
@@ -659,9 +667,10 @@
     "deneme 2",
     "deneme 3",
     "deneme 4",
-    "csehavuz",
     "deneme 9",
-    "deneme 12"
+    "deneme 12",
+    "deneme 14",
+    "csehavuz"
    ]
   },
   {
@@ -712,7 +721,8 @@
     "deneme 2",
     "deneme 4",
     "deneme 9",
-    "deneme 11"
+    "deneme 11",
+    "deneme 14"
    ]
   },
   {
@@ -790,7 +800,8 @@
     "deneme 7",
     "deneme 8",
     "deneme 11",
-    "deneme 12"
+    "deneme 12",
+    "deneme 14"
    ]
   },
   {
@@ -867,7 +878,8 @@
     "deneme 6",
     "deneme 10",
     "deneme 11",
-    "deneme 12"
+    "deneme 12",
+    "deneme 14"
    ]
   },
   {
@@ -892,7 +904,8 @@
     "deneme 8",
     "deneme 9",
     "deneme 12",
-    "deneme 13"
+    "deneme 13",
+    "deneme 14"
    ]
   },
   {
@@ -920,7 +933,8 @@
     "deneme 9",
     "deneme 10",
     "deneme 11",
-    "deneme 13"
+    "deneme 13",
+    "deneme 14"
    ]
   },
   {
@@ -969,7 +983,8 @@
     "deneme 8",
     "deneme 9",
     "deneme 12",
-    "deneme 13"
+    "deneme 13",
+    "deneme 14"
    ]
   },
   {
@@ -993,7 +1008,8 @@
     "deneme 5",
     "deneme 7",
     "deneme 8",
-    "deneme 10"
+    "deneme 10",
+    "deneme 14"
    ]
   },
   {
@@ -1071,7 +1087,8 @@
     "deneme 7",
     "deneme 8",
     "deneme 9",
-    "deneme 13"
+    "deneme 13",
+    "deneme 14"
    ]
   },
   {
@@ -1151,7 +1168,8 @@
     "deneme 10",
     "deneme 11",
     "deneme 12",
-    "deneme 13"
+    "deneme 13",
+    "deneme 14"
    ]
   },
   {
@@ -1199,7 +1217,8 @@
     "derleme",
     "deneme 1",
     "deneme 11",
-    "deneme 13"
+    "deneme 13",
+    "deneme 14"
    ]
   },
   {
@@ -1589,7 +1608,8 @@
    "why": "Bu, yem ve olta modelidir: ilk ürün ucuza satılır (yem), gelir düzenli olarak alınması gereken üründen (olta) gelir. Ucuz yazıcı ve pahalı kartuş tipik bir örnektir.",
    "ref": "Kitap s. 99, Kendimizi Sınayalım S9",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 14"
    ]
   },
   {
@@ -1685,7 +1705,8 @@
    "why": "Emsalsiz ürün, yüksek kalite, yüksek tedarikçi değiştirme maliyeti ve müşterinin rekabet gücünü artırmak, firmanın yerine başkasını koymayı zorlaştırır. Yerine başkası ne kadar zor konursa pazarlık gücü o kadar artar.",
    "ref": "Kitap s. 120, Kendimizi Sınayalım S5; LMS Bölüm 5 S3",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 14"
    ]
   },
   {
@@ -2710,7 +2731,8 @@
    "ref": "Kitap s. 312, Kendimizi Sınayalım S3; LMS Bölüm 13 S2",
    "sources": [
     "derleme",
-    "deneme 8"
+    "deneme 8",
+    "deneme 14"
    ]
   },
   {
@@ -2904,7 +2926,8 @@
    "sources": [
     "derleme",
     "deneme 3",
-    "deneme 4"
+    "deneme 4",
+    "deneme 14"
    ]
   },
   {
@@ -3003,7 +3026,8 @@
    "why": "Ortak girişimde taraflar bağımsız kalır, ancak ayrı bir yeni işletme kurup mülkiyetini, sorumluluklarını, risklerini ve kazancını paylaşır. Birleşme veya satın almada ise özerklik korunmaz.",
    "ref": "Kitap s. 355, Kendimizi Sınayalım S9",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 14"
    ]
   },
   {
@@ -4053,6 +4077,7 @@
    "why": "Etik, ahlaki problemleri ve yargıları inceleyen felsefe alanıdır. Ahlak ise toplumda yaşanan kurallar ve değerlerdir.",
    "ref": "Kitap s. 152, Kendimizi Sınayalım S2",
    "sources": [
+    "deneme 14",
     "kitap"
    ]
   },
@@ -4167,6 +4192,7 @@
    "why": "Networking tanışmayı, tanıştırmayı, tanınmayı ve güven odaklı bir çevre yönetmeyi kapsar.",
    "ref": "Kitap s. 216, Kendimizi Sınayalım S1",
    "sources": [
+    "deneme 14",
     "kitap"
    ]
   },

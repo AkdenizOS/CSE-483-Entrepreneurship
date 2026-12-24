@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/13 deneme
+**Kaç kez soruldu:** 2/14 deneme
 
 Girişimcilerin ilk heyecan aşamasından sonra vardıkları yerin adı hangisidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 1, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 İhtiyaç tiplerinden hangisi yenilikçi ürünler geliştirmek için en büyük fırsatı sunar?
 

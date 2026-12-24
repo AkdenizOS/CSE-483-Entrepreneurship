@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 5/13 deneme
+**Kaç kez soruldu:** 6/14 deneme
 
 A research group has developed a new nanomaterial that could be used in health, industrial engineering or agriculture, but it does not yet know which customer need to serve. What does the lecture describe as the key task for an entrepreneur starting from this point?
 
@@ -21,13 +21,13 @@ A research group has developed a new nanomaterial that could be used in health, 
 
 Ekibin teknolojisi vardır ama hangi müşteri ihtiyacına hizmet edeceği bilinmez. Bu bilgi laboratuvarda değil, dışarı çıkıp potansiyel müşterilerle konuşarak bulunur.
 
-Kaynak: Video 1. Görüldüğü yer: derleme, deneme 2, deneme 6, deneme 10, deneme 11, deneme 12.
+Kaynak: Video 1. Görüldüğü yer: derleme, deneme 2, deneme 6, deneme 10, deneme 11, deneme 12, deneme 14.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 4/13 deneme
+**Kaç kez soruldu:** 4/14 deneme
 
 Studies compare how expert entrepreneurs, who have started several businesses, evaluate ideas with how first-time founders do. Where novices look mainly for novelty, what do the experts pay more attention to?
 
@@ -50,7 +50,7 @@ Kaynak: Video 1. Görüldüğü yer: derleme, deneme 1, deneme 4, deneme 5, dene
 
 ## Soru 3
 
-**Kaç kez soruldu:** 4/13 deneme
+**Kaç kez soruldu:** 4/14 deneme
 
 The lecture calls the entrepreneur as a heroic individual a myth, and notes that an investor's typical first question is "tell me more about your team." Beyond complementary skills, what deeper match does a founding team need to find?
 

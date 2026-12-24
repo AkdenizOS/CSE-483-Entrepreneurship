@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 7/13 deneme
+**Kaç kez soruldu:** 8/14 deneme
 
 The lecture advises defining key performance indicators already in the proposition phase, before a prototype exists. Why do they matter at this point?
 
@@ -21,13 +21,13 @@ The lecture advises defining key performance indicators already in the propositi
 
 Erken belirlenen anahtar performans göstergeleri (KPI, Key Performance Indicators) bir başlangıç noktası sağlar. Zaman içinde izlenmeleri hangi adımların iyileştirileceğini gösterir ve yatırımcıya ilerleme kanıtı sunar.
 
-Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 8, deneme 9, deneme 12, deneme 13.
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 8, deneme 9, deneme 12, deneme 13, deneme 14.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 7/13 deneme
+**Kaç kez soruldu:** 7/14 deneme
 
 Banks provide most of the capital that businesses borrow, yet a young start-up often struggles to get a bank loan. What reason does the lecture give?
 
@@ -50,7 +50,30 @@ Kaynak: Video 11. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, den
 
 ## Soru 3
 
-**Kaç kez soruldu:** 6/13 deneme
+**Kaç kez soruldu:** 6/14 deneme
+
+A founder with only an early idea and no customers asks a venture capitalist for the first money to get started. Why is this unlikely to succeed, according to the lecture?
+
+- a) Venture capitalists only lend money and always charge fixed interest
+- b) Venture capitalists never take a share of ownership in a business
+- c) Venture capitalists back ideas only and avoid companies with revenue
+- d) They prefer firms with proven demand, an edge or a protectable idea
+- e) They are not permitted to invest in companies founded by students
+
+<details>
+<summary>Cevap</summary>
+
+**d) They prefer firms with proven demand, an edge or a protectable idea**
+
+Risk sermayedarları büyüme işaretleri arar: kanıtlanmış talep, rekabet üstünlüğü veya korunabilir bir fikir. Müşterisi olmayan erken bir fikir henüz bunları sunmaz.
+
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 3, deneme 5, deneme 7, deneme 8, deneme 10, deneme 14.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 6/14 deneme
 
 A student has a new technology idea but no customers or prototype yet. According to the lecture on funding, where does money at this idea stage typically come from, and what is it meant to achieve?
 
@@ -68,28 +91,5 @@ A student has a new technology idea but no customers or prototype yet. According
 Fikir aşamasında kredi ödeyecek veya yatırımcı çekecek bir şey henüz yoktur. Üniversite veya kamu hibeleri uygundur, çünkü ilkenin çalıştığını göstermeyi (proof of principle) finanse eder.
 
 Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1, deneme 4, deneme 6, csehavuz, deneme 9, deneme 11, deneme 12.
-
-</details>
-
-## Soru 4
-
-**Kaç kez soruldu:** 5/13 deneme
-
-A founder with only an early idea and no customers asks a venture capitalist for the first money to get started. Why is this unlikely to succeed, according to the lecture?
-
-- a) Venture capitalists only lend money and always charge fixed interest
-- b) Venture capitalists never take a share of ownership in a business
-- c) Venture capitalists back ideas only and avoid companies with revenue
-- d) They prefer firms with proven demand, an edge or a protectable idea
-- e) They are not permitted to invest in companies founded by students
-
-<details>
-<summary>Cevap</summary>
-
-**d) They prefer firms with proven demand, an edge or a protectable idea**
-
-Risk sermayedarları büyüme işaretleri arar: kanıtlanmış talep, rekabet üstünlüğü veya korunabilir bir fikir. Müşterisi olmayan erken bir fikir henüz bunları sunmaz.
-
-Kaynak: Video 11. Görüldüğü yer: derleme, deneme 3, deneme 5, deneme 7, deneme 8, deneme 10.
 
 </details>

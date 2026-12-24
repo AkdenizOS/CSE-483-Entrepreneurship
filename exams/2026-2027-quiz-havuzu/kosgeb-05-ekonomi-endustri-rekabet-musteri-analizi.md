@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Yüksek döviz kurları ile ilgili olarak hangi ifade yanlıştır?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 119, Kendimizi Sınayalım S2. Görüldüğü yer: deneme 1.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Sektörler arası farklar incelenirken hangileri daha önemlidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 120, Kendimizi Sınayalım S6; LMS Bölüm 5 S1. Görüldüğü
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/13 deneme
+**Kaç kez soruldu:** 1/14 deneme
 
 Hangi sektör döviz kurlarındaki artıştan nispeten olumlu etkilenebilir?
 
@@ -73,6 +73,29 @@ Kaynak: Kitap s. 121, Kendimizi Sınayalım S10; LMS Bölüm 5 S7. Görüldüğ�
 
 ## Soru 4
 
+**Kaç kez soruldu:** 1/14 deneme
+
+Hangisi müşteriler nezdinde pazarlık gücünü artırabilir?
+
+- a) Hepsi.
+- b) Emsali olmayan ürünler sunmak
+- c) Müşterilerin tedarikçi değiştirme maliyetlerini artırmak.
+- d) Müşterilerin rekabet gücünü artıracak ürün ve hizmetler sunmak.
+- e) Yüksek kaliteli ürünler sunmak.
+
+<details>
+<summary>Cevap</summary>
+
+**a) Hepsi.**
+
+Emsalsiz ürün, yüksek kalite, yüksek tedarikçi değiştirme maliyeti ve müşterinin rekabet gücünü artırmak, firmanın yerine başkasını koymayı zorlaştırır. Yerine başkası ne kadar zor konursa pazarlık gücü o kadar artar.
+
+Kaynak: Kitap s. 120, Kendimizi Sınayalım S5; LMS Bölüm 5 S3. Görüldüğü yer: derleme, deneme 14.
+
+</details>
+
+## Soru 5
+
 **Kaç kez soruldu:** henüz çıkmadı
 
 Rekabetle ilgili hangi ifade yanlıştır?
@@ -91,29 +114,6 @@ Rekabetle ilgili hangi ifade yanlıştır?
 Hiçbir davranış her zaman kazanmayı garanti etmez; "her zaman" ifadesi bu cümleyi yanlış yapar. Kalıcı başarı sürdürülebilir avantajlardan gelir.
 
 Kaynak: Kitap s. 120, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 5
-
-**Kaç kez soruldu:** henüz çıkmadı
-
-Hangisi müşteriler nezdinde pazarlık gücünü artırabilir?
-
-- a) Hepsi.
-- b) Emsali olmayan ürünler sunmak
-- c) Müşterilerin tedarikçi değiştirme maliyetlerini artırmak.
-- d) Müşterilerin rekabet gücünü artıracak ürün ve hizmetler sunmak.
-- e) Yüksek kaliteli ürünler sunmak.
-
-<details>
-<summary>Cevap</summary>
-
-**a) Hepsi.**
-
-Emsalsiz ürün, yüksek kalite, yüksek tedarikçi değiştirme maliyeti ve müşterinin rekabet gücünü artırmak, firmanın yerine başkasını koymayı zorlaştırır. Yerine başkası ne kadar zor konursa pazarlık gücü o kadar artar.
-
-Kaynak: Kitap s. 120, Kendimizi Sınayalım S5; LMS Bölüm 5 S3. Görüldüğü yer: derleme.
 
 </details>
 
