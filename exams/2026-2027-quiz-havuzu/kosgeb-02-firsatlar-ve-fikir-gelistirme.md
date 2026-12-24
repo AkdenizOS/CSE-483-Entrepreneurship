@@ -1,6 +1,6 @@
 # Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme
 
-6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md). Havuzun geneli: [README](README.md).
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -29,7 +29,7 @@ Kaynak: Kitap s. 59, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 6.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi müşterilerin “Yapılacak İşler Yönetimine” uygundur?
 
@@ -52,7 +52,7 @@ Kaynak: Kitap s. 59, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi teknolojinin gelişmesi ile ortaya çıkmış bir inovasyondur?
 
@@ -75,7 +75,7 @@ Kaynak: Kitap s. 60, Kendimizi Sınayalım S10; LMS Bölüm 2 S8. Görüldüğü
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi doğrudur?
 
@@ -98,7 +98,7 @@ Kaynak: Kitap s. 60, Kendimizi Sınayalım S9; LMS Bölüm 2 S5. Görüldüğü 
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi temel bir inovasyon kaynağı değildir?
 
@@ -121,7 +121,7 @@ Kaynak: Kitap s. 59, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi inovasyon çeşidi değildir?
 
@@ -139,5 +139,97 @@ Aşağıdakilerden hangisi inovasyon çeşidi değildir?
 İnovasyon bir şeyi yeni bir yolla yapmaktır: organizasyonda, iş modelinde, müşteri deneyiminde veya satış kanalında. Yalnızca fiyatı artırmak veya düşürmek yeni bir şey ortaya koymaz.
 
 Kaynak: Kitap s. 59, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 7
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Fırsat hangisiyle ilgilidir?
+
+- a) Uygun şartların oluşması
+- b) Fikir bulma
+- c) Problem bulma
+- d) Yetiştirecek tohum bulma
+- e) Tohum ekecek aletleri bulma
+
+<details>
+<summary>Cevap</summary>
+
+**a) Uygun şartların oluşması**
+
+Fırsat, pazar, ortam, zaman ve finans gibi koşulların uygun hale gelmesidir.
+
+Kaynak: Kitap s. 58, Kendimizi Sınayalım S1. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 8
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi yanlıştır?
+
+- a) Dünyada çözülmeyi bekleyen binlerce problem var.
+- b) Bulunacak her türlü icat bulundu
+- c) Fikir uygun ortamda büyür.
+- d) Problem çözmek girişimcinin önceliğidir.
+- e) Probleme çözüm üretmek girişimciliğin sadece ilk adımıdır.
+
+<details>
+<summary>Cevap</summary>
+
+**b) Bulunacak her türlü icat bulundu**
+
+Dünyada çözülmeyi bekleyen binlerce problem vardır, yani her icadın bulunduğu doğru değildir.
+
+Kaynak: Kitap s. 58, Kendimizi Sınayalım S2. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 9
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Müşteri keşfi sırasında aşağıdakilerden hangisi asla sorulmaz?
+
+- a) Köpeğinizle yaşamanın ne gibi sıkıntıları var?
+- b) Köpeğiniz olması nasıl bir duygu?
+- c) Köpeğiniz kötü kokuyorsa ne yapıyorsunuz?
+- d) Köpeğinizin kötü kokmaması için şampuan çıkardık, alır mıydınız?
+- e) Köpeğiniz tüy döküyor mu?
+
+<details>
+<summary>Cevap</summary>
+
+**d) Köpeğinizin kötü kokmaması için şampuan çıkardık, alır mıydınız?**
+
+Müşteri keşfinde amaç müşterinin sorununu anlamaktır. Bu soru ise ürünü doğrudan satmaya çalışır.
+
+Kaynak: Kitap s. 59, Kendimizi Sınayalım S3. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 10
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi girişimci için bir fırsat olabilir?
+
+- a) Güneş enerjisi cihaz maliyetlerinin düşmesi
+- b) İyi bir fikir bulmak
+- c) İyi bir ihtiyaç görmek
+- d) İyi bir ortak bulmak
+- e) İyi bir girişim adı bulmak
+
+<details>
+<summary>Cevap</summary>
+
+**a) Güneş enerjisi cihaz maliyetlerinin düşmesi**
+
+Fırsat, dış koşulların uygun hale gelmesidir; maliyetlerin düşmesi buna örnektir. Fikir, ortak veya isim bulmak fırsat değildir.
+
+Kaynak: Kitap s. 59, Kendimizi Sınayalım S8. Görüldüğü yer: kitap.
 
 </details>

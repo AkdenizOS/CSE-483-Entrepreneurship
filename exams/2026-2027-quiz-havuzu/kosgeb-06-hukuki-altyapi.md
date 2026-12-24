@@ -1,6 +1,6 @@
 # Bölüm 6: Hukuki Altyapı
 
-7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Havuzun geneli: [README](README.md).
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 137, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 11.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?
 
@@ -160,5 +160,74 @@ Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?
 Cevap anahtarına göre "sermayenin tamamının taahhüt edilmesi gerekir" anlamı, sermaye taahhüdünden çıkarılamaz. Taahhüt, belirli bir tutarı koyma sözüdür ve sorumluluk bu tutarla ilişkilendirilir.
 
 Kaynak: Kitap s. 138, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 8
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi girişimci değildir?
+
+- a) Esnaf
+- b) Sanatkar
+- c) Tacir
+- d) Tüccar
+- e) Memur
+
+<details>
+<summary>Cevap</summary>
+
+**e) Memur**
+
+Esnaf, sanatkâr, tacir ve tüccar kendi adına iş yapar. Memur ise kamu görevlisidir.
+
+Kaynak: Kitap s. 137, Kendimizi Sınayalım S1. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 9
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi sermaye olarak konulamaz?
+
+- a) Marka
+- b) Para
+- c) Kişisel itibar
+- d) Araba
+- e) El arabası
+
+<details>
+<summary>Cevap</summary>
+
+**c) Kişisel itibar**
+
+Sermaye olarak konulacak değer devredilebilir ve parayla ölçülebilir olmalıdır. Kişisel itibar böyle değildir; kanun ticari itibarı sayar.
+
+Kaynak: Kitap s. 137, Kendimizi Sınayalım S3. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 10
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Tüzel kişilik hangi anda kazanılır?
+
+- a) Şirket sözleşmesi imzalandığında
+- b) Sözleşmedeki imzaların noterde tasdik edildiği anda
+- c) Ticaret Müdürlüğüne tescil edildiği anda
+- d) Türkiye Ticaret Sicili Gazetesinde ilan edildiği anda
+- e) Hiçbiri
+
+<details>
+<summary>Cevap</summary>
+
+**c) Ticaret Müdürlüğüne tescil edildiği anda**
+
+Tüzel kişilik ticaret siciline tescille kazanılır. İmza, noter tasdiki veya ilan bu sonucu doğurmaz.
+
+Kaynak: Kitap s. 137, Kendimizi Sınayalım S6. Görüldüğü yer: kitap.
 
 </details>

@@ -1,6 +1,6 @@
 # Bölüm 14: Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim
 
-7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md). Havuzun geneli: [README](README.md).
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S10. Görüldüğü yer: deneme 10.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi biçimselleşmenin üstünlükleri arasında yer almaz?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S2; LMS Bölüm 14 S9. Görüldüğ�
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Karar alma sürecinde yeni fikirlere en fazla ihtiyaç duyulan aşama aşağıdakilerden hangisidir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S5; LMS Bölüm 14 S6. Görüldüğ�
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi işlevsel yapının üstünlükleri arasında yer alır?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi özendirici bir ücret sistemidir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 İşlevsel ve çok bölümlü yapıları bir arada uygulama olanağı sağlayan yapı aşağıdakilerden hangisidir?
 
@@ -160,5 +160,74 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 Matris yapı, işlevsel yapı ile bölümlü yapıyı birleştirir. Çalışan hem bir işlevsel birime bağlıdır hem de bir proje veya ürün yöneticisiyle çalışır.
 
 Kaynak: Kitap s. 334, Kendimizi Sınayalım S4; LMS Bölüm 14 S7. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 8
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi profesyonel yönetimin boyutları arasında yer alır?
+
+- a) Planlama ve yöneltme
+- b) Liderlik ve güdüleme
+- c) Müzakere ve bilgi yönetimi
+- d) Kaynak dağıtma ve sorun çözme
+- e) Biçimselleşme ve bölümlendirme
+
+<details>
+<summary>Cevap</summary>
+
+**e) Biçimselleşme ve bölümlendirme**
+
+Biçimselleşme ve bölümlendirme profesyonel yönetimin boyutlarındandır. Diğer şıklar genel yönetim işlevleridir.
+
+Kaynak: Kitap s. 334, Kendimizi Sınayalım S1. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 9
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi iş analizinin doğrudan sonuçlarıdır?
+
+- a) Çalışanların bulunması ve işe alım
+- b) İş tanımı ve iş şartnamesi
+- c) Eğitim ve geliştirme
+- d) Ücret yönetimi
+- e) Performans yönetimi
+
+<details>
+<summary>Cevap</summary>
+
+**b) İş tanımı ve iş şartnamesi**
+
+İş analizinden doğrudan iş tanımı ve iş şartnamesi çıkar. Diğer şıklar bu bilgilerin kullanıldığı uygulamalardır.
+
+Kaynak: Kitap s. 334, Kendimizi Sınayalım S6. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 10
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Girişimin içerisine derinlemesine yerleşik durumdaki girişime özgü güçlü yönlere ne ad verilmektedir?
+
+- a) Kaynaklar
+- b) Temel yetenekler
+- c) Beceriler
+- d) Değer zinciri
+- e) İş modeli
+
+<details>
+<summary>Cevap</summary>
+
+**b) Temel yetenekler**
+
+Girişime özgü ve derinlemesine yerleşmiş güçlü yönlere temel yetenek denir.
+
+Kaynak: Kitap s. 335, Kendimizi Sınayalım S9. Görüldüğü yer: kitap.
 
 </details>

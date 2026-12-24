@@ -1,6 +1,6 @@
 # Bölüm 15: Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri
 
-15 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/15-buyume-sureci-ve-stratejileri.md). Havuzun geneli: [README](README.md).
+17 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/15-buyume-sureci-ve-stratejileri.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -241,7 +241,7 @@ Kaynak: Kitap s. 354, Kendimizi Sınayalım S3; LMS Bölüm 15 S4. Görüldüğ�
 
 ## Soru 11
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 “İki veya daha fazla bağımsız işletmenin ortak stratejik amaçlar doğrultusunda oluşturduğu, her bir üyenin kimliklerini/ özerkliklerini koruduğu ancak her bir üyeye mülkiyet, operasyonel sorumluluklar ve finansal riskler ve ödüller veren bağımsız bir işletmenin kurulması” olarak tanımlanan işbirliği türü aşağıdakilerden hangisidir?
 
@@ -264,7 +264,7 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 ## Soru 12
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Yeni ve küçük işletmelerin büyümesinde etkili olan girişimcilik yönelimini oluşturan unsurlar hangileridir?
 
@@ -287,7 +287,7 @@ Kaynak: Kitap s. 354, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 ## Soru 13
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Porter'a göre bir sektörde beş unsur, firmalar tarafından dikkate alınmalı ve analiz edilmelidir; aşağıdakilerden hangisi bunlardan biri değildir?
 
@@ -310,7 +310,7 @@ Kaynak: Kitap metni s. 342; LMS Bölüm 15 S9. Görüldüğü yer: derleme.
 
 ## Soru 14
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Farklılaştırma stratejisinin temel amacı aşağıdakilerden hangisidir?
 
@@ -333,7 +333,7 @@ Kaynak: Kitap metni s. 343. Görüldüğü yer: derleme.
 
 ## Soru 15
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde yaşadığı kriz aşamalarından biri değildir?
 
@@ -351,5 +351,51 @@ Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde ya
 Greiner'in büyüme modelinde işletme sırasıyla liderlik, otonomi, kontrol ve bürokrasi krizlerinden geçer. İnovasyon krizi bunlardan biri değildir.
 
 Kaynak: Kitap s. 354, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 16
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi yeni işletme kurucusunun faaliyette bulunduğu sektör hakkında dikkat etmesi gereken öncelikli unsurlardan biri değildir?
+
+- a) İkame malların varlığı
+- b) Müşterilerin pazarlık gücü
+- c) Tedarikçilerin pazarlık gücü
+- d) Pazara giriş kolaylığı
+- e) Firmanın hammaddeye yakınlığı
+
+<details>
+<summary>Cevap</summary>
+
+**e) Firmanın hammaddeye yakınlığı**
+
+Diğer şıklar sektördeki rekabeti belirleyen unsurlardır (Porter'ın 5 gücü). Hammaddeye yakınlık bunlardan biri değildir.
+
+Kaynak: Kitap s. 354, Kendimizi Sınayalım S1. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 17
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+“Bu aşamada üst düzey yöneticiler işletmenin faaliyetleri ve süreçleri üzerinde sahip oldukları gücü ve kontrolü kaybettiklerini düşünebilirler. Dolayısıyla merkezci bir yaklaşımla yönetme eğiliminde olabilirler. Böyle bir eğilim bu kadar büyümüş bir işletme için hayati sonuçlar doğurabilir.” Bu hangi büyüme krizinin belirtileridir?
+
+- a) Otonomi krizi
+- b) Liderlik krizi
+- c) Kontrol krizi
+- d) Yönetim Krizi
+- e) Bürokrasi krizi
+
+<details>
+<summary>Cevap</summary>
+
+**c) Kontrol krizi**
+
+Yöneticilerin gücü kaybettiklerini düşünüp yeniden merkezileşmeye yönelmesi kontrol krizinin belirtisidir.
+
+Kaynak: Kitap s. 354, Kendimizi Sınayalım S5. Görüldüğü yer: kitap.
 
 </details>

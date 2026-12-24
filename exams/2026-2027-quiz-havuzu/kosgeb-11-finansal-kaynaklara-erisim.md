@@ -1,6 +1,6 @@
 # Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim
 
-12 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/11-finansal-kaynaklara-erisim.md). Havuzun geneli: [README](README.md).
+15 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/11-finansal-kaynaklara-erisim.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -165,7 +165,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S5. Görüldüğü yer: deneme 9.
 
 ## Soru 8
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Kısa vadeli krediler daha çok hangi amaçla kullanılmalıdır?
 
@@ -188,7 +188,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 ## Soru 9
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi özsermaye ile finansman çeşitlerindendir?
 
@@ -211,7 +211,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 ## Soru 10
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 İlgili şirketin, girişimcinin ihtiyaç duyduğu bir makine, techizat veya gayrimenkulü satın alıp kullanımını dönemlik kira ödemeleri karşılığında girişimciye vermesi ve sözleşme dönemi sonunda mülkiyetin sembolik bir bedelle veya bedelsiz olarak girişimciye devredilmesi işlemini ifade eden finansman türü aşağıdakilerden hangisidir?
 
@@ -234,7 +234,7 @@ Kaynak: Kitap metni s. 262. Görüldüğü yer: derleme.
 
 ## Soru 11
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Nakit girişi düzenli olan işletmeler, ne tür banka kredisi kullanmalıdır?
 
@@ -257,7 +257,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 ## Soru 12
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 
@@ -275,5 +275,74 @@ Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 Risk (girişim) sermayesi ağırlıklı olarak büyümeyi finanse eder: talebi kanıtlanmış ve ölçeklenmek için paraya ihtiyaç duyan firmaları. Çekirdek ve kuruluş sermayesi genellikle daha önce kuruculardan, aileden, hibelerden veya iş meleklerinden gelir; halka arz ise çoğunlukla bir çıkış yoludur.
 
 Kaynak: Kitap s. 270, Kendimizi Sınayalım S10; LMS Bölüm 11 S1. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 13
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Ticari borçlar, ne tür bir finansman kaynağıdır?
+
+- a) Kredi
+- b) Özsermaye
+- c) Spontan
+- d) Genel
+- e) Sabit
+
+<details>
+<summary>Cevap</summary>
+
+**c) Spontan**
+
+Ticari borç, vadeli alımla birlikte kendiliğinden oluştuğu için spontan finansman kaynağıdır.
+
+Kaynak: Kitap s. 269, Kendimizi Sınayalım S3. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 14
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Faktoring şirketinin sadece tahsilat hizmeti sunduğu faktoring türü aşağıdakilerden hangisidir?
+
+- a) Vade faktoringi
+- b) Tam hizmet faktoringi
+- c) Fatura ıskontosu
+- d) Genel faktoring
+- e) Özel faktoring
+
+<details>
+<summary>Cevap</summary>
+
+**a) Vade faktoringi**
+
+Vade faktoringinde ön ödeme yoktur, yalnızca tahsilat hizmeti verilir. Fatura ıskontosu yalnızca finansman sağlar, tam hizmet faktoringi ikisini de kapsar.
+
+Kaynak: Kitap s. 270, Kendimizi Sınayalım S7. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 15
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Hangi şirket türü borçlanma aracı ihraç ederek fon sağlamaya imkân verir?
+
+- a) Limited
+- b) Anonim
+- c) Kollektif
+- d) Sermayesi paylara bölünmüş komandit şirket
+- e) Adi şirket
+
+<details>
+<summary>Cevap</summary>
+
+**b) Anonim**
+
+Kitaba göre borçlanma aracı ihraç ederek fon sağlamak anonim şirketlere özgüdür.
+
+Kaynak: Kitap s. 270, Kendimizi Sınayalım S9. Görüldüğü yer: kitap.
 
 </details>

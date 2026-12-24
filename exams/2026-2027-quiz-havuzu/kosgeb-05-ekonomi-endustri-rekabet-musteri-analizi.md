@@ -1,6 +1,6 @@
 # Bölüm 5: Ekonomi, Endüstri, Rekabet ve Müşteri Analizi
 
-7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/05-ekonomi-endustri-rekabet-musteri-analizi.md). Havuzun geneli: [README](README.md).
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/05-ekonomi-endustri-rekabet-musteri-analizi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 120, Kendimizi Sınayalım S6; LMS Bölüm 5 S1. Görüldüğü
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Hangi sektör döviz kurlarındaki artıştan nispeten olumlu etkilenebilir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 121, Kendimizi Sınayalım S10; LMS Bölüm 5 S7. Görüldüğ�
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Rekabetle ilgili hangi ifade yanlıştır?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 120, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Hangisi müşteriler nezdinde pazarlık gücünü artırabilir?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 120, Kendimizi Sınayalım S5; LMS Bölüm 5 S3. Görüldüğü
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Hangisi müşteriyi anlama yönünde en önemli beş temel sorudan biri değildir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 121, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Endüstri analizinde hangisi beş önemli analiz unsurundan biri değildir?
 
@@ -160,5 +160,74 @@ Endüstri analizinde hangisi beş önemli analiz unsurundan biri değildir?
 Endüstri analizi firmanın çevresindeki aktörlere bakar: tedarikçiler, rakipler, müşteriler ve dağıtım kanalı elemanları gibi. Çalışanlar firmanın kendi içindedir, yani iç analizin konusudur.
 
 Kaynak: Kitap s. 120, Kendimizi Sınayalım S4; LMS Bölüm 5 S6. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 8
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Ekonomik koşulların iş girişimlerinin başarısı üzerindeki etkisi aşağıdaki hangi süreçlerle ilgilidir?
+
+- a) Hammadde maliyetleri
+- b) Talep miktarı
+- c) Müşterilerde fiyat duyarlılığı
+- d) Kredi ve benzer kaynaklara ulaşımda kısıtlar
+- e) Hepsi
+
+<details>
+<summary>Cevap</summary>
+
+**e) Hepsi**
+
+Ekonomik koşullar hem maliyetleri hem talebi ve fiyat duyarlılığını hem de krediye erişimi etkiler.
+
+Kaynak: Kitap s. 119, Kendimizi Sınayalım S1. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 9
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Girişimciler için en az güvenilir veri kaynağı hangisi olacaktır?
+
+- a) Özgün pazar araştırmaları.
+- b) Bankaların sektör raporları.
+- c) Sektör aktörleriyle yapılan görüşmeler.
+- d) Diğer firmaların yaptırdıkları pazar araştırmaları.
+- e) Müşterilerle yapılan görüşmeler.
+
+<details>
+<summary>Cevap</summary>
+
+**d) Diğer firmaların yaptırdıkları pazar araştırmaları.**
+
+Başka firmaların araştırmaları kendi pazarları ve amaçları için yapılmıştır. Girişimin özgün pazarını en az yansıtan kaynak budur.
+
+Kaynak: Kitap s. 120, Kendimizi Sınayalım S7. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 10
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Hangisi güvenilir talep tahmini için yanlış bir yaklaşımdır?
+
+- a) Toplam müşteri sayısı tespit edilmelidir.
+- b) Geçmiş talep verileri hiçbir şekilde dikkate alınmamalıdır.
+- c) Benzer ürünlerin talepleri dikkate alınabilir.
+- d) İstatistiksel tahmin yöntemlerine başvurulabilir.
+- e) Sektör uzmanlarının görüşlerine başvurulabilir.
+
+<details>
+<summary>Cevap</summary>
+
+**b) Geçmiş talep verileri hiçbir şekilde dikkate alınmamalıdır.**
+
+Geçmiş talep verileri tahminde kullanılır; tamamen yok saymak yanlıştır.
+
+Kaynak: Kitap s. 120, Kendimizi Sınayalım S8. Görüldüğü yer: kitap.
 
 </details>

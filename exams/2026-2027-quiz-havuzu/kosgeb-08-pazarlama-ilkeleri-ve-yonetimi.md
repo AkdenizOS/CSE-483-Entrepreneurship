@@ -1,6 +1,6 @@
 # Bölüm 8: Pazarlama İlkeleri ve Yönetimi
 
-7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Havuzun geneli: [README](README.md).
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 186, Kendimizi Sınayalım S8. Görüldüğü yer: deneme 11.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 İşletmenin sadece pazarın bir bölümüne yönelerek orada üstünlüğü ele geçirmeye yönelmesi hangi hedef pazar stratejisini ifade etmektedir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 186, Kendimizi Sınayalım S7; LMS Bölüm 8 S10. Görüldüğ�
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildir?
 
@@ -160,5 +160,74 @@ Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildi
 Satış geliştirme daha çok ve daha hızlı satmayı amaçlar, yani stokları arttırmaz, eritir. Diğer seçenekler satış geliştirmenin gerçek avantajlarıdır.
 
 Kaynak: Kitap s. 186, Kendimizi Sınayalım S10. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 8
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Bir ürünü kullanan veya tüketen kişi ……, satın alma kararını veren kişi ……., satın alma gücü ile desteklediği isteği ise …… olarak ifade edilir. Boşluklara sırasıyla hangi kavramlar gelmelidir?
+
+- a) Tüketici - Girişimci - İhtiyaç
+- b) Tüketici - Müşteri - Talep
+- c) Müşteri - Tüketici - Talep
+- d) Tüketici – Girişimci - Tatmin
+- e) Müşteri – Tüketici - İhtiyaç
+
+<details>
+<summary>Cevap</summary>
+
+**b) Tüketici - Müşteri - Talep**
+
+Tüketici ürünü kullanır, müşteri satın alma kararını verir, talep ise satın alma gücüyle desteklenen istektir.
+
+Kaynak: Kitap s. 185, Kendimizi Sınayalım S1. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 9
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi işletmeyi etkileyen dış çevre faktörlerinden biri değildir?
+
+- a) Ürün faktörü
+- b) Ekonomik faktörler
+- c) Teknolojik faktörler
+- d) Sosyal faktörler
+- e) Politik faktörler
+
+<details>
+<summary>Cevap</summary>
+
+**a) Ürün faktörü**
+
+Dış çevre politik, ekonomik, sosyal ve teknolojik faktörlerden oluşur (PEST). Ürün işletmenin kendi kararıdır.
+
+Kaynak: Kitap s. 185, Kendimizi Sınayalım S3. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 10
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Tüketicilerin sosyal sınıf, yaşam tarzı veya kişilik yapılarına göre gruplandırıldığı pazar bölümlendirmesi aşağıdakilerden hangisidir?
+
+- a) Davranışsal bölümlendirme
+- b) Durumsal bölümlendirme
+- c) Demografik bölümlendirme
+- d) Psikografik bölümlendirme
+- e) Coğrafik bölümlendirme
+
+<details>
+<summary>Cevap</summary>
+
+**d) Psikografik bölümlendirme**
+
+Sosyal sınıf, yaşam tarzı ve kişilik psikografik bölümlendirmenin değişkenleridir.
+
+Kaynak: Kitap s. 186, Kendimizi Sınayalım S6. Görüldüğü yer: kitap.
 
 </details>

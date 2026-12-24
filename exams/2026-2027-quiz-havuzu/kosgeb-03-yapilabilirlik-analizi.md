@@ -1,6 +1,6 @@
 # Bölüm 3: Yapılabilirlik Analizi
 
-6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/03-yapilabilirlik-analizi.md). Havuzun geneli: [README](README.md).
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/03-yapilabilirlik-analizi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -50,7 +50,30 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S9. Görüldüğü yer: derleme, dene
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** quizde çıktı, sayısı belli değil
+
+Hangisi yapılabilirlik analizinin bileşenlerinden değildir?
+
+- a) Pazardaki talebi tespit etmek
+- b) Ekip üyelerinin hobilerine zaman ayırması
+- c) Yatırımın geri dönüşünü hesaplamak
+- d) Kurucu takımın geçmişi
+- e) Pazardaki ihtiyaçları tespit etmek
+
+<details>
+<summary>Cevap</summary>
+
+**b) Ekip üyelerinin hobilerine zaman ayırması**
+
+Yapılabilirlik analizi pazarın ihtiyaç ve talebine, kurucu ekibin geçmişine ve yatırımın geri dönüşüne bakar. Ekip üyelerinin hobileri bunun parçası değildir.
+
+Kaynak: Kitap s. 81, Kendimizi Sınayalım S2. Görüldüğü yer: derleme, csehavuz.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** henüz çıkmadı
 
 Hangisi vizyoner kişilerin en belirgin ortak özelliğidir?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 81, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Hangisi iş fikrinin finansal olarak değerlendirilmesi ile ilgili söylenemez?
 
@@ -96,32 +119,9 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
-
-**Kaç kez soruldu:** 0/12 deneme
-
-Hangisi yapılabilirlik analizinin bileşenlerinden değildir?
-
-- a) Pazardaki talebi tespit etmek
-- b) Ekip üyelerinin hobilerine zaman ayırması
-- c) Yatırımın geri dönüşünü hesaplamak
-- d) Kurucu takımın geçmişi
-- e) Pazardaki ihtiyaçları tespit etmek
-
-<details>
-<summary>Cevap</summary>
-
-**b) Ekip üyelerinin hobilerine zaman ayırması**
-
-Yapılabilirlik analizi pazarın ihtiyaç ve talebine, kurucu ekibin geçmişine ve yatırımın geri dönüşüne bakar. Ekip üyelerinin hobileri bunun parçası değildir.
-
-Kaynak: Kitap s. 81, Kendimizi Sınayalım S2. Görüldüğü yer: derleme, csehavuz.
-
-</details>
-
 ## Soru 6
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi iş fikrinin başarısız olmasının sebeplerinden biri değildir?
 
@@ -139,5 +139,97 @@ Aşağıdakilerden hangisi iş fikrinin başarısız olmasının sebeplerinden b
 Tüm kaynaklar hazır olmadan harekete geçmek girişimciliğin doğal parçasıdır. Yanlış ekip, zayıf iş modeli, fazla sermaye yatırmak ve çok geniş hedef kitle ise başarısızlık nedenleridir.
 
 Kaynak: Kitap s. 81, Kendimizi Sınayalım S1; LMS Bölüm 3 S10. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 7
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+"Müşteriler, bir ürünü satın almazlar, ancak o ürünün sağladığı faydayı satın alırlar." Değer yaratmanın ve pazarlama bakışının temelini oluşturan bu görüşün eksikliğine ne isim verilir?
+
+- a) Ürün geliştirme
+- b) Pazarlama körlüğü
+- c) Ürün körlüğü
+- d) Müşteri değeri
+- e) Üretim körlüğü
+
+<details>
+<summary>Cevap</summary>
+
+**b) Pazarlama körlüğü**
+
+Müşterinin aradığı faydayı değil yalnızca ürünü görmeye pazarlama körlüğü (pazarlama miyopluğu) denir.
+
+Kaynak: Kitap s. 82, Kendimizi Sınayalım S4. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 8
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Henüz hayata geçmemiş bir iş fikri için pazar tiplerinden hangisinin ilk olarak hedeflenmesi gerekir?
+
+- a) Toplam mevcut pazar
+- b) Erişilebilir mevcut pazar
+- c) İlk hedef pazar
+- d) Yeni pazar
+- e) Yeniden incelenmiş pazar
+
+<details>
+<summary>Cevap</summary>
+
+**c) İlk hedef pazar**
+
+Yeni bir iş fikrinde önce ulaşılacak ilk müşteri grubu, yani ilk hedef pazar seçilir.
+
+Kaynak: Kitap s. 82, Kendimizi Sınayalım S7. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 9
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Çoğunluk müşterileri ilk müşterilerden ayıran en önemli fark hangisidir?
+
+- a) Sürüyü takip etmeleri
+- b) Yenilikçi olmaları
+- c) Sürünün önünde gitmeleri
+- d) Sadece gerekli olduğunda hareket etmeleri
+- e) Kuşkucu olmaları
+
+<details>
+<summary>Cevap</summary>
+
+**a) Sürüyü takip etmeleri**
+
+Çoğunluk müşteriler başkalarının kullandığını görmek ve referans almak ister, yani sürüyü takip eder.
+
+Kaynak: Kitap s. 82, Kendimizi Sınayalım S8. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 10
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Gelecek trendlerinin zamana göre talebi nasıl değişir?
+
+- a) Bir anda talep artar sonra birden düşer
+- b) Talep hızlı artar, yavaş düşer
+- c) Talep önce hiç yoktur, sonra biraz olur ve orada kalır
+- d) Talep yavaş yavaş ve zamana yayılarak artar
+- e) Talep yavaş artar, hızlı düşer
+
+<details>
+<summary>Cevap</summary>
+
+**d) Talep yavaş yavaş ve zamana yayılarak artar**
+
+Trendlerde talep zamana yayılarak artar. Birden yükselip düşen talep hevestir.
+
+Kaynak: Kitap s. 83, Kendimizi Sınayalım S10. Görüldüğü yer: kitap.
 
 </details>

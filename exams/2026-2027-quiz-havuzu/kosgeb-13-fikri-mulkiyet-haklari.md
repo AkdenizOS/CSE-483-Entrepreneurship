@@ -1,6 +1,6 @@
 # Bölüm 13: Fikri Mülkiyet Hakları
 
-9 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/13-fikri-mulkiyet-haklari.md). Havuzun geneli: [README](README.md).
+10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/13-fikri-mulkiyet-haklari.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S3; LMS Bölüm 13 S2. Görüldüğ�
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıda bazı geleneksel ürün adları ve bunlara ilişkin Coğrafi İşaret tescil başvurusunda bulunan gerçek/tüzel kişiler verilmiştir. Buna göre hangi geleneksel ürün için başvuru, yetkili olmayan gerçek/tüzel kişi tarafından yapılmıştır?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S6; LMS Bölüm 13 S9. Görüldüğ�
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Telif Hakları’na ilişkin olarak aşağıdaki ifadelerden hangisi yanlıştır?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Türkiye’de Sınai Hakların (Patent, Faydalı Model, Marka, Tasarım, Coğrafi İşaret, Entegre Devre Topoğrafyası) ulusal tescili konusunda yetkili kuruluş aşağıdakilerden hangisidir?
 
@@ -165,7 +165,7 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 ## Soru 8
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Bir buluşun kime ait olduğunu gösteren ve buluş sahibine çeşitli haklar sağlayarak buluşa iktisadi bir değer katan belge aşağıdakilerden hangisidir?
 
@@ -188,7 +188,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 ## Soru 9
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Tescilli tasarımların koruma süresine ilişkin olarak aşağıdaki ifadelerden hangisi doğrudur?
 
@@ -206,5 +206,28 @@ Tescilli tasarımların koruma süresine ilişkin olarak aşağıdaki ifadelerde
 Türkiye'de tescilli tasarım, başvuru tarihinden itibaren 5 yıl korunur ve beşer yıllık yenilemelerle toplam 25 yıla kadar uzatılabilir. 10 yılda bir yenilenen marka ile karıştırmayın.
 
 Kaynak: Kitap s. 313, Kendimizi Sınayalım S10; LMS Bölüm 13 S8. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 10
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+“Tasarım tescili ile bir ürünün veya nesnenin görünüm özellikleri koruma altına alınmaktadır”. Buna göre aşağıdaki konularda yapılan başvuruların hangisi için Tasarım tescili söz konusu olabilir?
+
+- a) Ayırt edici niteliğe sahip tasarımlar.
+- b) Ürünün teknik özelliklerinin gerektirdiği tasarımlar.
+- c) Rekabet avantajı sağlayan tasarımlar.
+- d) Daha önce koruması (tescili) alınmamış tasarımlar.
+- e) Ürünün fonksiyonel özelliklerine ilişkin tasarımlar.
+
+<details>
+<summary>Cevap</summary>
+
+**a) Ayırt edici niteliğe sahip tasarımlar.**
+
+Ayırt edici nitelik tasarım tescilinin kriterlerindendir. Teknik veya fonksiyonel özelliğin zorunlu kıldığı tasarımlar tescil edilmez.
+
+Kaynak: Kitap s. 312, Kendimizi Sınayalım S4. Görüldüğü yer: kitap.
 
 </details>

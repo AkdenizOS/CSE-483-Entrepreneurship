@@ -1,6 +1,6 @@
 # Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi
 
-11 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Havuzun geneli: [README](README.md).
+14 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
@@ -166,7 +166,7 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S7; LMS Bölüm 10 S9. Görüldüğ�
 
 ## Soru 8
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** quizde çıktı, sayısı belli değil
 
 Ⅰ. bilanço  
 Ⅱ. gelir tablosu  
@@ -194,7 +194,7 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S4; LMS Bölüm 10 S7. Görüldüğ�
 
 ## Soru 9
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** quizde çıktı, sayısı belli değil
 
 Bilanço eşitliğinde kaynaklara karşılık gelen kalemler toplamı aşağıdakilerden hangisidir?
 
@@ -217,7 +217,7 @@ Kaynak: Kitap metni s. 234. Görüldüğü yer: derleme, csehavuz.
 
 ## Soru 10
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.  
 Dgn işletmesinin ekonomik sipariş miktarı için toplam stok maliyeti aşağıdakilerden hangisidir?
@@ -241,7 +241,7 @@ Kaynak: Kitap metni s. 228; LMS Bölüm 10 S2. Görüldüğü yer: derleme.
 
 ## Soru 11
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Bütçelerin oluşturulmasında başlangıç noktası aşağıdakilerden hangisidir?
 
@@ -259,5 +259,74 @@ Bütçelerin oluşturulmasında başlangıç noktası aşağıdakilerden hangisi
 Bütçeleme satış bütçesiyle başlar, çünkü ne kadar üretileceğini veya satın alınacağını beklenen satışlar belirler. Satışların maliyeti, gider ve nakit bütçeleri bunun üzerine kurulur.
 
 Kaynak: Kitap s. 237, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
+
+</details>
+
+## Soru 12
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi işletmelerin günlük işletme faaliyetlerini yürütebilmeleri için gerekli olan nakit ve nakit benzeri varlıklar ile bir yıl içerisinde nakde dönüştürülebilecek varlıkların tümünü ifade etmektedir?
+
+- a) Sabit Sermaye
+- b) Değişken Sermaye
+- c) İşletme Sermayesi
+- d) Yarı Değişken Sermaye
+- e) Yarı Sabit Sermaye
+
+<details>
+<summary>Cevap</summary>
+
+**c) İşletme Sermayesi**
+
+Günlük faaliyetler için gereken nakit ile bir yıl içinde nakde dönecek varlıkların tümü işletme sermayesidir.
+
+Kaynak: Kitap s. 236, Kendimizi Sınayalım S2. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 13
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Muhasebenin temel eşitliği aşağıdakilerden hangisidir?
+
+- a) Dönen Varlıklar = Borçlar
+- b) Duran Varlıklar+Borçlar = Özkaynaklar
+- c) Dönen Varlıklar + Duran Varlıklar = Özkaynaklar
+- d) Dönen Varlıklar + Duran Varlıklar = Kısa ve Uzun Vadeli Yabancı Kaynaklar + Özkaynaklar
+- e) Dönen Varlıklar + Duran Varlıklar =Kısa ve Uzun Vadeli Yabancı Kaynaklar
+
+<details>
+<summary>Cevap</summary>
+
+**d) Dönen Varlıklar + Duran Varlıklar = Kısa ve Uzun Vadeli Yabancı Kaynaklar + Özkaynaklar**
+
+Bilançoda aktif pasife eşittir: varlıkların toplamı, yabancı kaynaklar ile özkaynakların toplamını verir.
+
+Kaynak: Kitap s. 236, Kendimizi Sınayalım S3. Görüldüğü yer: kitap.
+
+</details>
+
+## Soru 14
+
+**Kaç kez soruldu:** henüz çıkmadı
+
+Aşağıdakilerden hangisi birbirini izleyen iki dönem arasındaki nakit ve nakit benzerlerinin tutarlarındaki değişimi açıklamayı amaçlayan bir finansal tablodur?
+
+- a) Bilanço
+- b) Gelir Tablosu
+- c) Nakit Akış Tablosu
+- d) Özkaynak Değişim Tablosu
+- e) Dipnotlar
+
+<details>
+<summary>Cevap</summary>
+
+**c) Nakit Akış Tablosu**
+
+İki dönem arasındaki nakit ve nakit benzeri değişimini nakit akış tablosu açıklar.
+
+Kaynak: Kitap s. 237, Kendimizi Sınayalım S6. Görüldüğü yer: kitap.
 
 </details>

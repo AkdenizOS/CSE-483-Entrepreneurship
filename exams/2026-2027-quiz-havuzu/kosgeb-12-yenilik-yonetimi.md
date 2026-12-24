@@ -142,7 +142,7 @@ Kaynak: Kitap s. 294, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 12.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 I. Yenilik; sürdürülebilir ekonomik büyüme için bir itici güçtür.  
 II. Yenilik, rekabet gücünün temel dinamiğidir.  
@@ -169,7 +169,7 @@ Kaynak: Kitap s. 294, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 ## Soru 8
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi başarılı bir yeniliğin özelliklerinde biri olarak ifade edilemez?
 
@@ -192,7 +192,7 @@ Kaynak: Kitap s. 295, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 ## Soru 9
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 “Yeniliğin ortaya çıkması için işletmenin tüm birimlerinin birlikte ve uyumlu bir şekilde çalışması gerekir.” cümlesi ile yeniliğin aşağıdaki özelliklerinden hangisine vurgu yapılmaktadır?
 
@@ -215,7 +215,7 @@ Kaynak: Kitap s. 294, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 ## Soru 10
 
-**Kaç kez soruldu:** 0/12 deneme
+**Kaç kez soruldu:** henüz çıkmadı
 
 Aşağıdakilerden hangisi yenilikçi bir örgüt kültürü inşa etmek için yapılması gerekenlerden biri değildir?
 

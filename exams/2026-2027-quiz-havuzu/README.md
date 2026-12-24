@@ -1,7 +1,11 @@
 # Quiz soru havuzu (2026-2027)
 
-CSE 483 Moodle quizlerinden sınıfça toplanan **164 benzersiz soru**. Hoca quiz sorularını havuzdan seçiyor,
-final için aynı havuzdan soru gelebilir. Soruların paylaşılmasına hoca izin verdi.
+CSE 483 finaline hazırlık için **215 benzersiz soru**, iki grupta:
+
+- **Quiz havuzu (111 soru):** Moodle quizlerinde çıktığı bilinen sorular. Hoca soruları bu havuzdan seçiyor, finalde de gelebilirler.
+- **Henüz çıkmamış KOSGEB soruları (104 soru):** çoğu kitabın "Kendimizi Sınayalım" testlerinden. Quizlerdeki KOSGEB sorularının çoğu da o testlerden geldi.
+
+Bir soru yeni bir denemede çıkınca kendiliğinden ilk gruba geçer. Soruların paylaşılmasına hoca izin verdi.
 
 **[Quiz olarak çöz](https://akdenizos.org/lab/cse-483/quiz-havuzu.html)** (lab sayfası soruları bu klasördeki `sorular.json` dosyasından okur).
 
@@ -10,48 +14,48 @@ El Kitabı* (Türkçe). Her video ve bölüm ayrı dosyada. Cevaplar kapalı dur
 
 **Şık harfini değil, şıkkın metnini öğren.** KOSGEB şıklarının sırası denemeden denemeye değişiyor. Video sorularında şimdiye kadar hep aynıydı, ama buna güvenme.
 
-Tablolarda D1, D2… o denemede konudan kaç soru çıktığını gösterir.
+Tablolarda "Çıkan" ve "Çıkmayan" yukarıdaki iki gruptur; D1, D2… o denemede konudan kaç soru çıktığını gösterir.
 
 ## Video soruları (İngilizce)
 
-| Konu | Havuzda | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | D9 | D10 | D11 | D12 |
-|------|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Video 1: Tech heroes](video-01-tech-heroes.md) | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Video 2: How entrepreneurs started](video-02-how-entrepreneurs-started.md) | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Video 3: Entrepreneurial opportunities](video-03-entrepreneurial-opportunities.md) | 4 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| [Video 4: Getting the idea](video-04-getting-the-idea.md) | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Video 5: Solution development](video-05-solution-development.md) | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Video 6: Customer discovery and validation](video-06-customer-discovery-and-validation.md) | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Video 7: Minimum viable product](video-07-minimum-viable-product.md) | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Video 8: Customer involvement](video-08-customer-involvement.md) | 4 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 |
-| [Video 9: The business model](video-09-business-model.md) | 4 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| [Video 10: Business models in practice](video-10-business-model-in-practice.md) | 2 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Video 11: Acquiring funding](video-11-funding.md) | 4 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 |
-| [Video 12: Funding in practice](video-12-funding-in-practice.md) | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Video 15: Finalize the ideas in a business plan](video-15-wrapping-up.md) | 4 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| **Toplam** | **39** | **18** | **18** | **18** | **18** | **18** | **15** | **18** | **18** | **18** | **18** | **18** | **18** |
+| Konu | Çıkan | Çıkmayan | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | D9 | D10 | D11 | D12 |
+|------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| [Video 1: Tech heroes](video-01-tech-heroes.md) | 3 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Video 2: How entrepreneurs started](video-02-how-entrepreneurs-started.md) | 3 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Video 3: Entrepreneurial opportunities](video-03-entrepreneurial-opportunities.md) | 4 | 0 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+| [Video 4: Getting the idea](video-04-getting-the-idea.md) | 2 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Video 5: Solution development](video-05-solution-development.md) | 3 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Video 6: Customer discovery and validation](video-06-customer-discovery-and-validation.md) | 2 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Video 7: Minimum viable product](video-07-minimum-viable-product.md) | 2 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Video 8: Customer involvement](video-08-customer-involvement.md) | 4 | 0 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 |
+| [Video 9: The business model](video-09-business-model.md) | 4 | 0 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+| [Video 10: Business models in practice](video-10-business-model-in-practice.md) | 2 | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Video 11: Acquiring funding](video-11-funding.md) | 4 | 0 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 |
+| [Video 12: Funding in practice](video-12-funding-in-practice.md) | 2 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Video 15: Finalize the ideas in a business plan](video-15-wrapping-up.md) | 4 | 0 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+| **Toplam** | **39** | **0** | **18** | **18** | **18** | **18** | **18** | **15** | **18** | **18** | **18** | **18** | **18** | **18** |
 
 ## KOSGEB soruları (Türkçe)
 
-| Konu | Havuzda | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | D9 | D10 | D11 | D12 |
-|------|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Bölüm 1: Girişimcilikte Temel Kavramlar](kosgeb-01-girisimcilikte-temel-kavramlar.md) | 7 | 0 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 1 | 0 |
-| [Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme](kosgeb-02-firsatlar-ve-fikir-gelistirme.md) | 6 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Bölüm 3: Yapılabilirlik Analizi](kosgeb-03-yapilabilirlik-analizi.md) | 6 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
-| [Bölüm 4: İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları](kosgeb-04-is-modelleri-musteriler-deger-onerileri.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [Bölüm 5: Ekonomi, Endüstri, Rekabet ve Müşteri Analizi](kosgeb-05-ekonomi-endustri-rekabet-musteri-analizi.md) | 7 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Bölüm 6: Hukuki Altyapı](kosgeb-06-hukuki-altyapi.md) | 7 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 1 | 1 | 1 | 0 |
-| [Bölüm 7: Girişimin Etik Temelleri](kosgeb-07-girisimin-etik-temelleri.md) | 7 | 1 | 0 | 0 | 2 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| [Bölüm 8: Pazarlama İlkeleri ve Yönetimi](kosgeb-08-pazarlama-ilkeleri-ve-yonetimi.md) | 7 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 2 | 0 |
-| [Bölüm 9: Networking (Ağ Kurma)](kosgeb-09-networking.md) | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-| [Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi](kosgeb-10-finansal-yapi-ve-yonetim.md) | 11 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 2 | 0 | 1 | 1 | 1 |
-| [Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim](kosgeb-11-finansal-kaynaklara-erisim.md) | 12 | 0 | 0 | 0 | 0 | 1 | 1 | 2 | 0 | 3 | 0 | 1 | 0 |
-| [Bölüm 12: Yenilik Yönetimi](kosgeb-12-yenilik-yonetimi.md) | 10 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 1 |
-| [Bölüm 13: Fikri Mülkiyet Hakları](kosgeb-13-fikri-mulkiyet-haklari.md) | 9 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
-| [Bölüm 14: Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim](kosgeb-14-profesyonel-yonetim-ve-stratejik-yonetim.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
-| [Bölüm 15: Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri](kosgeb-15-buyume-sureci-ve-stratejileri.md) | 15 | 0 | 1 | 4 | 2 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 1 |
-| [Bölüm 16: İş Planı Geliştirme](kosgeb-16-is-plani-gelistirme.md) | 3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Toplam** | **125** | **7** | **7** | **7** | **7** | **7** | **5** | **7** | **7** | **7** | **7** | **7** | **7** |
+| Konu | Çıkan | Çıkmayan | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | D9 | D10 | D11 | D12 |
+|------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| [Bölüm 1: Girişimcilikte Temel Kavramlar](kosgeb-01-girisimcilikte-temel-kavramlar.md) | 7 | 3 | 0 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 1 | 0 |
+| [Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme](kosgeb-02-firsatlar-ve-fikir-gelistirme.md) | 1 | 9 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Bölüm 3: Yapılabilirlik Analizi](kosgeb-03-yapilabilirlik-analizi.md) | 3 | 7 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
+| [Bölüm 4: İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları](kosgeb-04-is-modelleri-musteriler-deger-onerileri.md) | 2 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [Bölüm 5: Ekonomi, Endüstri, Rekabet ve Müşteri Analizi](kosgeb-05-ekonomi-endustri-rekabet-musteri-analizi.md) | 2 | 8 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Bölüm 6: Hukuki Altyapı](kosgeb-06-hukuki-altyapi.md) | 6 | 4 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 1 | 1 | 1 | 0 |
+| [Bölüm 7: Girişimin Etik Temelleri](kosgeb-07-girisimin-etik-temelleri.md) | 5 | 5 | 1 | 0 | 0 | 2 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
+| [Bölüm 8: Pazarlama İlkeleri ve Yönetimi](kosgeb-08-pazarlama-ilkeleri-ve-yonetimi.md) | 5 | 5 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 2 | 0 |
+| [Bölüm 9: Networking (Ağ Kurma)](kosgeb-09-networking.md) | 2 | 8 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| [Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi](kosgeb-10-finansal-yapi-ve-yonetim.md) | 9 | 5 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 2 | 0 | 1 | 1 | 1 |
+| [Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim](kosgeb-11-finansal-kaynaklara-erisim.md) | 7 | 8 | 0 | 0 | 0 | 0 | 1 | 1 | 2 | 0 | 3 | 0 | 1 | 0 |
+| [Bölüm 12: Yenilik Yönetimi](kosgeb-12-yenilik-yonetimi.md) | 6 | 4 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 1 |
+| [Bölüm 13: Fikri Mülkiyet Hakları](kosgeb-13-fikri-mulkiyet-haklari.md) | 4 | 6 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
+| [Bölüm 14: Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim](kosgeb-14-profesyonel-yonetim-ve-stratejik-yonetim.md) | 2 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
+| [Bölüm 15: Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri](kosgeb-15-buyume-sureci-ve-stratejileri.md) | 10 | 7 | 0 | 1 | 4 | 2 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 1 |
+| [Bölüm 16: İş Planı Geliştirme](kosgeb-16-is-plani-gelistirme.md) | 1 | 9 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Toplam** | **72** | **104** | **7** | **7** | **7** | **7** | **7** | **5** | **7** | **7** | **7** | **7** | **7** | **7** |
 
 ## En çok sorulanlar
 
@@ -69,9 +73,9 @@ Tablolarda D1, D2… o denemede konudan kaç soru çıktığını gösterir.
 | 3/12 | 4 |
 | 2/12 | 15 |
 | 1/12 | 56 |
-| 0/12 | 56 |
+| 0/12 | 107 |
 
-0 olanlar yalnızca derlemede veya csehavuz'da var; bunlar tek bir deneme olmadığı için sayıma girmiyor. Birden çok kez çıkanlar:
+0 olanlar yalnızca derlemede, csehavuz'da veya kitap testlerinde var; bunlar bir deneme olmadığı için sayıma girmiyor. Birden çok kez çıkanlar:
 
 | Kaç kez | Soru | Yer |
 |---------|------|-----|
@@ -137,7 +141,7 @@ Tablolarda D1, D2… o denemede konudan kaç soru çıktığını gösterir.
 - **KOSGEB:** denemelerde 69 farklı soru görüldü, 32 tanesi derlemede de vardı, 13 tanesi birden çok denemede çıktı. 58 tanesi kitabın "Kendimizi Sınayalım" testlerinde aynen var.
 - Tekrar oranı yüksekse havuz küçük ve büyük ölçüde elimizde demektir; düşükse daha görmediğimiz çok soru vardır.
 
-**Çalışma sırası:** önce video sorularının tamamı, sonra kitabın 16 bölümündeki "Kendimizi Sınayalım" testleri.
+**Çalışma sırası:** önce video sorularının tamamı, sonra quizlerde çıkmış KOSGEB soruları, sonra henüz çıkmamış olanlar.
 
 ## Kaynaklar ve doğrulama
 
@@ -157,8 +161,9 @@ Tablolarda D1, D2… o denemede konudan kaç soru çıktığını gösterir.
 | deneme 11 | 25 soruluk denemenin metin dökümü, doğru cevapları yazılı |
 | deneme 12 | 25 soruluk denemenin metin dökümü, cevap anahtarı sonunda |
 | csehavuz | csehavuz.vercel.app "Çıkmış quiz" grubunun kalan 13 sorusu; hangi denemede çıktıkları belli değil, sayıma girmiyor |
+| kitap | kitabın "Kendimizi Sınayalım" testlerinden doğrudan eklenen 51 soru; cevapları kitabın anahtarından |
 
-- 125 KOSGEB sorusunun 109 tanesi kitabın "Kendimizi Sınayalım" testlerinde de var ve cevapları kitap anahtarıyla aynı. Kalan 16 sorunun dayanağı kitap metni.
+- 176 KOSGEB sorusunun 160 tanesi kitabın "Kendimizi Sınayalım" testlerinde de var ve cevapları kitap anahtarıyla aynı. Kalan 16 sorunun dayanağı kitap metni.
 - Video sorularının resmî bir anahtarı yok. "deneme" etiketi olanların cevabı deneme çıktısında görünüyor; yalnız "derleme" etiketi olanlarınki çalışma sayfasından geliyor.
 
 ## Soru eklemek
