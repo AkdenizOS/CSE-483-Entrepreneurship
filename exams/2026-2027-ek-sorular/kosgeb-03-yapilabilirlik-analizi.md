@@ -1,6 +1,6 @@
 # Bölüm 3: Yapılabilirlik Analizi
 
-48 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/03-yapilabilirlik-analizi.md). Ek soruların geneli: [README](README.md).
+47 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/03-yapilabilirlik-analizi.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -94,29 +94,6 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S4. Görüldüğü yer: kitap.
 
 ### Soru 5
 
-Henüz hayata geçmemiş bir iş fikri için pazar tiplerinden hangisinin ilk olarak hedeflenmesi gerekir?
-
-- a) Toplam mevcut pazar
-- b) Erişilebilir mevcut pazar
-- c) İlk hedef pazar
-- d) Yeni pazar
-- e) Yeniden incelenmiş pazar
-
-<details>
-<summary>Cevap</summary>
-
-**c) İlk hedef pazar**
-
-Yeni bir iş fikrinde önce ulaşılacak ilk müşteri grubu, yani ilk hedef pazar seçilir.
-
-**Dikkat:** KOSGEB'in çevrimiçi eğitiminde aynı sorunun anahtarı "Yeniden incelenmiş pazar". Kitabın anahtarı ilk hedef pazardır.
-
-Kaynak: Kitap s. 82, Kendimizi Sınayalım S7. Görüldüğü yer: kitap.
-
-</details>
-
-### Soru 6
-
 Çoğunluk müşterileri ilk müşterilerden ayıran en önemli fark hangisidir?
 
 - a) Sürüyü takip etmeleri
@@ -136,7 +113,7 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S8. Görüldüğü yer: kitap.
 
 </details>
 
-### Soru 7
+### Soru 6
 
 Gelecek trendlerinin zamana göre talebi nasıl değişir?
 
@@ -161,7 +138,7 @@ Kaynak: Kitap s. 83, Kendimizi Sınayalım S10. Görüldüğü yer: kitap.
 
 KOSGEB'in kendi eğitiminin değerlendirme soruları.
 
-### Soru 8
+### Soru 7
 
 Aşağıdaki ihtiyaç türlerinden hangisinin karşılanması pazardaki rekabete dayalıdır?
 
@@ -182,7 +159,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3 konusu. Görüldüğü yer: eğit
 
 </details>
 
-### Soru 9
+### Soru 8
 
 Maslow’un İhtiyaçlar Hiyerarşisi’nin en üst basamağında hangisi yer almaktadır?
 
@@ -203,7 +180,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3 konusu. Görüldüğü yer: eğit
 
 </details>
 
-### Soru 10
+### Soru 9
 
 Girişimcinin fırsat ve çekiciliği keşfinden sonra her şeyin göründüğü kadar kolay olmadığını anladığı, birçok varsayımının yanlış olduğunu fark ettiği zaman dilimi aşağıdakilerden hangisidir?
 
@@ -224,7 +201,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3 konusu. Görüldüğü yer: eğit
 
 </details>
 
-### Soru 11
+### Soru 10
 
 Yenilikleri Benimseme Teorisi’ne göre “büyük uçurum” hangi iki grup arasında oluşmaktadır?
 
@@ -245,7 +222,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3 konusu. Görüldüğü yer: eğit
 
 </details>
 
-### Soru 12
+### Soru 11
 
 Yenilikleri Benimseme Teorisi’ne göre “küçük uçurum” hangi iki grup arasında oluşmaktadır?
 
@@ -266,7 +243,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3 konusu. Görüldüğü yer: eğit
 
 </details>
 
-### Soru 13
+### Soru 12
 
 Yeni bir fikri hayata geçirmek isteyen kişinin iş fikirleri oluşturmak için ilk bakması gereken unsurlar nelerdir?
 
@@ -287,7 +264,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3 konusu. Görüldüğü yer: eğit
 
 </details>
 
-### Soru 14
+### Soru 13
 
 Mevcut bir pazarda ürünün tercih edilmesi ve satın alım gücünün olmasına ne denir?
 
@@ -308,7 +285,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 1. Görüldüğü yer: lms.
 
 </details>
 
-### Soru 15
+### Soru 14
 
 Yenilikleri Benimseme Teorisi'ne göre en az kişiden oluşan grup?
 
@@ -329,7 +306,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 5. Görüldüğü yer: lms.
 
 </details>
 
-### Soru 16
+### Soru 15
 
 Hangisi girişimin başarısında rol alan önemli faktörlerden biri değildir?
 
@@ -350,7 +327,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 6. Görüldüğü yer: lms.
 
 </details>
 
-### Soru 17
+### Soru 16
 
 "Müşteriler ürünü değil faydayı satın alır; bunu göremeyen firmalar pazarlama körlüğü yaşar" sözü kimin?
 
@@ -375,7 +352,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 3, Soru 9. Görüldüğü yer: lms.
 
 Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 18
+### Soru 17
 
 Levitt'in tanımladığı, firmanın müşterinin satın aldığı faydayı değil ürünün kendisini odağa alması durumuna ne ad verilir?
 
@@ -396,7 +373,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 19
+### Soru 18
 
 Pegasus'un otobüs fiyatlarına yakın fiyatlarla karayolu yolcularını havayoluna çekmesi kitapta neyin örneğidir?
 
@@ -417,7 +394,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 20
+### Soru 19
 
 Kitaba göre en büyük uçurum hangi iki grup arasındadır?
 
@@ -438,7 +415,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 21
+### Soru 20
 
 Girişimcinin hangi ayda ne kadar ciroyla yatırdığı parayı çıkarabileceğini gösteren hesap hangisidir?
 
@@ -459,7 +436,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 22
+### Soru 21
 
 Yatırımcılar iş planında girişimcilerden genellikle nasıl bir finansal tablo ister?
 
@@ -480,7 +457,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 23
+### Soru 22
 
 Alıcı ile satıcıları birleştiren ve aracıları ortadan kaldırarak erişilebilirliği artıran platformların genel adı nedir?
 
@@ -501,7 +478,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 24
+### Soru 23
 
 İstanbul'daki otellere hizmet vermek isteyen bir girişimci için 'İstanbul'daki tüm otellerin sayısı' hangi pazar tanımına karşılık gelir?
 
@@ -522,7 +499,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 25
+### Soru 24
 
 Butigo örneğinde, site açılmadan önce yapılan karşılama sayfası (landing page) kampanyası kısa sürede kaç üyeye ulaşmıştır?
 
@@ -543,7 +520,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 26
+### Soru 25
 
 Kitapta kurucuların değerlendirildiği dört başlık hangisinde doğru verilmiştir?
 
@@ -564,7 +541,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 27
+### Soru 26
 
 Yatırımcıların bir girişimde aradıkları özellikler arasında birinci sırada ne gelir?
 
@@ -585,7 +562,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 28
+### Soru 27
 
 Karşılanması ekstra memnuniyet yaratmayan ancak eksikliği büyük memnuniyetsizlik doğuran, 'hijyen faktörü' de denen ihtiyaç tipi hangisidir?
 
@@ -606,7 +583,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 29
+### Soru 28
 
 Bir süre çok hızlı talep görüp ardından talebi aniden düşen ürünlere (ahizeli telefon kulaklığı gibi) ne ad verilir?
 
@@ -627,7 +604,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 30
+### Soru 29
 
 Kitaba göre iyi girişimcilerin riske yaklaşımı nasıldır?
 
@@ -648,7 +625,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 31
+### Soru 30
 
 Yeniliklerin Benimsenmesi Teorisi'ne göre yeni bir teknolojiyle yeni bir pazara giren şirketin ilk müşterileri kimlerdir?
 
@@ -669,7 +646,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 32
+### Soru 31
 
 Butigo ekibinin sorunlarının cevabını bulduğu ve sonrasında 'Hadi test edelim' yaklaşımını benimsediği metodoloji hangisidir?
 
@@ -690,7 +667,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 33
+### Soru 32
 
 Cember.net örneği kitapta neyi göstermek için verilmiştir?
 
@@ -711,7 +688,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 34
+### Soru 33
 
 Kitaba göre başarılı girişimler için tavsiye edilen üçlü ekip yapısı hangisidir?
 
@@ -732,7 +709,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 35
+### Soru 34
 
 Ekibin sahip olduğu kaynak, yetenek ve vizyonun iş fikriyle uyumlu olmasına ne ad verilir?
 
@@ -753,7 +730,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 36
+### Soru 35
 
 Kitapta 'cahil cesareti' ile bilgiye dayalı cesaret arasındaki fark nasıl açıklanmıştır?
 
@@ -774,7 +751,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 37
+### Soru 36
 
 Kitaba göre henüz fikir aşamasındaki bir girişim nasıl nitelendirilir?
 
@@ -795,7 +772,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 38
+### Soru 37
 
 Ortaklık yapısı konusunda kitaptaki tavsiye hangisidir?
 
@@ -816,7 +793,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 39
+### Soru 38
 
 Bir kişi bir ürünü istiyor ancak satın alma gücü yetersizse bu durum nedir?
 
@@ -837,7 +814,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 40
+### Soru 39
 
 Bir işe 100.000 TL yatıran girişimci beşinci aydan itibaren ayda 10.000 TL kâr ediyorsa kitaba göre geri ödeme süresi kaç aydır?
 
@@ -858,7 +835,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 41
+### Soru 40
 
 Kitaba göre yeni girişimler için sermaye ihtiyacını karşılamanın en etkili yolu hangisidir?
 
@@ -879,7 +856,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 42
+### Soru 41
 
 Chobani kurucusu Hamdi Ulukaya'nın işe başlarken çalışanlarına önerdiği ilk iş neydi?
 
@@ -900,7 +877,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 43
+### Soru 42
 
 Butigo'nun lansmandan sonra ilk ayda yaşadığı hayal kırıklığının temel nedeni olarak kitapta hangisi öne çıkar?
 
@@ -921,7 +898,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 44
+### Soru 43
 
 Firmanın kendi kaynaklarıyla erişebileceği hedef kitleye ne ad verilir?
 
@@ -942,7 +919,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 45
+### Soru 44
 
 Simit Sarayı kurucusu Haluk Okutur'un vizyonu kitapta nasıl ifade edilmiştir?
 
@@ -963,7 +940,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 46
+### Soru 45
 
 Barbaros Özbugutu ve Tahsin Işın'ın kurduğu İyzico'nun başarısında kitaba göre en büyük etken nedir?
 
@@ -984,7 +961,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 47
+### Soru 46
 
 Kitaba göre girişimci neye âşık olmalıdır?
 
@@ -1005,7 +982,7 @@ Kaynak: Kitap Bölüm 3. Görüldüğü yer: ek-kitap.
 
 </details>
 
-### Soru 48
+### Soru 47
 
 Bir kafe sahibi anket yerine bir hafta müşterilerini gözlemliyor ve çoğunun priz aradığını fark ediyor. Ankette kimse prizden söz etmemişti. Bulduğu ihtiyaç hangi tiptir?
 

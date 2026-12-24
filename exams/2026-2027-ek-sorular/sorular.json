@@ -52,26 +52,6 @@
    ]
   },
   {
-   "id": "q044",
-   "topic": "kosgeb-02",
-   "group": "kitap",
-   "lang": "tr",
-   "stem": "Aşağıdakilerden hangisi teknolojinin gelişmesi ile ortaya çıkmış bir inovasyondur?",
-   "options": [
-    "Arama motorları",
-    "Haber siteleri",
-    "Teknoloji siteleri",
-    "3 boyutlu yazıcılar",
-    "Sosyal ağlar"
-   ],
-   "answer": 3,
-   "why": "Cevap anahtarına göre cevap 3 boyutlu yazıcıdır: teknolojinin ilerlemesiyle mümkün olan yeni bir fiziksel üründür. Diğer seçenekler internet sitesi veya çevrim içi hizmet türleridir.",
-   "ref": "Kitap s. 60, Kendimizi Sınayalım S10; LMS Bölüm 2 S8",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
    "id": "q045",
    "topic": "kosgeb-02",
    "group": "kitap",
@@ -468,26 +448,6 @@
    "answer": 2,
    "why": "Ortaklar mülkiyeti, kararları ve riski baştan itibaren paylaşır. Bu yüzden ortak seçimi girişimin geleceğini diğer paydaşlardan daha çok etkiler.",
    "ref": "Kitap s. 217, Kendimizi Sınayalım S10; LMS Bölüm 9 S1",
-   "sources": [
-    "derleme"
-   ]
-  },
-  {
-   "id": "q090",
-   "topic": "kosgeb-10",
-   "group": "kitap",
-   "lang": "tr",
-   "stem": "Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.\nDgn işletmesinin ekonomik sipariş miktarı için toplam stok maliyeti aşağıdakilerden hangisidir?",
-   "options": [
-    "6110",
-    "2683",
-    "1341",
-    "6705",
-    "1342"
-   ],
-   "answer": 1,
-   "why": "447 birimde sipariş maliyeti 3000 ÷ 447 × 200 ≈ 1.342, bulundurma maliyeti 447 ÷ 2 × 6 ≈ 1.342 TL'dir. Toplam yaklaşık 2.683 TL'dir; 1.342 yalnızca iki kalemden biridir.",
-   "ref": "Kitap metni s. 228; LMS Bölüm 10 S2",
    "sources": [
     "derleme"
    ]
@@ -1153,27 +1113,6 @@
    ]
   },
   {
-   "id": "q173",
-   "topic": "kosgeb-03",
-   "group": "kitap",
-   "lang": "tr",
-   "stem": "Henüz hayata geçmemiş bir iş fikri için pazar tiplerinden hangisinin ilk olarak hedeflenmesi gerekir?",
-   "options": [
-    "Toplam mevcut pazar",
-    "Erişilebilir mevcut pazar",
-    "İlk hedef pazar",
-    "Yeni pazar",
-    "Yeniden incelenmiş pazar"
-   ],
-   "answer": 2,
-   "why": "Yeni bir iş fikrinde önce ulaşılacak ilk müşteri grubu, yani ilk hedef pazar seçilir.",
-   "ref": "Kitap s. 82, Kendimizi Sınayalım S7",
-   "sources": [
-    "kitap"
-   ],
-   "note": "KOSGEB'in çevrimiçi eğitiminde aynı sorunun anahtarı \"Yeniden incelenmiş pazar\". Kitabın anahtarı ilk hedef pazardır."
-  },
-  {
    "id": "q174",
    "topic": "kosgeb-03",
    "group": "kitap",
@@ -1529,26 +1468,6 @@
    "answer": 2,
    "why": "Networking karşılıklı güvene dayanır, insan kullanmak değildir. Diğer şıklar networking eylemleridir.",
    "ref": "Kitap s. 216, Kendimizi Sınayalım S2",
-   "sources": [
-    "kitap"
-   ]
-  },
-  {
-   "id": "q194",
-   "topic": "kosgeb-09",
-   "group": "kitap",
-   "lang": "tr",
-   "stem": "Girişimci hedeflerini aşağıdaki hangi kriterlerle belirlemelidir?",
-   "options": [
-    "Zaman",
-    "Satış miktarı",
-    "Kazanç",
-    "Çevre",
-    "Hepsi"
-   ],
-   "answer": 4,
-   "why": "Hedefler zaman, satış miktarı ve kazanç yanında çevre boyutuyla da belirlenir.",
-   "ref": "Kitap s. 216, Kendimizi Sınayalım S4",
    "sources": [
     "kitap"
    ]

@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 3/14 deneme
+**Kaç kez soruldu:** 3/15 deneme
 
 Firmanın "faaliyette bulunduğu mevcut iş alanları içinde veya benzer konularda yeni işlere girişmesi" durumunda firmanın hangi büyüme stratejisini uyguladığını iddia edebiliriz?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 3/14 deneme
+**Kaç kez soruldu:** 3/15 deneme
 
 Firmaların gelişmiş ülkedeki teknolojisi ve yetkinlikleri daha gelişmiş bir firmanın, iş gücü ve diğer kaynakların daha ucuz olduğu gelişmekte olan bir ülkede faaliyet gösteren bir firma ile üretim yapmak üzere yeteneklerini birleştirme yoluyla uluslararası pazarlara açılma stratejisi hangisidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap metni s. 352; LMS Bölüm 15 S2. Görüldüğü yer: deneme 3, den
 
 ## Soru 3
 
-**Kaç kez soruldu:** 2/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
 
 Uluslararası pazarlara ilk defa girecek hızla büyüyen şirket için en az riskli ve maliyetli metod aşağıdakilerden hangisidir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S8. Görüldüğü yer: deneme 3, de
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi imtiyaz verme yönteminin sağlıklı işlemesi için imtiyaz veren ve alanın dikkat etmesi gereken belli başlı unsurlardan değildir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S10. Görüldüğü yer: derleme, de
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 X işletmesinin resmi bir örgüt yapısının ve pek çok örgütsel sistemlerin de oluşturulmaya başlandığı bilinmektedir. ayrıca işletmenin, muhasebe, üretim, insan kaynakları, satın alma ve pazarlama sistemlerinin de kurulmaya başlandığı bilinmektedir. diğer taraftan iletişimin resmileşmeye ve kurumsallaşmaya başlamıştır.  
 Bu ifadelerden hareketle ilgili işletme için aşağıdakilerden hangisi söylenebilir?
@@ -120,7 +120,7 @@ Kaynak: Kitap metni s. 345. Görüldüğü yer: deneme 3.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi büyümenin yönetimi ile ilgili doğru değildir?
 
@@ -143,7 +143,7 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S6. Görüldüğü yer: derleme, den
 
 ## Soru 7
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 “İki veya daha fazla bağımsız işletmenin ortak stratejik amaçlar doğrultusunda oluşturduğu, her bir üyenin kimliklerini/ özerkliklerini koruduğu ancak her bir üyeye mülkiyet, operasyonel sorumluluklar ve finansal riskler ve ödüller veren bağımsız bir işletmenin kurulması” olarak tanımlanan işbirliği türü aşağıdakilerden hangisidir?
 
@@ -166,7 +166,7 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S9. Görüldüğü yer: derleme, den
 
 ## Soru 8
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 I. maliyet liderliği  
 II. iletişim ağını genişletme  
@@ -193,7 +193,7 @@ Kaynak: Kitap metni s. 343. Görüldüğü yer: derleme, deneme 10.
 
 ## Soru 9
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi uluslararası pazarlarda faaliyet göstermek için kullanılan yöntemlerden biri değildir?
 
@@ -216,7 +216,7 @@ Kaynak: Kitap metni s. 352. Görüldüğü yer: derleme, deneme 4.
 
 ## Soru 10
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Bir catering firması başlangıçta sadece yemek üretimi yapmak üzere hizmet sektöründe faaliyet göstermeye başlamıştır. Takip eden süreçte ise bu üretimlerini bir restoran açarak tüketicilerine ulaştırma yoluna gitmiştir. Bu ifade edilenlerden hareketle ilgili catering firması ile ilgili aşağıdakilerden hangisi kesinlikle doğrudur?
 
@@ -241,7 +241,7 @@ Kaynak: Kitap metni s. 348. Görüldüğü yer: deneme 5.
 
 ## Soru 11
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi yeni ve küçük işletmenin kaynakları ile ilgili doğru değildir?
 

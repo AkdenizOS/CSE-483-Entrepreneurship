@@ -1,10 +1,10 @@
 # Bölüm 3: Yapılabilirlik Analizi
 
-3 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/03-yapilabilirlik-analizi.md). Havuzun geneli: [README](README.md).
+4 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/03-yapilabilirlik-analizi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
 
 Girişimcilerin ilk heyecan aşamasından sonra vardıkları yerin adı hangisidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 1, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 İhtiyaç tiplerinden hangisi yenilikçi ürünler geliştirmek için en büyük fırsatı sunar?
 
@@ -49,6 +49,31 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S9. Görüldüğü yer: derleme, dene
 </details>
 
 ## Soru 3
+
+**Kaç kez soruldu:** 1/15 deneme
+
+Henüz hayata geçmemiş bir iş fikri için pazar tiplerinden hangisinin ilk olarak hedeflenmesi gerekir?
+
+- a) Toplam mevcut pazar
+- b) Erişilebilir mevcut pazar
+- c) İlk hedef pazar
+- d) Yeni pazar
+- e) Yeniden incelenmiş pazar
+
+<details>
+<summary>Cevap</summary>
+
+**c) İlk hedef pazar**
+
+Yeni bir iş fikrinde önce ulaşılacak ilk müşteri grubu, yani ilk hedef pazar seçilir.
+
+**Dikkat:** KOSGEB'in çevrimiçi eğitiminde aynı sorunun anahtarı "Yeniden incelenmiş pazar". Kitabın anahtarı ilk hedef pazardır.
+
+Kaynak: Kitap s. 82, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 15, kitap.
+
+</details>
+
+## Soru 4
 
 **Kaç kez soruldu:** quizde çıktı, sayısı belli değil
 

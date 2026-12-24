@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 İşlevsel ve çok bölümlü yapıları bir arada uygulama olanağı sağlayan yapı aşağıdakilerden hangisidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 334, Kendimizi Sınayalım S4; LMS Bölüm 14 S7. Görüldüğ�
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Stratejik yönetimle ilgili aşağıdakilerden hangisi yanlıştır?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 335, Kendimizi Sınayalım S8; LMS Bölüm 14 S10. Görüldüğ
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi farklılaştırma stratejisinin araçları arasında yer alır?
 

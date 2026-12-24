@@ -11,7 +11,7 @@
  "parts": [
   {
    "title": "Sorular",
-   "note": "Quizlerde çıkan 118 soru, ayrıca 744 ek soru",
+   "note": "Quizlerde çıkan 122 soru, ayrıca 740 ek soru",
    "items": [
     {
      "title": "Tüm sorularda ara",
@@ -20,12 +20,12 @@
     {
      "title": "Quiz havuzu",
      "page": "quiz-havuzu.html#havuz",
-     "count": 118
+     "count": 122
     },
     {
      "title": "KOSGEB kitap testleri",
      "page": "quiz-havuzu.html#kitap",
-     "count": 97
+     "count": 93
     },
     {
      "title": "KOSGEB çevrimiçi eğitim soruları",

@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
+
+Aşağıdakilerden hangisi başarılı bir girişimcinin sahip olması gereken en temel özelliklerinden biri değildir?
+
+- a) Liderlik
+- b) Öz-yeterlilik
+- c) Risk alma
+- d) Stres
+- e) Yenilikçilik
+
+<details>
+<summary>Cevap</summary>
+
+**d) Stres**
+
+Liderlik, öz-yeterlilik, risk alma ve yenilikçilik başarılı girişimcinin özellikleridir. Stres ise girişimcinin yaşadığı bir durumdur, sahip olması gereken bir özellik değildir.
+
+Kaynak: Kitap s. 45, Kendimizi Sınayalım S4. Görüldüğü yer: derleme, deneme 2, deneme 15, csehavuz.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 2/15 deneme
 
 Kişinin kendisinin ve ailesinin geleceğini güvence altına almak amacıyla girişimci olmaya karar vermesi hangi tür girişimcilik motivasyonunun kapsamına girmektedir?
 
@@ -25,32 +48,9 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 3, den
 
 </details>
 
-## Soru 2
-
-**Kaç kez soruldu:** 1/14 deneme
-
-Aşağıdakilerden hangisi başarılı bir girişimcinin sahip olması gereken en temel özelliklerinden biri değildir?
-
-- a) Liderlik
-- b) Öz-yeterlilik
-- c) Risk alma
-- d) Stres
-- e) Yenilikçilik
-
-<details>
-<summary>Cevap</summary>
-
-**d) Stres**
-
-Liderlik, öz-yeterlilik, risk alma ve yenilikçilik başarılı girişimcinin özellikleridir. Stres ise girişimcinin yaşadığı bir durumdur, sahip olması gereken bir özellik değildir.
-
-Kaynak: Kitap s. 45, Kendimizi Sınayalım S4. Görüldüğü yer: derleme, deneme 2, csehavuz.
-
-</details>
-
 ## Soru 3
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi girişimcilik sürecinin aşamaları arasında yer almamaktadır?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, dene
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi yönetim fonksiyonlarından biri değildir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 44, Kendimizi Sınayalım S3. Görüldüğü yer: deneme 4.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 45 çalışanı ve 20 milyon TL ciroya sahip olan bir işletmenin büyüklüğü, mevcut yasalarımızda ne şekilde tanımlanmıştır?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S8. Görüldüğü yer: deneme 7.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi KOBİ'lerin avantajlarından biri değildir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S9. Görüldüğü yer: deneme 9.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Yönetici ve lider ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 

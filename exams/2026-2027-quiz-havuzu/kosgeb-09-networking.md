@@ -1,10 +1,10 @@
 # Bölüm 9: Networking (Ağ Kurma)
 
-3 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/09-networking.md). Havuzun geneli: [README](README.md).
+4 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/09-networking.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
 
 Aşağıdakilerden hangisi girişimcinin iki kişiyi tanıştırmasıyla ilgili doğru değildir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 217, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
 
 Business Networking Akademi araştırmalarına göre insanlar ilişkilerini yönetmediklerinde cep telefonlarına kayıtlı kişilerin en fazla yüzde kaçıyla görüşürler?
 
@@ -44,13 +44,13 @@ Business Networking Akademi araştırmalarına göre insanlar ilişkilerini yön
 
 Kitaba göre insanlar bir ay içinde telefonlarına kayıtlı kişilerin %5'inden azıyla iletişim kurar: 500 kişilik rehberde en fazla 25 kişi. "25" sayısı yüzünden %25 şıkkı karıştırılabilir.
 
-Kaynak: Kitap s. 216, Kendimizi Sınayalım S5; LMS Bölüm 9 S5. Görüldüğü yer: deneme 8.
+Kaynak: Kitap s. 216, Kendimizi Sınayalım S5; LMS Bölüm 9 S5. Görüldüğü yer: deneme 8, deneme 15.
 
 </details>
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi etkili networking yani ağ kurma kavramı için söylenebilir?
 
@@ -68,5 +68,28 @@ Aşağıdakilerden hangisi etkili networking yani ağ kurma kavramı için söyl
 Networking tanışmayı, tanıştırmayı, tanınmayı ve güven odaklı bir çevre yönetmeyi kapsar.
 
 Kaynak: Kitap s. 216, Kendimizi Sınayalım S1. Görüldüğü yer: deneme 14, kitap.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/15 deneme
+
+Girişimci hedeflerini aşağıdaki hangi kriterlerle belirlemelidir?
+
+- a) Zaman
+- b) Satış miktarı
+- c) Kazanç
+- d) Çevre
+- e) Hepsi
+
+<details>
+<summary>Cevap</summary>
+
+**e) Hepsi**
+
+Hedefler zaman, satış miktarı ve kazanç yanında çevre boyutuyla da belirlenir.
+
+Kaynak: Kitap s. 216, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 15, kitap.
 
 </details>

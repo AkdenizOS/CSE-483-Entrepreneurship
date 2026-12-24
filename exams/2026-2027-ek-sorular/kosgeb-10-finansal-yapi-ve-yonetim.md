@@ -1,34 +1,12 @@
 # Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi
 
-10 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Ek soruların geneli: [README](README.md).
+9 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/10-finansal-yapi-ve-yonetim.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
 Çoğu kitabın bölüm sonu testlerinden, quizlerde henüz görülmedi. Quizlerdeki KOSGEB sorularının çoğu da bu testlerden geldi.
 
 ### Soru 1
-
-Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.  
-Dgn işletmesinin ekonomik sipariş miktarı için toplam stok maliyeti aşağıdakilerden hangisidir?
-
-- a) 6110
-- b) 2683
-- c) 1341
-- d) 6705
-- e) 1342
-
-<details>
-<summary>Cevap</summary>
-
-**b) 2683**
-
-447 birimde sipariş maliyeti 3000 ÷ 447 × 200 ≈ 1.342, bulundurma maliyeti 447 ÷ 2 × 6 ≈ 1.342 TL'dir. Toplam yaklaşık 2.683 TL'dir; 1.342 yalnızca iki kalemden biridir.
-
-Kaynak: Kitap metni s. 228; LMS Bölüm 10 S2. Görüldüğü yer: derleme.
-
-</details>
-
-### Soru 2
 
 Bütçelerin oluşturulmasında başlangıç noktası aşağıdakilerden hangisidir?
 
@@ -49,7 +27,7 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 </details>
 
-### Soru 3
+### Soru 2
 
 Aşağıdakilerden hangisi işletmelerin günlük işletme faaliyetlerini yürütebilmeleri için gerekli olan nakit ve nakit benzeri varlıklar ile bir yıl içerisinde nakde dönüştürülebilecek varlıkların tümünü ifade etmektedir?
 
@@ -70,7 +48,7 @@ Kaynak: Kitap s. 236, Kendimizi Sınayalım S2. Görüldüğü yer: kitap.
 
 </details>
 
-### Soru 4
+### Soru 3
 
 Muhasebenin temel eşitliği aşağıdakilerden hangisidir?
 
@@ -91,7 +69,7 @@ Kaynak: Kitap s. 236, Kendimizi Sınayalım S3. Görüldüğü yer: kitap.
 
 </details>
 
-### Soru 5
+### Soru 4
 
 Aşağıdakilerden hangisi birbirini izleyen iki dönem arasındaki nakit ve nakit benzerlerinin tutarlarındaki değişimi açıklamayı amaçlayan bir finansal tablodur?
 
@@ -116,7 +94,7 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S6. Görüldüğü yer: kitap.
 
 KOSGEB'in kendi eğitiminin değerlendirme soruları.
 
-### Soru 6
+### Soru 5
 
 Stok bulundurma gideri %20, parti başı tedarik maliyeti 200 TL, birim alış 30 TL, tahmini satış 3000 birim. Ekonomik sipariş miktarında stok bulundurma gideri?
 
@@ -137,7 +115,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 10, Soru 1. Görüldüğü yer: lms
 
 </details>
 
-### Soru 7
+### Soru 6
 
 Vadesi gelmemiş alacak senetleri özet bilançoda hangi kalemde yer alır?
 
@@ -158,7 +136,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 10, Soru 3. Görüldüğü yer: lms
 
 </details>
 
-### Soru 8
+### Soru 7
 
 2018 satış 7.200, 2019 tahmini satış 15.000 (bin TL); kasa 120, alacaklar 60, stoklar 40; yılda 320 gün. Günlük Satış Yöntemine göre 2019 brüt işletme sermayesi?
 
@@ -183,7 +161,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 10, Soru 8. Görüldüğü yer: lms
 
 Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil.
 
-### Soru 9
+### Soru 8
 
 Aylık sabit gideri 45.000 TL olan bir atölye ürününü 150 TL'ye satıyor; birim değişken maliyet 60 TL. Başabaş noktası aylık kaç adettir?
 
@@ -204,7 +182,7 @@ Kaynak: Kitap Bölüm 10 konusu. Görüldüğü yer: lab.
 
 </details>
 
-### Soru 10
+### Soru 9
 
 Gelir tablosunda kâr eden bir girişim, yine de çalışanlarının maaşını ödeyemiyor. En olası sebep hangisidir?
 

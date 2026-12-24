@@ -1,10 +1,10 @@
 # Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme
 
-1 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md). Havuzun geneli: [README](README.md).
+2 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi yanlıştır?
 
@@ -24,5 +24,28 @@ Başarılı girişimler genellikle ilk günkü halinde kalmaz; pazardan öğrend
 **Dikkat:** "Parasızlıktan kapanmıştır" şıkkı da tartışmalı görünür, ama kitabın anahtarı onu doğru ifade sayıyor.
 
 Kaynak: Kitap s. 59, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 6.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 1/15 deneme
+
+Aşağıdakilerden hangisi teknolojinin gelişmesi ile ortaya çıkmış bir inovasyondur?
+
+- a) Arama motorları
+- b) Haber siteleri
+- c) Teknoloji siteleri
+- d) 3 boyutlu yazıcılar
+- e) Sosyal ağlar
+
+<details>
+<summary>Cevap</summary>
+
+**d) 3 boyutlu yazıcılar**
+
+Cevap anahtarına göre cevap 3 boyutlu yazıcıdır: teknolojinin ilerlemesiyle mümkün olan yeni bir fiziksel üründür. Diğer seçenekler internet sitesi veya çevrim içi hizmet türleridir.
+
+Kaynak: Kitap s. 60, Kendimizi Sınayalım S10; LMS Bölüm 2 S8. Görüldüğü yer: derleme, deneme 15.
 
 </details>

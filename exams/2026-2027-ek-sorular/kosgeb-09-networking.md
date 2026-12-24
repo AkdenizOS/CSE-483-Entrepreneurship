@@ -1,6 +1,6 @@
 # Bölüm 9: Networking (Ağ Kurma)
 
-14 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/09-networking.md). Ek soruların geneli: [README](README.md).
+13 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/09-networking.md). Ek soruların geneli: [README](README.md).
 
 ## KOSGEB kitap testleri
 
@@ -97,27 +97,6 @@ Kaynak: Kitap s. 216, Kendimizi Sınayalım S2. Görüldüğü yer: kitap.
 
 ### Soru 5
 
-Girişimci hedeflerini aşağıdaki hangi kriterlerle belirlemelidir?
-
-- a) Zaman
-- b) Satış miktarı
-- c) Kazanç
-- d) Çevre
-- e) Hepsi
-
-<details>
-<summary>Cevap</summary>
-
-**e) Hepsi**
-
-Hedefler zaman, satış miktarı ve kazanç yanında çevre boyutuyla da belirlenir.
-
-Kaynak: Kitap s. 216, Kendimizi Sınayalım S4. Görüldüğü yer: kitap.
-
-</details>
-
-### Soru 6
-
 Aşağıdakilerden hangisi girişimcinin bir buluşma öncesi networking hazırlığında önemlidir?
 
 - a) Tanışma ve asansör cümlesini önceden çalışması gerekir.
@@ -137,7 +116,7 @@ Kaynak: Kitap s. 217, Kendimizi Sınayalım S6. Görüldüğü yer: kitap.
 
 </details>
 
-### Soru 7
+### Soru 6
 
 Paydaş yönetim stratejisine göre girişimcinin çevresinde kaç networking halkası vardır?
 
@@ -162,7 +141,7 @@ Kaynak: Kitap s. 217, Kendimizi Sınayalım S9. Görüldüğü yer: kitap.
 
 KOSGEB'in kendi eğitiminin değerlendirme soruları.
 
-### Soru 8
+### Soru 7
 
 İyi ilişkilerin sonucunda zamanla kendiliğinden gerçekleşen, konuyla ilgili bir gelişmede akla ilk gelen kişi olma şeklindeki tanınma?
 
@@ -183,7 +162,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 9, Soru 2. Görüldüğü yer: lms.
 
 </details>
 
-### Soru 9
+### Soru 8
 
 Hangisi birinci halka networking paydaşıdır?
 
@@ -204,7 +183,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 9, Soru 3. Görüldüğü yer: lms.
 
 </details>
 
-### Soru 10
+### Soru 9
 
 Buluşma öncesi networking hazırlığında hangisi önemlidir? (soru bankası / giyim / asansör cümlesi / zamanlama)
 
@@ -225,7 +204,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 9, Soru 4. Görüldüğü yer: lms.
 
 </details>
 
-### Soru 11
+### Soru 10
 
 Ne yapıldığını kısaca anlatan, soru sordurup sohbeti başlatan tanışma metodu?
 
@@ -246,7 +225,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 9, Soru 6. Görüldüğü yer: lms.
 
 </details>
 
-### Soru 12
+### Soru 11
 
 I. İşyeri kiralanması  
 II. Yasal kuruluş  
@@ -273,7 +252,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 9, Soru 7. Görüldüğü yer: lms.
 
 </details>
 
-### Soru 13
+### Soru 12
 
 Başarılı tanıştırmada kaçınılması gereken hata?
 
@@ -294,7 +273,7 @@ Kaynak: KOSGEB çevrimiçi eğitimi, Bölüm 9, Soru 8. Görüldüğü yer: lms.
 
 </details>
 
-### Soru 14
+### Soru 13
 
 Hangisi çevreyi ve kendini güncel tutmanın yollarından değildir?
 

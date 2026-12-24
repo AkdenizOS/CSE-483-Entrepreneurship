@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi Müşteri Kesitleri tanımlamak için yaygın olarak kullanılan kriterlerden değildir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 98, Kendimizi Sınayalım S3; LMS Bölüm 4 S4. Görüldüğü 
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Kişilik, İlgi alanları, Hobiler, Değerler gibi özelliklere göre yapılan müşteri kesitlerine ayırma aşağıdakilerden hangisine göre yapılmıştır?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 99, Kendimizi Sınayalım S4; LMS Bölüm 4 S2. Görüldüğü 
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Bir ürünü ucuza satarak başka bir ürünün düzenli olarak kullanılmasını ve oradan gelir elde edilmesini sağlamak.  
 Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?

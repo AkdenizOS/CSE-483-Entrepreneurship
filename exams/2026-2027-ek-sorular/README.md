@@ -1,10 +1,10 @@
 # Ek sorular (2026-2027)
 
-CSE 483 finaline çalışmak için **744 soru**. **Hiçbiri hocanın quizlerinde görülmedi**; çıktığı bilinen sorular [quiz havuzunda](../2026-2027-quiz-havuzu/). Önce onları bitir.
+CSE 483 finaline çalışmak için **740 soru**. **Hiçbiri hocanın quizlerinde görülmedi**; çıktığı bilinen sorular [quiz havuzunda](../2026-2027-quiz-havuzu/). Önce onları bitir.
 
 | Grup | Soru | Ne |
 |------|------|----|
-| KOSGEB kitap testleri | 97 | Çoğu kitabın bölüm sonu testlerinden, quizlerde henüz görülmedi. Quizlerdeki KOSGEB sorularının çoğu da bu testlerden geldi |
+| KOSGEB kitap testleri | 93 | Çoğu kitabın bölüm sonu testlerinden, quizlerde henüz görülmedi. Quizlerdeki KOSGEB sorularının çoğu da bu testlerden geldi |
 | KOSGEB çevrimiçi eğitim soruları | 125 | KOSGEB'in kendi eğitiminin değerlendirme soruları |
 | KOSGEB alıştırmaları | 250 | Kitap konularından hazırlanmış alıştırmalar, hocanın soruları değil |
 | Video alıştırmaları | 272 | Videolardan hazırlanmış Türkçe sorular, hocanın soruları değil |
@@ -33,15 +33,15 @@ Quiz havuzunda ya da başka bir ek grupta zaten olan sorular tekrar yazılmadı.
 | [Video 14: Ecosystem in practice](video-14-ecosystem-in-practice.md) | 0 | 0 | 0 | 17 |
 | [Video 15: Finalize the ideas in a business plan](video-15-wrapping-up.md) | 0 | 0 | 0 | 12 |
 | [Bölüm 1: Girişimcilikte Temel Kavramlar](kosgeb-01-girisimcilikte-temel-kavramlar.md) | 3 | 13 | 30 | 0 |
-| [Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme](kosgeb-02-firsatlar-ve-fikir-gelistirme.md) | 9 | 8 | 31 | 0 |
-| [Bölüm 3: Yapılabilirlik Analizi](kosgeb-03-yapilabilirlik-analizi.md) | 7 | 10 | 31 | 0 |
+| [Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme](kosgeb-02-firsatlar-ve-fikir-gelistirme.md) | 8 | 8 | 31 | 0 |
+| [Bölüm 3: Yapılabilirlik Analizi](kosgeb-03-yapilabilirlik-analizi.md) | 6 | 10 | 31 | 0 |
 | [Bölüm 4: İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları](kosgeb-04-is-modelleri-musteriler-deger-onerileri.md) | 7 | 9 | 32 | 0 |
 | [Bölüm 5: Ekonomi, Endüstri, Rekabet ve Müşteri Analizi](kosgeb-05-ekonomi-endustri-rekabet-musteri-analizi.md) | 6 | 8 | 30 | 0 |
 | [Bölüm 6: Hukuki Altyapı](kosgeb-06-hukuki-altyapi.md) | 4 | 10 | 31 | 0 |
 | [Bölüm 7: Girişimin Etik Temelleri](kosgeb-07-girisimin-etik-temelleri.md) | 4 | 11 | 31 | 0 |
 | [Bölüm 8: Pazarlama İlkeleri ve Yönetimi](kosgeb-08-pazarlama-ilkeleri-ve-yonetimi.md) | 5 | 9 | 30 | 0 |
-| [Bölüm 9: Networking (Ağ Kurma)](kosgeb-09-networking.md) | 7 | 7 | 0 | 0 |
-| [Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi](kosgeb-10-finansal-yapi-ve-yonetim.md) | 5 | 3 | 2 | 0 |
+| [Bölüm 9: Networking (Ağ Kurma)](kosgeb-09-networking.md) | 6 | 7 | 0 | 0 |
+| [Bölüm 10: Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi](kosgeb-10-finansal-yapi-ve-yonetim.md) | 4 | 3 | 2 | 0 |
 | [Bölüm 11: Yeni Girişimler için Finansal Kaynaklara Erişim](kosgeb-11-finansal-kaynaklara-erisim.md) | 8 | 6 | 1 | 0 |
 | [Bölüm 12: Yenilik Yönetimi](kosgeb-12-yenilik-yonetimi.md) | 4 | 6 | 1 | 0 |
 | [Bölüm 13: Fikri Mülkiyet Hakları](kosgeb-13-fikri-mulkiyet-haklari.md) | 6 | 7 | 0 | 0 |

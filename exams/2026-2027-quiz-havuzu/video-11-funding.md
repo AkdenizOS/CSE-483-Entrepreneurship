@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 8/14 deneme
+**Kaç kez soruldu:** 9/15 deneme
 
 The lecture advises defining key performance indicators already in the proposition phase, before a prototype exists. Why do they matter at this point?
 
@@ -21,13 +21,13 @@ The lecture advises defining key performance indicators already in the propositi
 
 Erken belirlenen anahtar performans göstergeleri (KPI, Key Performance Indicators) bir başlangıç noktası sağlar. Zaman içinde izlenmeleri hangi adımların iyileştirileceğini gösterir ve yatırımcıya ilerleme kanıtı sunar.
 
-Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 8, deneme 9, deneme 12, deneme 13, deneme 14.
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 8, deneme 9, deneme 12, deneme 13, deneme 14, deneme 15.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 7/14 deneme
+**Kaç kez soruldu:** 8/15 deneme
 
 Banks provide most of the capital that businesses borrow, yet a young start-up often struggles to get a bank loan. What reason does the lecture give?
 
@@ -44,13 +44,13 @@ Banks provide most of the capital that businesses borrow, yet a young start-up o
 
 Banka faiz kazanır ve kredisinin geri ödenmesini ister, bu yüzden kanıtlanmış nakit akışı arar. Genç bir start-up'ın bunu gösterecek geçmişi azdır.
 
-Kaynak: Video 11. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, deneme 7, deneme 10, deneme 11, deneme 13.
+Kaynak: Video 11. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, deneme 7, deneme 10, deneme 11, deneme 13, deneme 15.
 
 </details>
 
 ## Soru 3
 
-**Kaç kez soruldu:** 6/14 deneme
+**Kaç kez soruldu:** 6/15 deneme
 
 A founder with only an early idea and no customers asks a venture capitalist for the first money to get started. Why is this unlikely to succeed, according to the lecture?
 
@@ -73,7 +73,7 @@ Kaynak: Video 11. Görüldüğü yer: derleme, deneme 3, deneme 5, deneme 7, den
 
 ## Soru 4
 
-**Kaç kez soruldu:** 6/14 deneme
+**Kaç kez soruldu:** 6/15 deneme
 
 A student has a new technology idea but no customers or prototype yet. According to the lecture on funding, where does money at this idea stage typically come from, and what is it meant to achieve?
 

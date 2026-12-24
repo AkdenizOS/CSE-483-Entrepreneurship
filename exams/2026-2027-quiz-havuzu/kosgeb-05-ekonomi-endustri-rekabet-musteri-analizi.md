@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Yüksek döviz kurları ile ilgili olarak hangi ifade yanlıştır?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 119, Kendimizi Sınayalım S2. Görüldüğü yer: deneme 1.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Sektörler arası farklar incelenirken hangileri daha önemlidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 120, Kendimizi Sınayalım S6; LMS Bölüm 5 S1. Görüldüğü
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Hangi sektör döviz kurlarındaki artıştan nispeten olumlu etkilenebilir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 121, Kendimizi Sınayalım S10; LMS Bölüm 5 S7. Görüldüğ�
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Hangisi müşteriler nezdinde pazarlık gücünü artırabilir?
 

@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
 
 Buluşları korumak için kullanılan Patent ile Faydalı Model arasındaki temel fark aşağıdakilerden hangisidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S2; LMS Bölüm 13 S5. Görüldüğ�
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
 
 Bir firmanın mevcut durumda kullandığı Markaya ilişkin koruma süresi sona ermiştir (başvuru tarihinden itibaren 10 yıl geçmiştir). Mevcut Markası ile çalışmalarına devam etmeyi planlayan firmaya bu durumda nasıl bir strateji izlemesi önerilir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S3; LMS Bölüm 13 S2. Görüldüğ�
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Patent tescil süreçlerine başlamadan önce ilgili buluşa ilişkin “Ön Araştırma” yapılması oldukça önemlidir. Aşağıdakilerden hangisi başvuru sahibince patent ön araştırması yapılabilecek kaynaklardan biri değildir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S9; LMS Bölüm 13 S7. Görüldüğ�
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Buluşların Patent tescili ile korunması sürecinde incelenen patentlenebilirlik kriterlerinden biri olan “Sanayiye Uygulanabilirlik” ile dikkate alınan husus aşağıdakilerden hangisidir?
 

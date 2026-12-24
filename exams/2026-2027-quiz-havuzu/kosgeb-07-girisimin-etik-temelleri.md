@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
 
 Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1, de
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
 
 Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
 
@@ -50,7 +50,30 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme, den
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 2/15 deneme
+
+“Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?
+
+- a) Kaynakları etkin kullanma
+- b) Sorumluluk bilinci
+- c) Güvenilirlik
+- d) Dürüstlük
+- e) Adil olma
+
+<details>
+<summary>Cevap</summary>
+
+**d) Dürüstlük**
+
+Kitap, emek vermeden haksız rekabete yol açan bu eylemleri dürüstlükten uzaklaşma olarak anlatır. "Haksız rekabet" ifadesi yüzünden "Adil olma" şıkkı kolayca karıştırılır; adil olma, insanlara emeğinin karşılığını vermekle ilgilidir.
+
+Kaynak: Kitap s. 153, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 4, deneme 15.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/15 deneme
 
 Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın düzenlenmesine yönelik kurallara işaret etmektedir?
 
@@ -71,32 +94,9 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, den
 
 </details>
 
-## Soru 4
-
-**Kaç kez soruldu:** 1/14 deneme
-
-“Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?
-
-- a) Kaynakları etkin kullanma
-- b) Sorumluluk bilinci
-- c) Güvenilirlik
-- d) Dürüstlük
-- e) Adil olma
-
-<details>
-<summary>Cevap</summary>
-
-**d) Dürüstlük**
-
-Kitap, emek vermeden haksız rekabete yol açan bu eylemleri dürüstlükten uzaklaşma olarak anlatır. "Haksız rekabet" ifadesi yüzünden "Adil olma" şıkkı kolayca karıştırılır; adil olma, insanlara emeğinin karşılığını vermekle ilgilidir.
-
-Kaynak: Kitap s. 153, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 4.
-
-</details>
-
 ## Soru 5
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 “Girişimcinin öngörülebilir olması” aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 8.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 1/14 deneme
+**Kaç kez soruldu:** 1/15 deneme
 
 Ahlaki problemler ve bunlara ilişkin yargıların yorumlanmasına yönelik felsefi alan aşağıdakilerden hangisidir?
 
