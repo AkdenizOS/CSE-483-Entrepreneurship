@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdakilerden hangisi müşterilerin “Yapılacak İşler Yönetimine” uygundur?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 59, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdakilerden hangisi teknolojinin gelişmesi ile ortaya çıkmış bir inovasyondur?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 60, Kendimizi Sınayalım S10; LMS Bölüm 2 S8. Görüldüğü
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdakilerden hangisi doğrudur?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 60, Kendimizi Sınayalım S9; LMS Bölüm 2 S5. Görüldüğü 
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdakilerden hangisi temel bir inovasyon kaynağı değildir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 59, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdakilerden hangisi inovasyon çeşidi değildir?
 

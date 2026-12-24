@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/4 deneme
+**Kaç kez soruldu:** 2/5 deneme
+
+The snow-clearing founder argues that being a student while starting a company is a real advantage. What reason does the interview give?
+
+- a) Students can use university labs and equipment without any charge
+- b) Students already know how corporates and large institutions operate
+- c) Investors take students more seriously than experienced engineers
+- d) Students may run a company without registering it as a business
+- e) A near "blank page" with little to lose can think outside the box
+
+<details>
+<summary>Cevap</summary>
+
+**e) A near "blank page" with little to lose can think outside the box**
+
+Öğrencinin işlerin nasıl "yapılması gerektiğine" dair yerleşik kalıpları ve kaybedecek şeyi azdır. Bu da alışılmadık çözümleri düşünmeyi ve denemeyi kolaylaştırır.
+
+Kaynak: Video 2. Görüldüğü yer: derleme, deneme 2, deneme 5.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 2/5 deneme
 
 The founder of Tide Microfluidics developed a technology for making small particles during a PhD and was already in contact with pharmaceutical and food companies. According to the interview, what finally let the founder identify a clear market need for ultrasound contrast agents?
 
@@ -25,9 +48,9 @@ Kaynak: Video 2. Görüldüğü yer: derleme, deneme 3, deneme 4.
 
 </details>
 
-## Soru 2
+## Soru 3
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
 
 A founder got stuck in a Dutch train because of a few centimetres of snow, then watched a video of trucks clearing an airport runway and imagined one machine that clears and compresses the snow in a single pass. How does the interview classify where this idea came from?
 
@@ -45,28 +68,5 @@ A founder got stuck in a Dutch train because of a few centimetres of snow, then 
 Kurucu trende bizzat mahsur kalmıştır, yani fikir ilk elden yaşanan bir sorundan doğmuştur. Pist videosu yalnızca çözümün şekillenmesine yardım etmiştir.
 
 Kaynak: Video 2. Görüldüğü yer: derleme, deneme 1.
-
-</details>
-
-## Soru 3
-
-**Kaç kez soruldu:** 1/4 deneme
-
-The snow-clearing founder argues that being a student while starting a company is a real advantage. What reason does the interview give?
-
-- a) Students can use university labs and equipment without any charge
-- b) Students already know how corporates and large institutions operate
-- c) Investors take students more seriously than experienced engineers
-- d) Students may run a company without registering it as a business
-- e) A near "blank page" with little to lose can think outside the box
-
-<details>
-<summary>Cevap</summary>
-
-**e) A near "blank page" with little to lose can think outside the box**
-
-Öğrencinin işlerin nasıl "yapılması gerektiğine" dair yerleşik kalıpları ve kaybedecek şeyi azdır. Bu da alışılmadık çözümleri düşünmeyi ve denemeyi kolaylaştırır.
-
-Kaynak: Video 2. Görüldüğü yer: derleme, deneme 2.
 
 </details>

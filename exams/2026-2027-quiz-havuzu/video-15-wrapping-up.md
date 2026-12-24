@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 4/4 deneme
+**Kaç kez soruldu:** 5/5 deneme
 
 When presenting a business plan in a pitch, the lecture says two questions need to be answered. Which two?
 
@@ -21,13 +21,13 @@ When presenting a business plan in a pitch, the lecture says two questions need 
 
 Bir sunum, teklifi gerçekten isteyen birilerinin olduğunu (kimin umurunda?) ve bunu sunacak doğru kişinin siz olduğunuzu (neden siz?) göstermelidir. Para, teknoloji ve rakipler bu iki cevabı destekleyen ayrıntılardır.
 
-Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 4.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 4, deneme 5.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/4 deneme
+**Kaç kez soruldu:** 2/5 deneme
 
 The closing lecture reviews the value proposition, the MVP, the business model, funding and the ecosystem. Why does it say these steps should be treated as iterative rather than as a staged process?
 
@@ -50,7 +50,7 @@ Kaynak: Video 15. Görüldüğü yer: derleme, deneme 2, deneme 4.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 2/5 deneme
 
 The lecture describes a paradox in founding a start-up, which also explains why juries value the team behind an idea so highly. What is this paradox?
 
@@ -67,13 +67,13 @@ The lecture describes a paradox in founding a start-up, which also explains why 
 
 Plan yapmak gerekir, ama yeni bir girişim hiçbir zaman plana göre ilerlemez. İyi bir ekip değişime uyum sağlayabilir; jüriler ekibe bu yüzden çok değer verir.
 
-Kaynak: Video 15. Görüldüğü yer: derleme, deneme 3.
+Kaynak: Video 15. Görüldüğü yer: derleme, deneme 3, deneme 5.
 
 </details>
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
 
 A founder lacks some skills the venture needs and plans to develop all of them personally before starting. The closing lecture cites Howard Stevenson's 1984 definition of entrepreneurship against this plan. What is that definition?
 

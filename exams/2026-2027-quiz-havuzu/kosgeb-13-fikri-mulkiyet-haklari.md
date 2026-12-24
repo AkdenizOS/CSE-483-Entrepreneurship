@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 2/5 deneme
+
+Buluşları korumak için kullanılan Patent ile Faydalı Model arasındaki temel fark aşağıdakilerden hangisidir?
+
+- a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.
+- b) Patentlenemeyecek bazı konular Faydalı Model başvurusuna konu olabilir.
+- c) Patent koruma süresi, Faydalı Modele göre daha kısadır.
+- d) Faydalı Model de sanayiye uygulanabilirlik söz konusu değildir.
+- e) Faydalı Model tescili için başvuru gerekmemektedir.
+
+<details>
+<summary>Cevap</summary>
+
+**a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.**
+
+Patent yenilik, buluş basamağı ve sanayiye uygulanabilirlik ister; faydalı modelde buluş basamağı aranmaz. Koruma süresi patentte 20, faydalı modelde 10 yıldır, yani patentinki daha uzundur.
+
+Kaynak: Kitap s. 312, Kendimizi Sınayalım S2; LMS Bölüm 13 S5. Görüldüğü yer: deneme 3, deneme 5.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 1/5 deneme
 
 Patent tescil süreçlerine başlamadan önce ilgili buluşa ilişkin “Ön Araştırma” yapılması oldukça önemlidir. Aşağıdakilerden hangisi başvuru sahibince patent ön araştırması yapılabilecek kaynaklardan biri değildir?
 
@@ -25,32 +48,9 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S9; LMS Bölüm 13 S7. Görüldüğ�
 
 </details>
 
-## Soru 2
-
-**Kaç kez soruldu:** 1/4 deneme
-
-Buluşları korumak için kullanılan Patent ile Faydalı Model arasındaki temel fark aşağıdakilerden hangisidir?
-
-- a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.
-- b) Patentlenemeyecek bazı konular Faydalı Model başvurusuna konu olabilir.
-- c) Patent koruma süresi, Faydalı Modele göre daha kısadır.
-- d) Faydalı Model de sanayiye uygulanabilirlik söz konusu değildir.
-- e) Faydalı Model tescili için başvuru gerekmemektedir.
-
-<details>
-<summary>Cevap</summary>
-
-**a) Faydalı Model başvurularında “buluş basamağı” kriteri dikkate alınmamaktadır.**
-
-Patent yenilik, buluş basamağı ve sanayiye uygulanabilirlik ister; faydalı modelde buluş basamağı aranmaz. Koruma süresi patentte 20, faydalı modelde 10 yıldır, yani patentinki daha uzundur.
-
-Kaynak: Kitap s. 312, Kendimizi Sınayalım S2; LMS Bölüm 13 S5. Görüldüğü yer: deneme 3.
-
-</details>
-
 ## Soru 3
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıda bazı geleneksel ürün adları ve bunlara ilişkin Coğrafi İşaret tescil başvurusunda bulunan gerçek/tüzel kişiler verilmiştir. Buna göre hangi geleneksel ürün için başvuru, yetkili olmayan gerçek/tüzel kişi tarafından yapılmıştır?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S6; LMS Bölüm 13 S9. Görüldüğ�
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Buluşların Patent tescili ile korunması sürecinde incelenen patentlenebilirlik kriterlerinden biri olan “Sanayiye Uygulanabilirlik” ile dikkate alınan husus aşağıdakilerden hangisidir?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Telif Hakları’na ilişkin olarak aşağıdaki ifadelerden hangisi yanlıştır?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Bir firmanın mevcut durumda kullandığı Markaya ilişkin koruma süresi sona ermiştir (başvuru tarihinden itibaren 10 yıl geçmiştir). Mevcut Markası ile çalışmalarına devam etmeyi planlayan firmaya bu durumda nasıl bir strateji izlemesi önerilir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S3; LMS Bölüm 13 S2. Görüldüğ�
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Türkiye’de Sınai Hakların (Patent, Faydalı Model, Marka, Tasarım, Coğrafi İşaret, Entegre Devre Topoğrafyası) ulusal tescili konusunda yetkili kuruluş aşağıdakilerden hangisidir?
 
@@ -165,7 +165,7 @@ Kaynak: Kitap s. 313, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 ## Soru 8
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Bir buluşun kime ait olduğunu gösteren ve buluş sahibine çeşitli haklar sağlayarak buluşa iktisadi bir değer katan belge aşağıdakilerden hangisidir?
 
@@ -188,7 +188,7 @@ Kaynak: Kitap s. 312, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 ## Soru 9
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Tescilli tasarımların koruma süresine ilişkin olarak aşağıdaki ifadelerden hangisi doğrudur?
 

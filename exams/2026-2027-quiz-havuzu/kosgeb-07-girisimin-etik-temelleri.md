@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
 
 Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
 
 Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın düzenlenmesine yönelik kurallara işaret etmektedir?
 
@@ -50,7 +50,30 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, den
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
+
+Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
+
+- a) Hukuk normları ve sosyal sorumluluklar
+- b) Ahlaki sorumluluklar ve sosyal sorumluluklar
+- c) Ahlaki değerler ve bireysel sorumluluklar
+- d) Bireysel sorumluluklar ve yasal sorumluluklar
+- e) Ahlaki değerler ve hukuk normları
+
+<details>
+<summary>Cevap</summary>
+
+**e) Ahlaki değerler ve hukuk normları**
+
+Girişimin etik temelleri ahlaki değerlere ve hukuk normlarına dayanır. Sosyal ve bireysel sorumluluklar bu temelin üzerine kurulur.
+
+Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme, deneme 5.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/5 deneme
 
 “Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?
 
@@ -71,32 +94,9 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 4.
 
 </details>
 
-## Soru 4
-
-**Kaç kez soruldu:** 0/4 deneme
-
-Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
-
-- a) Hukuk normları ve sosyal sorumluluklar
-- b) Ahlaki sorumluluklar ve sosyal sorumluluklar
-- c) Ahlaki değerler ve bireysel sorumluluklar
-- d) Bireysel sorumluluklar ve yasal sorumluluklar
-- e) Ahlaki değerler ve hukuk normları
-
-<details>
-<summary>Cevap</summary>
-
-**e) Ahlaki değerler ve hukuk normları**
-
-Girişimin etik temelleri ahlaki değerlere ve hukuk normlarına dayanır. Sosyal ve bireysel sorumluluklar bu temelin üzerine kurulur.
-
-Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
-
-</details>
-
 ## Soru 5
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zamanında ödeme sorumluluğu aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim, tedarik pazarlama ve satış sonrası hizmetleri hangi sorumluluk alanı içerisinde yer almaktadır?
 

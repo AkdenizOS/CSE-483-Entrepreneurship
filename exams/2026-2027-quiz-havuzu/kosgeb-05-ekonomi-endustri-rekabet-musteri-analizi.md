@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
 
 Yüksek döviz kurları ile ilgili olarak hangi ifade yanlıştır?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 119, Kendimizi Sınayalım S2. Görüldüğü yer: deneme 1.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
 
 Sektörler arası farklar incelenirken hangileri daha önemlidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 120, Kendimizi Sınayalım S6; LMS Bölüm 5 S1. Görüldüğü
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Hangi sektör döviz kurlarındaki artıştan nispeten olumlu etkilenebilir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 121, Kendimizi Sınayalım S10; LMS Bölüm 5 S7. Görüldüğ�
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Rekabetle ilgili hangi ifade yanlıştır?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 120, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Hangisi müşteriler nezdinde pazarlık gücünü artırabilir?
 
@@ -119,7 +119,7 @@ Kaynak: Kitap s. 120, Kendimizi Sınayalım S5; LMS Bölüm 5 S3. Görüldüğü
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Hangisi müşteriyi anlama yönünde en önemli beş temel sorudan biri değildir?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 121, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Endüstri analizinde hangisi beş önemli analiz unsurundan biri değildir?
 

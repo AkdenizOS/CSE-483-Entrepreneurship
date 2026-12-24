@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
+
+Girişimcinin bir grup insan tarafından internet aracılığıyla finanse edilmesine ne denir?
+
+- a) forfaiting
+- b) barter
+- c) girişim sermayesi
+- d) kitle fonlama
+- e) iş meleği
+
+<details>
+<summary>Cevap</summary>
+
+**d) kitle fonlama**
+
+İnternet üzerinden çok sayıda kişiden para toplamak kitle fonlamasıdır. İş meleği bireysel yatırımcıdır, girişim sermayesi ise profesyonel fonlardan gelir.
+
+Kaynak: Kitap s. 270, Kendimizi Sınayalım S8. Görüldüğü yer: derleme, deneme 5.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 0/5 deneme
 
 Girişimcinin sattığı mal veya hizmetin bedelinin ödeme vadesinin, girişimcinin faaliyetlerini yürütmek üzere satın aldığı mal veya hizmetin ödeme vadesinden fazla olması neticesinde daha fazla fon ihtiyacının doğması durumunu ifade eden kavram aşağıdakilerden hangisidir?
 
@@ -25,9 +48,9 @@ Kaynak: Kitap metni s. 252; LMS Bölüm 11 S6. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 2
+## Soru 3
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Kısa vadeli krediler daha çok hangi amaçla kullanılmalıdır?
 
@@ -48,9 +71,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 3
+## Soru 4
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdakilerden hangisi özsermaye ile finansman çeşitlerindendir?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 İlgili şirketin, girişimcinin ihtiyaç duyduğu bir makine, techizat veya gayrimenkulü satın alıp kullanımını dönemlik kira ödemeleri karşılığında girişimciye vermesi ve sözleşme dönemi sonunda mülkiyetin sembolik bir bedelle veya bedelsiz olarak girişimciye devredilmesi işlemini ifade eden finansman türü aşağıdakilerden hangisidir?
 
@@ -94,32 +117,9 @@ Kaynak: Kitap metni s. 262. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
-
-**Kaç kez soruldu:** 0/4 deneme
-
-Girişimcinin bir grup insan tarafından internet aracılığıyla finanse edilmesine ne denir?
-
-- a) forfaiting
-- b) barter
-- c) girişim sermayesi
-- d) kitle fonlama
-- e) iş meleği
-
-<details>
-<summary>Cevap</summary>
-
-**d) kitle fonlama**
-
-İnternet üzerinden çok sayıda kişiden para toplamak kitle fonlamasıdır. İş meleği bireysel yatırımcıdır, girişim sermayesi ise profesyonel fonlardan gelir.
-
-Kaynak: Kitap s. 270, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
-
-</details>
-
 ## Soru 6
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Nakit girişi düzenli olan işletmeler, ne tür banka kredisi kullanmalıdır?
 
@@ -142,7 +142,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 ## Soru 7
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 
@@ -165,7 +165,7 @@ Kaynak: Kitap s. 270, Kendimizi Sınayalım S10; LMS Bölüm 11 S1. Görüldüğ
 
 ## Soru 8
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değildir?
 
@@ -188,7 +188,7 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
 
 ## Soru 9
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdakilerden hangisi özsermaye bulmaya yönelik finansman türlerindendir?
 

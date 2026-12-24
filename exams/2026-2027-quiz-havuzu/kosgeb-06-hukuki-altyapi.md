@@ -1,10 +1,10 @@
 # Bölüm 6: Hukuki Altyapı
 
-5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Havuzun geneli: [README](README.md).
+6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/06-hukuki-altyapi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
 
 Limited şirkette yönetim ve temsil yetkisi kime aittir?
 
@@ -27,7 +27,53 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S7; LMS Bölüm 6 S10. Görüldüğ�
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 1/5 deneme
+
+Aşağıdakilerden hangisi marka olabilir?
+
+- a) Hepsi
+- b) Sayılar
+- c) Sözcükler
+- d) Renkler
+- e) Şekiller
+
+<details>
+<summary>Cevap</summary>
+
+**a) Hepsi**
+
+Bir işletmenin mal veya hizmetini diğerlerinden ayırt eden her işaret marka olabilir: sözcükler, sayılar, renkler ve şekiller dahil.
+
+Kaynak: Kitap s. 138, Kendimizi Sınayalım S10. Görüldüğü yer: derleme, deneme 5.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 1/5 deneme
+
+Aşağıdakilerden hangisi KOBİ olabilir?
+
+- a) Limited şirket
+- b) Esnaf
+- c) Anonim şirket
+- d) Hepsi
+- e) Gerçek kişi tacir
+
+<details>
+<summary>Cevap</summary>
+
+**d) Hepsi**
+
+KOBİ olmak işletmenin hukuki türüne bağlı değildir; çalışan sayısına, ciroya ve bilançoya bakılır. Bu yüzden esnaf, gerçek kişi tacir, limited ve anonim şirket KOBİ olabilir.
+
+Kaynak: Kitap s. 137, Kendimizi Sınayalım S5; LMS Bölüm 6 S1. Görüldüğü yer: deneme 5.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 0/5 deneme
 
 Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?
 
@@ -48,32 +94,9 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 3
+## Soru 5
 
-**Kaç kez soruldu:** 0/4 deneme
-
-Aşağıdakilerden hangisi marka olabilir?
-
-- a) Hepsi
-- b) Sayılar
-- c) Sözcükler
-- d) Renkler
-- e) Şekiller
-
-<details>
-<summary>Cevap</summary>
-
-**a) Hepsi**
-
-Bir işletmenin mal veya hizmetini diğerlerinden ayırt eden her işaret marka olabilir: sözcükler, sayılar, renkler ve şekiller dahil.
-
-Kaynak: Kitap s. 138, Kendimizi Sınayalım S10. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 4
-
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdakilerden hangisi “basiretli davranma” kavramına en yakındır?
 
@@ -94,9 +117,9 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 0/4 deneme
+**Kaç kez soruldu:** 0/5 deneme
 
 Aşağıdaki teşebbüslerden hangisini gerçek kişi tacirler kuramaz?
 

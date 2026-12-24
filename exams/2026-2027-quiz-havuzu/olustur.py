@@ -80,7 +80,7 @@ def readme(by_topic, place):
            f"**[Quiz olarak çöz]({LAB})** (lab sayfası soruları bu klasördeki `sorular.json` dosyasından okur).", "",
            "Sorular iki kaynaktan geliyor: *Entrepreneurship for Engineers* videoları (İngilizce) ve *KOSGEB Girişimcilik",
            "El Kitabı* (Türkçe). Her video ve bölüm ayrı dosyada. Cevaplar kapalı durur; önce çöz, sonra \"Cevap\"a tıkla.", "",
-           "**Şık harfini değil, şıkkın metnini öğren.** Moodle şıkları her denemede karıştırıyor.", "",
+           "**Şık harfini değil, şıkkın metnini öğren.** KOSGEB şıklarının sırası denemeden denemeye değişiyor. Video sorularında şimdiye kadar hep aynıydı, ama buna güvenme.", "",
            "Tablolarda D1, D2… o denemede konudan kaç soru çıktığını gösterir.", ""]
     for g, title in (("video", "Video soruları (İngilizce)"), ("kosgeb", "KOSGEB soruları (Türkçe)")):
         out += [f"## {title}", "", "| Konu | Havuzda | " + " | ".join(f"D{i}" for i in range(1, ND + 1)) + " |", "|------|" + "---|" * (ND + 1)]
