@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 4/7 deneme
+**Kaç kez soruldu:** 4/8 deneme
 
 A founder finds potential customers who clearly suffer from a pain, yet they hesitate to adopt the founder's better offer. How does the lecture explain this reluctance?
 
@@ -27,30 +27,7 @@ Kaynak: Video 3. Görüldüğü yer: derleme, deneme 1, deneme 3, deneme 6, dene
 
 ## Soru 2
 
-**Kaç kez soruldu:** 4/7 deneme
-
-The lecture stresses maintaining an information asymmetry: keeping hidden the specific knowledge by which value is delivered and what delivering it costs. Why does this matter for an opportunity?
-
-- a) It legally prevents any competitor from entering the same market at all
-- b) It guarantees that customers will pay whatever price the founder chooses
-- c) It means customers fully understand the offer and so trust it more quickly
-- d) It lets the founder share costs openly to build trust with first customers
-- e) Without it, customers negotiate the price and competitors copy the offer
-
-<details>
-<summary>Cevap</summary>
-
-**e) Without it, customers negotiate the price and competitors copy the offer**
-
-Müşteri maliyeti bilirse fiyatı aşağı çeker; rakip işin nasıl yapıldığını bilirse kopyalar. Bu bilgiyi saklı tutmak fırsatı korur.
-
-Kaynak: Video 3. Görüldüğü yer: derleme, deneme 3, deneme 4, deneme 5, deneme 7.
-
-</details>
-
-## Soru 3
-
-**Kaç kez soruldu:** 3/7 deneme
+**Kaç kez soruldu:** 4/8 deneme
 
 Suppose travel to Mars becomes possible and many companies start offering trips and hotel stays there. According to the lecture, what happens to the hotel-on-Mars opportunity, and what general property does this show?
 
@@ -67,13 +44,13 @@ Suppose travel to Mars becomes possible and many companies start offering trips 
 
 Fırsat zamana bağlıdır. Çok sayıda rakip girince çekiciliği azalır, fikrin kendisi ise aynı kalır.
 
-Kaynak: Video 3. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 6.
+Kaynak: Video 3. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 6, deneme 8.
 
 </details>
 
-## Soru 4
+## Soru 3
 
-**Kaç kez soruldu:** 3/7 deneme
+**Kaç kez soruldu:** 4/8 deneme
 
 A student says that a hotel on Mars is already an entrepreneurial opportunity, because many people have had the idea and it is clearly exciting. What does the lecture on entrepreneurial opportunities say is still missing?
 
@@ -90,6 +67,29 @@ A student says that a hotel on Mars is already an entrepreneurial opportunity, b
 
 Bir fikir heyecan verici ve yaygın olsa da tek başına fırsat değildir. Fırsat olması için ödeme yapmaya istekli müşteriler ile değeri sunacak emek ve bilgi birikimi gerekir.
 
-Kaynak: Video 3. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5.
+Kaynak: Video 3. Görüldüğü yer: derleme, deneme 2, deneme 4, deneme 5, deneme 8.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 4/8 deneme
+
+The lecture stresses maintaining an information asymmetry: keeping hidden the specific knowledge by which value is delivered and what delivering it costs. Why does this matter for an opportunity?
+
+- a) It legally prevents any competitor from entering the same market at all
+- b) It guarantees that customers will pay whatever price the founder chooses
+- c) It means customers fully understand the offer and so trust it more quickly
+- d) It lets the founder share costs openly to build trust with first customers
+- e) Without it, customers negotiate the price and competitors copy the offer
+
+<details>
+<summary>Cevap</summary>
+
+**e) Without it, customers negotiate the price and competitors copy the offer**
+
+Müşteri maliyeti bilirse fiyatı aşağı çeker; rakip işin nasıl yapıldığını bilirse kopyalar. Bu bilgiyi saklı tutmak fırsatı korur.
+
+Kaynak: Video 3. Görüldüğü yer: derleme, deneme 3, deneme 4, deneme 5, deneme 7, csehavuz.
 
 </details>

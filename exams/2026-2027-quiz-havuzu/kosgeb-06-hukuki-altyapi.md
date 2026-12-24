@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
 
 Limited şirkette yönetim ve temsil yetkisi kime aittir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S7; LMS Bölüm 6 S10. Görüldüğ�
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
 
 Aşağıdakilerden hangisi marka olabilir?
 
@@ -50,7 +50,30 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S10. Görüldüğü yer: derleme, de
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
+
+Aşağıdaki teşebbüslerden hangisini gerçek kişi tacirler kuramaz?
+
+- a) Faaliyet konusu bankacılık olan firma
+- b) Faaliyet konusu maden işletmesi olan firma
+- c) Faaliyet konusu ithalat olan firma
+- d) Faaliyet konusu su ticareti olan firma
+- e) Faaliyet konusu hayvan yetiştiriciliği olan firma
+
+<details>
+<summary>Cevap</summary>
+
+**a) Faaliyet konusu bankacılık olan firma**
+
+Türkiye'de banka, izin alınarak anonim şirket şeklinde kurulmak zorundadır; bu yüzden gerçek kişi tacir banka kuramaz. Diğer faaliyetler gerçek kişilere açıktır.
+
+Kaynak: Kitap s. 137, Kendimizi Sınayalım S2. Görüldüğü yer: derleme, deneme 8.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 1/8 deneme
 
 Aşağıdakilerden hangisi KOBİ olabilir?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 137, Kendimizi Sınayalım S5; LMS Bölüm 6 S1. Görüldüğü
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/7 deneme
+**Kaç kez soruldu:** 0/8 deneme
 
 Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?
 
@@ -94,9 +117,9 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 0/7 deneme
+**Kaç kez soruldu:** 0/8 deneme
 
 Aşağıdakilerden hangisi “basiretli davranma” kavramına en yakındır?
 
@@ -114,28 +137,5 @@ Aşağıdakilerden hangisi “basiretli davranma” kavramına en yakındır?
 Basiretli davranmak öngörülü, dikkatli ve ölçülü olmaktır. Risk almak veya cesur olmak bu kavramın karşılığı değildir.
 
 Kaynak: Kitap s. 138, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 6
-
-**Kaç kez soruldu:** 0/7 deneme
-
-Aşağıdaki teşebbüslerden hangisini gerçek kişi tacirler kuramaz?
-
-- a) Faaliyet konusu bankacılık olan firma
-- b) Faaliyet konusu maden işletmesi olan firma
-- c) Faaliyet konusu ithalat olan firma
-- d) Faaliyet konusu su ticareti olan firma
-- e) Faaliyet konusu hayvan yetiştiriciliği olan firma
-
-<details>
-<summary>Cevap</summary>
-
-**a) Faaliyet konusu bankacılık olan firma**
-
-Türkiye'de banka, izin alınarak anonim şirket şeklinde kurulmak zorundadır; bu yüzden gerçek kişi tacir banka kuramaz. Diğer faaliyetler gerçek kişilere açıktır.
-
-Kaynak: Kitap s. 137, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>

@@ -1,10 +1,10 @@
 # Bölüm 8: Pazarlama İlkeleri ve Yönetimi
 
-4 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Havuzun geneli: [README](README.md).
+5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/7 deneme
+**Kaç kez soruldu:** 2/8 deneme
 
 Döviz kurları, faiz, kredi, enflasyon oranları, büyüme verileri gibi makroekonomik göstergeler hangi çevre faktörünün kapsamına girmektedir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 185, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 2, de
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/7 deneme
+**Kaç kez soruldu:** 2/8 deneme
 
 Aşağıdakilerden hangisi pazarlama yönetimi sürecinin aşamalarından biri değildir?
 
@@ -44,13 +44,36 @@ Aşağıdakilerden hangisi pazarlama yönetimi sürecinin aşamalarından biri d
 
 Pazarlama yönetimi süreci analiz, planlama, uygulama ve kontrol aşamalarından oluşur. Tasarım bu aşamalardan biri değildir.
 
-Kaynak: Kitap s. 185, Kendimizi Sınayalım S2. Görüldüğü yer: derleme, deneme 5, deneme 7.
+Kaynak: Kitap s. 185, Kendimizi Sınayalım S2. Görüldüğü yer: derleme, deneme 5, deneme 7, csehavuz.
 
 </details>
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
+
+Aşağıdakilerden hangisi pazarlama karması bileşenlerinden biri değildir?
+
+- a) Tutundurma
+- b) Ürün
+- c) Fiyat
+- d) Ambalaj
+- e) Dağıtım
+
+<details>
+<summary>Cevap</summary>
+
+**d) Ambalaj**
+
+Pazarlama karması dört bileşenden oluşur: ürün, fiyat, dağıtım ve tutundurma. Ambalaj ayrı bir bileşen değildir, ürünün parçasıdır.
+
+Kaynak: Kitap s. 186, Kendimizi Sınayalım S9. Görüldüğü yer: deneme 8.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 0/8 deneme
 
 İşletmenin sadece pazarın bir bölümüne yönelerek orada üstünlüğü ele geçirmeye yönelmesi hangi hedef pazar stratejisini ifade etmektedir?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 186, Kendimizi Sınayalım S7; LMS Bölüm 8 S10. Görüldüğ�
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/7 deneme
+**Kaç kez soruldu:** 0/8 deneme
 
 Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildir?
 

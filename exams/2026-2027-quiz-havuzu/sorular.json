@@ -2594,7 +2594,8 @@
    "why": "Marka koruması 10 yıldır ve yenilenebilir. Süre dolduktan sonra da altı ay içinde yenileme başvurusu yapılabilir. Marka, patente veya faydalı modele dönüştürülemez.",
    "ref": "Kitap s. 312, Kendimizi Sınayalım S3; LMS Bölüm 13 S2",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 8"
    ]
   },
   {
@@ -3252,25 +3253,6 @@
   },
   {
    "id": "q151",
-   "topic": "kosgeb-13",
-   "lang": "tr",
-   "stem": "Bir firmanın mevcut durumda kullandığı Markaya ilişkin koruma süresi sona ermiştir (başvuru tarihinden itibaren 10 yıl geçmiştir). Mevcut Markası ile çalışmalarına devam etmeyi planlayan firmaya bu durumda nasıl bir strateji izlemesi önerilir?",
-   "options": [
-    "Markasını başka bir firmaya devretmelidir.",
-    "Markasını Faydalı Modele dönüştürerek Faydalı Model başvurusunda bulunmalıdır.",
-    "Markasının tescilini yenilemek üzere altı aylık süre içerisinde başvuruda bulunmalıdır.",
-    "Markasını Patente dönüştürerek Patent başvurusunda bulunmalıdır.",
-    "Korumasız olarak Markasını kullanmaya devam etmelidir."
-   ],
-   "answer": 2,
-   "why": "Marka başvuru tarihinden itibaren 10 yıl korunur ve onar yıllık dönemlerle yenilenebilir. Süre bittikten sonra altı ay içinde yenilenmeyen marka hükümsüz sayılır. Marka, patente veya faydalı modele dönüştürülemez.",
-   "ref": "Kitap s. 312, Kendimizi Sınayalım S3; LMS Bölüm 13 S2",
-   "sources": [
-    "deneme 8"
-   ]
-  },
-  {
-   "id": "q152",
    "topic": "kosgeb-07",
    "lang": "tr",
    "stem": "“Girişimcinin öngörülebilir olması” aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?",
@@ -3289,7 +3271,7 @@
    ]
   },
   {
-   "id": "q153",
+   "id": "q152",
    "topic": "kosgeb-08",
    "lang": "tr",
    "stem": "Aşağıdakilerden hangisi pazarlama karması bileşenlerinden biri değildir?",
@@ -3308,7 +3290,7 @@
    ]
   },
   {
-   "id": "q154",
+   "id": "q153",
    "topic": "kosgeb-09",
    "lang": "tr",
    "stem": "Business Networking Akademi araştırmalarına göre insanlar ilişkilerini yönetmediklerinde cep telefonlarına kayıtlı kişilerin en fazla yüzde kaçıyla görüşürler?",
@@ -3327,7 +3309,7 @@
    ]
   },
   {
-   "id": "q155",
+   "id": "q154",
    "topic": "kosgeb-10",
    "lang": "tr",
    "stem": "I. bilanço\nII. gelir tablosu\nIII. nakit akış tablosu\nIV. özkaynak değişim tablosu\nV. dipnotlar\nYukarıdakilerden hangisinde temel finansal tablolar seti doğru sıralanmıştır?",

@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 4/7 deneme
+**Kaç kez soruldu:** 5/8 deneme
 
 Amsterdam Airport Schiphol told the founder of a snow-compressing machine that the technology was good but the runway machine in the first sketch was not. What distinction does the interview draw from this?
 
@@ -21,13 +21,13 @@ Amsterdam Airport Schiphol told the founder of a snow-compressing machine that t
 
 Havalimanı teknolojiyi beğenmiş, etrafında kurgulanan makineyi beğenmemiştir. Teknolojinin ayrıca müşterinin koşullarına uygun bir ürüne dönüştürülmesi gerekir.
 
-Kaynak: Video 6. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 6.
+Kaynak: Video 6. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 3, deneme 6, deneme 8.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 3/7 deneme
+**Kaç kez soruldu:** 3/8 deneme
 
 A ticketing start-up serves theatre, business events, festivals and sports, and all four use the same basic ticketing and registration product. Why does it still treat them as four separate segments?
 

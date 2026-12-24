@@ -1,10 +1,10 @@
 # Bölüm 7: Girişimin Etik Temelleri
 
-6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/07-girisimin-etik-temelleri.md). Havuzun geneli: [README](README.md).
+7 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/07-girisimin-etik-temelleri.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/7 deneme
+**Kaç kez soruldu:** 2/8 deneme
 
 Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
 
@@ -21,13 +21,13 @@ Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bi
 
 Girişimin etik temelleri ahlaki değerlere ve hukuk normlarına dayanır. Sosyal ve bireysel sorumluluklar bu temelin üzerine kurulur.
 
-Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme, deneme 5, deneme 6.
+Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme, deneme 5, deneme 6, csehavuz.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
 
 Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
 
 Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın düzenlenmesine yönelik kurallara işaret etmektedir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, den
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
 
 “Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?
 
@@ -96,7 +96,30 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 4.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
+
+“Girişimcinin öngörülebilir olması” aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
+
+- a) Güvenilirlik
+- b) Adil olma
+- c) Dürüstlük
+- d) Sorumluluk bilinci
+- e) Kaynakları etkin kullanma
+
+<details>
+<summary>Cevap</summary>
+
+**a) Güvenilirlik**
+
+Güvenilirlik girişimciyi öngörülebilir kılar; öngörülebilirlik de müşteri, çalışan ve tedarikçiyle ilişkilerde güven yaratır.
+
+Kaynak: Kitap s. 153, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 8.
+
+</details>
+
+## Soru 6
+
+**Kaç kez soruldu:** 0/8 deneme
 
 Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zamanında ödeme sorumluluğu aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 
@@ -117,9 +140,9 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 6
+## Soru 7
 
-**Kaç kez soruldu:** 0/7 deneme
+**Kaç kez soruldu:** 0/8 deneme
 
 Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim, tedarik pazarlama ve satış sonrası hizmetleri hangi sorumluluk alanı içerisinde yer almaktadır?
 

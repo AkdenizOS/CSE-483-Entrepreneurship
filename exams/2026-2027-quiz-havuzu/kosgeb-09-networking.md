@@ -1,10 +1,10 @@
 # Bölüm 9: Networking (Ağ Kurma)
 
-4 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/09-networking.md). Havuzun geneli: [README](README.md).
+5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/ileri/09-networking.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
 
 Aşağıdakilerden hangisi girişimcinin iki kişiyi tanıştırmasıyla ilgili doğru değildir?
 
@@ -27,7 +27,30 @@ Kaynak: Kitap s. 217, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/7 deneme
+**Kaç kez soruldu:** 1/8 deneme
+
+Business Networking Akademi araştırmalarına göre insanlar ilişkilerini yönetmediklerinde cep telefonlarına kayıtlı kişilerin en fazla yüzde kaçıyla görüşürler?
+
+- a) %1
+- b) %100
+- c) %25
+- d) %70
+- e) %5
+
+<details>
+<summary>Cevap</summary>
+
+**e) %5**
+
+Kitaba göre insanlar bir ay içinde telefonlarına kayıtlı kişilerin %5'inden azıyla iletişim kurar: 500 kişilik rehberde en fazla 25 kişi. "25" sayısı yüzünden %25 şıkkı karıştırılabilir.
+
+Kaynak: Kitap s. 216, Kendimizi Sınayalım S5; LMS Bölüm 9 S5. Görüldüğü yer: deneme 8.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 0/8 deneme
 
 Aşağıdakilerden hangisi girişimcinin sosyal ağlarda etkili bir çevre oluşturmasıyla ilgili doğru değildir?
 
@@ -48,9 +71,9 @@ Kaynak: Kitap s. 217, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 3
+## Soru 4
 
-**Kaç kez soruldu:** 0/7 deneme
+**Kaç kez soruldu:** 0/8 deneme
 
 I- Tanınmak  
 II- Zaman kazanmak  
@@ -76,9 +99,9 @@ Kaynak: Kitap s. 216, Kendimizi Sınayalım S3; LMS Bölüm 9 S9. Görüldüğü
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/7 deneme
+**Kaç kez soruldu:** 0/8 deneme
 
 “Paydaşların hepsi önemlidir. Ancak bir tanesi, girişimin geleceğini daha çok etkiler.” Bu paydaş, aşağıdakilerden hangisidir?
 
