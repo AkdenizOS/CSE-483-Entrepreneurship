@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 Limited şirkette yönetim ve temsil yetkisi kime aittir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S7; LMS Bölüm 6 S10. Görüldüğ�
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Sermayenin taahhüt edilmesinden aşağıdakilerden hangisi anlaşılmaz?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdakilerden hangisi marka olabilir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S10. Görüldüğü yer: derleme.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdakilerden hangisi “basiretli davranma” kavramına en yakındır?
 
@@ -96,7 +96,7 @@ Kaynak: Kitap s. 138, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdaki teşebbüslerden hangisini gerçek kişi tacirler kuramaz?
 

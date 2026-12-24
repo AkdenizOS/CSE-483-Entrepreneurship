@@ -1,10 +1,10 @@
 # Bölüm 1: Girişimcilikte Temel Kavramlar
 
-3 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Havuzun geneli: [README](README.md).
+4 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 Aşağıdakilerden hangisi başarılı bir girişimcinin sahip olması gereken en temel özelliklerinden biri değildir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S4. Görüldüğü yer: derleme, dene
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 Kişinin kendisinin ve ailesinin geleceğini güvence altına almak amacıyla girişimci olmaya karar vermesi hangi tür girişimcilik motivasyonunun kapsamına girmektedir?
 
@@ -50,7 +50,30 @@ Kaynak: Kitap s. 45, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 3.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
+
+Aşağıdakilerden hangisi yönetim fonksiyonlarından biri değildir?
+
+- a) Yürütme
+- b) Planlama
+- c) Örgütleme
+- d) Kontrol
+- e) Programlama
+
+<details>
+<summary>Cevap</summary>
+
+**e) Programlama**
+
+Kitaba göre yönetim fonksiyonları planlama, örgütleme, yürütme ve kontroldür. Programlama bu dört fonksiyondan biri değildir.
+
+Kaynak: Kitap s. 44, Kendimizi Sınayalım S3. Görüldüğü yer: deneme 4.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdakilerden hangisi girişimcilik sürecinin aşamaları arasında yer almamaktadır?
 

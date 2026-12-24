@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 2/4 deneme
+
+The founder of Tide Microfluidics developed a technology for making small particles during a PhD and was already in contact with pharmaceutical and food companies. According to the interview, what finally let the founder identify a clear market need for ultrasound contrast agents?
+
+- a) Publishing the PhD results in a leading scientific journal on particles
+- b) Working afterwards as a consultant inside a pharmaceutical company
+- c) Winning a university business plan competition after graduating
+- d) Surveying food companies about their need for even smaller particles
+- e) Licensing the technology to an established ultrasound manufacturer
+
+<details>
+<summary>Cevap</summary>
+
+**b) Working afterwards as a consultant inside a pharmaceutical company**
+
+Dışarıdan kurulan temaslar ihtiyacı netleştirmemişti. Bir ilaç şirketinin içinde danışman olarak çalışmak, kurucunun sorunu müşterinin gözünden görmesini sağladı.
+
+Kaynak: Video 2. Görüldüğü yer: derleme, deneme 3, deneme 4.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 1/4 deneme
 
 A founder got stuck in a Dutch train because of a few centimetres of snow, then watched a video of trucks clearing an airport runway and imagined one machine that clears and compresses the snow in a single pass. How does the interview classify where this idea came from?
 
@@ -25,9 +48,9 @@ Kaynak: Video 2. Görüldüğü yer: derleme, deneme 1.
 
 </details>
 
-## Soru 2
+## Soru 3
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 The snow-clearing founder argues that being a student while starting a company is a real advantage. What reason does the interview give?
 
@@ -45,28 +68,5 @@ The snow-clearing founder argues that being a student while starting a company i
 Öğrencinin işlerin nasıl "yapılması gerektiğine" dair yerleşik kalıpları ve kaybedecek şeyi azdır. Bu da alışılmadık çözümleri düşünmeyi ve denemeyi kolaylaştırır.
 
 Kaynak: Video 2. Görüldüğü yer: derleme, deneme 2.
-
-</details>
-
-## Soru 3
-
-**Kaç kez soruldu:** 1/3 deneme
-
-The founder of Tide Microfluidics developed a technology for making small particles during a PhD and was already in contact with pharmaceutical and food companies. According to the interview, what finally let the founder identify a clear market need for ultrasound contrast agents?
-
-- a) Publishing the PhD results in a leading scientific journal on particles
-- b) Working afterwards as a consultant inside a pharmaceutical company
-- c) Winning a university business plan competition after graduating
-- d) Surveying food companies about their need for even smaller particles
-- e) Licensing the technology to an established ultrasound manufacturer
-
-<details>
-<summary>Cevap</summary>
-
-**b) Working afterwards as a consultant inside a pharmaceutical company**
-
-Dışarıdan kurulan temaslar ihtiyacı netleştirmemişti. Bir ilaç şirketinin içinde danışman olarak çalışmak, kurucunun sorunu müşterinin gözünden görmesini sağladı.
-
-Kaynak: Video 2. Görüldüğü yer: derleme, deneme 3.
 
 </details>

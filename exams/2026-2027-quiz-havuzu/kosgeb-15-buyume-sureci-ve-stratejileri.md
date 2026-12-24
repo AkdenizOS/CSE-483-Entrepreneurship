@@ -4,7 +4,30 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 2/4 deneme
+
+Firmanın "faaliyette bulunduğu mevcut iş alanları içinde veya benzer konularda yeni işlere girişmesi" durumunda firmanın hangi büyüme stratejisini uyguladığını iddia edebiliriz?
+
+- a) İşbirliği stratejisi
+- b) Yatay büyüme stratejisi
+- c) İlgili çeşitlendirme stratejisi
+- d) İlgisiz çeşitlendirme stratejisi
+- e) Dikey büyüme stratejisi
+
+<details>
+<summary>Cevap</summary>
+
+**c) İlgili çeşitlendirme stratejisi**
+
+Mevcut işe benzer alanlarda yeni işlere girmek ilgili çeşitlendirmedir. Yeni işin mevcut işle bağı olmasaydı ilgisiz çeşitlendirme, tedarikçinin veya dağıtıcının işine girilseydi dikey büyüme olurdu.
+
+Kaynak: Kitap s. 355, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, deneme 3, deneme 4.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 1/4 deneme
 
 Aşağıdakilerden hangisi imtiyaz verme yönteminin sağlıklı işlemesi için imtiyaz veren ve alanın dikkat etmesi gereken belli başlı unsurlardan değildir?
 
@@ -25,32 +48,9 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S10. Görüldüğü yer: derleme, de
 
 </details>
 
-## Soru 2
-
-**Kaç kez soruldu:** 1/3 deneme
-
-Firmanın "faaliyette bulunduğu mevcut iş alanları içinde veya benzer konularda yeni işlere girişmesi" durumunda firmanın hangi büyüme stratejisini uyguladığını iddia edebiliriz?
-
-- a) İşbirliği stratejisi
-- b) Yatay büyüme stratejisi
-- c) İlgili çeşitlendirme stratejisi
-- d) İlgisiz çeşitlendirme stratejisi
-- e) Dikey büyüme stratejisi
-
-<details>
-<summary>Cevap</summary>
-
-**c) İlgili çeşitlendirme stratejisi**
-
-Mevcut işe benzer alanlarda yeni işlere girmek ilgili çeşitlendirmedir. Yeni işin mevcut işle bağı olmasaydı ilgisiz çeşitlendirme, tedarikçinin veya dağıtıcının işine girilseydi dikey büyüme olurdu.
-
-Kaynak: Kitap s. 355, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, deneme 3.
-
-</details>
-
 ## Soru 3
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 X işletmesinin resmi bir örgüt yapısının ve pek çok örgütsel sistemlerin de oluşturulmaya başlandığı bilinmektedir. ayrıca işletmenin, muhasebe, üretim, insan kaynakları, satın alma ve pazarlama sistemlerinin de kurulmaya başlandığı bilinmektedir. diğer taraftan iletişimin resmileşmeye ve kurumsallaşmaya başlamıştır.  
 Bu ifadelerden hareketle ilgili işletme için aşağıdakilerden hangisi söylenebilir?
@@ -74,7 +74,7 @@ Kaynak: Kitap metni s. 345. Görüldüğü yer: deneme 3.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 Firmaların gelişmiş ülkedeki teknolojisi ve yetkinlikleri daha gelişmiş bir firmanın, iş gücü ve diğer kaynakların daha ucuz olduğu gelişmekte olan bir ülkede faaliyet gösteren bir firma ile üretim yapmak üzere yeteneklerini birleştirme yoluyla uluslararası pazarlara açılma stratejisi hangisidir?
 
@@ -97,7 +97,7 @@ Kaynak: Kitap metni s. 352; LMS Bölüm 15 S2. Görüldüğü yer: deneme 3.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 Uluslararası pazarlara ilk defa girecek hızla büyüyen şirket için en az riskli ve maliyetli metod aşağıdakilerden hangisidir?
 
@@ -120,7 +120,30 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S8. Görüldüğü yer: deneme 3.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
+
+Aşağıdakilerden hangisi uluslararası pazarlarda faaliyet göstermek için kullanılan yöntemlerden biri değildir?
+
+- a) şirket birleşmeleri ve satın alma
+- b) ihracat
+- c) doğrudan yatırım
+- d) lisans sözleşmeleri
+- e) ürün çeşidini artırmak
+
+<details>
+<summary>Cevap</summary>
+
+**e) ürün çeşidini artırmak**
+
+İhracat, lisans sözleşmesi, doğrudan yatırım ile birleşme ve satın alma yabancı pazara giriş yollarıdır. Ürün çeşidini artırmak ise tamamen iç pazarda da yapılabilir; bu yüzden bir giriş yöntemi değildir.
+
+Kaynak: Kitap metni s. 352. Görüldüğü yer: derleme, deneme 4.
+
+</details>
+
+## Soru 7
+
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdakilerden hangisi büyümenin yönetimi ile ilgili doğru değildir?
 
@@ -141,9 +164,9 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 7
+## Soru 8
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 “İki veya daha fazla bağımsız işletmenin ortak stratejik amaçlar doğrultusunda oluşturduğu, her bir üyenin kimliklerini/ özerkliklerini koruduğu ancak her bir üyeye mülkiyet, operasyonel sorumluluklar ve finansal riskler ve ödüller veren bağımsız bir işletmenin kurulması” olarak tanımlanan işbirliği türü aşağıdakilerden hangisidir?
 
@@ -164,9 +187,9 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 8
+## Soru 9
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Yeni ve küçük işletmelerin büyümesinde etkili olan girişimcilik yönelimini oluşturan unsurlar hangileridir?
 
@@ -187,9 +210,9 @@ Kaynak: Kitap s. 354, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 9
+## Soru 10
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 I. maliyet liderliği  
 II. iletişim ağını genişletme  
@@ -214,32 +237,9 @@ Kaynak: Kitap metni s. 343. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 10
-
-**Kaç kez soruldu:** 0/3 deneme
-
-Aşağıdakilerden hangisi uluslararası pazarlarda faaliyet göstermek için kullanılan yöntemlerden biri değildir?
-
-- a) şirket birleşmeleri ve satın alma
-- b) ihracat
-- c) doğrudan yatırım
-- d) lisans sözleşmeleri
-- e) ürün çeşidini artırmak
-
-<details>
-<summary>Cevap</summary>
-
-**e) ürün çeşidini artırmak**
-
-İhracat, lisans sözleşmesi, doğrudan yatırım ile birleşme ve satın alma yabancı pazara giriş yollarıdır. Ürün çeşidini artırmak ise tamamen iç pazarda da yapılabilir; bu yüzden bir giriş yöntemi değildir.
-
-Kaynak: Kitap metni s. 352. Görüldüğü yer: derleme.
-
-</details>
-
 ## Soru 11
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Porter'a göre bir sektörde beş unsur, firmalar tarafından dikkate alınmalı ve analiz edilmelidir; aşağıdakilerden hangisi bunlardan biri değildir?
 
@@ -262,7 +262,7 @@ Kaynak: Kitap metni s. 342; LMS Bölüm 15 S9. Görüldüğü yer: derleme.
 
 ## Soru 12
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Farklılaştırma stratejisinin temel amacı aşağıdakilerden hangisidir?
 
@@ -285,7 +285,7 @@ Kaynak: Kitap metni s. 343. Görüldüğü yer: derleme.
 
 ## Soru 13
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde yaşadığı kriz aşamalarından biri değildir?
 

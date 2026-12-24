@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/3 deneme
+**Kaç kez soruldu:** 3/4 deneme
 
 The founder of Zappos photographed shoes in local stores, put the pictures online, and only bought and shipped a pair when an order came in. From a lean startup perspective, what was this testing?
 
@@ -21,13 +21,13 @@ The founder of Zappos photographed shoes in local stores, put the pictures onlin
 
 Ayakkabıyı ancak sipariş gelince satın almak stok, depo veya yazılım gerektirmiyordu. Böylece en riskli varsayım, yani insanların internetten ayakkabı alıp almayacağı, en az çabayla test edildi.
 
-Kaynak: Video 8. Görüldüğü yer: derleme, deneme 1, deneme 2.
+Kaynak: Video 8. Görüldüğü yer: derleme, deneme 1, deneme 2, deneme 4.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 2/3 deneme
+**Kaç kez soruldu:** 3/4 deneme
 
 A team puts up a landing page that describes its planned product and counts how many visitors sign up for more information. What is the logic behind using a landing page as an MVP?
 
@@ -44,13 +44,13 @@ A team puts up a landing page that describes its planned product and counts how 
 
 Kayıt olmak neredeyse bedavadır. İnsanlar bunu bile yapmıyorsa ileride ödeme yapmaları pek olası değildir; bu yüzden sayfa ilgiyi ucuza test eder.
 
-Kaynak: Video 8. Görüldüğü yer: derleme, deneme 2, deneme 3.
+Kaynak: Video 8. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 4.
 
 </details>
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 The lecture defines a minimum viable product as a prototype with a minimum feature set that addresses the right set of problems. What does it name as the main goal of an MVP?
 
@@ -73,7 +73,7 @@ Kaynak: Video 8. Görüldüğü yer: derleme, deneme 3.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 Zappos and the early Airbnb are both MVPs in which customers receive a real solution that is delivered by human effort rather than technology. The lecture calls the first a Wizard of Oz MVP and the second a concierge MVP. What distinguishes the two?
 

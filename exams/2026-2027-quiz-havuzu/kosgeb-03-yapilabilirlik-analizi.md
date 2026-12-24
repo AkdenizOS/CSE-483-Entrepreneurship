@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 Girişimcilerin ilk heyecan aşamasından sonra vardıkları yerin adı hangisidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S6. Görüldüğü yer: deneme 1.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 İhtiyaç tiplerinden hangisi yenilikçi ürünler geliştirmek için en büyük fırsatı sunar?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Hangisi vizyoner kişilerin en belirgin ortak özelliğidir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 81, Kendimizi Sınayalım S3. Görüldüğü yer: derleme.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Hangisi iş fikrinin finansal olarak değerlendirilmesi ile ilgili söylenemez?
 
@@ -98,7 +98,7 @@ Kaynak: Kitap s. 82, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Hangisi yapılabilirlik analizinin bileşenlerinden değildir?
 
@@ -121,7 +121,7 @@ Kaynak: Kitap s. 81, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdakilerden hangisi iş fikrinin başarısız olmasının sebeplerinden biri değildir?
 

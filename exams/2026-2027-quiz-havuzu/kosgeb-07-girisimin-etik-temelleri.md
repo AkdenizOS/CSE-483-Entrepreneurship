@@ -1,10 +1,10 @@
 # Bölüm 7: Girişimin Etik Temelleri
 
-5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/07-girisimin-etik-temelleri.md). Havuzun geneli: [README](README.md).
+6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/07-girisimin-etik-temelleri.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 Girişimlerin bireysel sorumluluğunu yerine getirmemesiyle birlikte ortaya çıkan toplumsal ve sosyal maliyetler aşağıdaki sorumluluk alanlarından hangisiyle ilgilidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 1.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın düzenlenmesine yönelik kurallara işaret etmektedir?
 
@@ -44,13 +44,36 @@ Aşağıdakilerden hangisi bireysel ve toplumsal anlamda gündelik yaşamın dü
 
 Ahlak, bireysel ve toplumsal gündelik yaşamı düzenleyen kurallar bütünüdür. Etik ise bu kuralları inceleyen felsefi alandır; bu yüzden kolayca karıştırılır.
 
-Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
+Kaynak: Kitap s. 152, Kendimizi Sınayalım S1. Görüldüğü yer: derleme, deneme 4.
 
 </details>
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
+
+“Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?
+
+- a) Kaynakları etkin kullanma
+- b) Sorumluluk bilinci
+- c) Güvenilirlik
+- d) Dürüstlük
+- e) Adil olma
+
+<details>
+<summary>Cevap</summary>
+
+**d) Dürüstlük**
+
+Kitap, emek vermeden haksız rekabete yol açan bu eylemleri dürüstlükten uzaklaşma olarak anlatır. "Haksız rekabet" ifadesi yüzünden "Adil olma" şıkkı kolayca karıştırılır; adil olma, insanlara emeğinin karşılığını vermekle ilgilidir.
+
+Kaynak: Kitap s. 153, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 4.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdakilerden hangisinde girişimin etik temellerini oluşturan unsurlar bir arada verilmiştir?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 152, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Girişimcinin tedarikçisine ve çalışanına emeğinin karşılığını zamanında ödeme sorumluluğu aşağıdaki etik ilkelerden hangisiyle açıklanmaktadır?
 
@@ -94,9 +117,9 @@ Kaynak: Kitap s. 153, Kendimizi Sınayalım S8. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Girişimlerin kendi çalışma konularına yönelik ürün geliştirme, üretim, tedarik pazarlama ve satış sonrası hizmetleri hangi sorumluluk alanı içerisinde yer almaktadır?
 

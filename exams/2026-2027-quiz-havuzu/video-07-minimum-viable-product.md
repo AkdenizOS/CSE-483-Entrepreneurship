@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/3 deneme
+**Kaç kez soruldu:** 3/4 deneme
 
 At BitSensor, a new feature such as hacker profiles is first released as a very small, unstable version, and only later does the team spend several weeks turning it into a stable part of the product. Why does the founder work this way?
 
@@ -21,13 +21,13 @@ At BitSensor, a new feature such as hacker profiles is first released as a very 
 
 Küçük bir ilk sürüm, müşterilerin özelliği kullanıp kullanmadığını ve nasıl kullandığını gösterir. Kararlı hale getirmek için gereken haftalar ancak işe yaradığı görülen özelliğe harcanır.
 
-Kaynak: Video 7. Görüldüğü yer: derleme, deneme 2, deneme 3.
+Kaynak: Video 7. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 4.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 A founder took a snow-clearing prototype to the Finnish Arctic Circle for two months, but no snow fell, the lake ice was too thin to drive on, the prototype was slow to set up, and the funding ran only until April. What lesson did the founder draw?
 

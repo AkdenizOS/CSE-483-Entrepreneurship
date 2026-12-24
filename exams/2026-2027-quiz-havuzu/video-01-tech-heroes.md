@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 2/4 deneme
 
 Studies compare how expert entrepreneurs, who have started several businesses, evaluate ideas with how first-time founders do. Where novices look mainly for novelty, what do the experts pay more attention to?
 
@@ -21,13 +21,13 @@ Studies compare how expert entrepreneurs, who have started several businesses, e
 
 Acemiler fikrin ne kadar yeni olduğuna bakar. Deneyimli girişimciler ise fikrin birinin gerçek sorununu çözüp çözmediğine ve ekosistemdeki bir ağa bağlanıp bağlanmadığına bakar.
 
-Kaynak: Video 1. Görüldüğü yer: derleme, deneme 1.
+Kaynak: Video 1. Görüldüğü yer: derleme, deneme 1, deneme 4.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 The lecture calls the entrepreneur as a heroic individual a myth, and notes that an investor's typical first question is "tell me more about your team." Beyond complementary skills, what deeper match does a founding team need to find?
 
@@ -50,7 +50,7 @@ Kaynak: Video 1. Görüldüğü yer: derleme, deneme 3.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 A research group has developed a new nanomaterial that could be used in health, industrial engineering or agriculture, but it does not yet know which customer need to serve. What does the lecture describe as the key task for an entrepreneur starting from this point?
 

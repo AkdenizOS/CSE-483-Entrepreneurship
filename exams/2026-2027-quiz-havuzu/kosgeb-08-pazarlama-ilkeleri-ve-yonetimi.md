@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 2/4 deneme
 
 Döviz kurları, faiz, kredi, enflasyon oranları, büyüme verileri gibi makroekonomik göstergeler hangi çevre faktörünün kapsamına girmektedir?
 
@@ -21,13 +21,13 @@ Döviz kurları, faiz, kredi, enflasyon oranları, büyüme verileri gibi makroe
 
 Kur, faiz, kredi, enflasyon ve büyüme verileri PEST analizinin ekonomik başlığına girer.
 
-Kaynak: Kitap s. 185, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 2.
+Kaynak: Kitap s. 185, Kendimizi Sınayalım S4. Görüldüğü yer: deneme 2, deneme 4.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdakilerden hangisi pazarlama yönetimi sürecinin aşamalarından biri değildir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 185, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 İşletmenin sadece pazarın bir bölümüne yönelerek orada üstünlüğü ele geçirmeye yönelmesi hangi hedef pazar stratejisini ifade etmektedir?
 
@@ -73,7 +73,7 @@ Kaynak: Kitap s. 186, Kendimizi Sınayalım S7; LMS Bölüm 8 S10. Görüldüğ�
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/3 deneme
+**Kaç kez soruldu:** 0/4 deneme
 
 Aşağıdakilerden hangisi satış geliştirmenin avantajlarından biri değildir?
 

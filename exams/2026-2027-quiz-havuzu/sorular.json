@@ -3,7 +3,8 @@
   "derleme": "127 soruluk HTML çalışma sayfası; açıklamaların çoğu buradan",
   "deneme 1": "25 soruluk Moodle denemesi, doğru cevapları görünür",
   "deneme 2": "25 soruluk Moodle denemesi, doğru cevapları görünür",
-  "deneme 3": "25 soruluk Moodle denemesi, doğru cevapları işaretli"
+  "deneme 3": "25 soruluk Moodle denemesi, doğru cevapları işaretli",
+  "deneme 4": "25 soruluk Moodle denemesi, doğru cevapları işaretli"
  },
  "topics": [
   {
@@ -228,7 +229,8 @@
    "ref": "Video 1",
    "sources": [
     "derleme",
-    "deneme 1"
+    "deneme 1",
+    "deneme 4"
    ]
   },
   {
@@ -328,7 +330,8 @@
    "ref": "Video 2",
    "sources": [
     "derleme",
-    "deneme 3"
+    "deneme 3",
+    "deneme 4"
    ]
   },
   {
@@ -390,7 +393,8 @@
    "ref": "Video 3",
    "sources": [
     "derleme",
-    "deneme 2"
+    "deneme 2",
+    "deneme 4"
    ]
   },
   {
@@ -410,7 +414,8 @@
    "ref": "Video 3",
    "sources": [
     "derleme",
-    "deneme 3"
+    "deneme 3",
+    "deneme 4"
    ]
   },
   {
@@ -431,7 +436,8 @@
    "sources": [
     "derleme",
     "deneme 2",
-    "deneme 3"
+    "deneme 3",
+    "deneme 4"
    ]
   },
   {
@@ -472,7 +478,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 2"
+    "deneme 2",
+    "deneme 4"
    ]
   },
   {
@@ -552,7 +559,8 @@
    "why": "Temel ürün aynıdır, ancak her segmente ulaşma, satış yapma ve sunulan özellikler farklıdır. Örneğin koltuk seçimi tiyatroda önemlidir, festivalde değildir. Onları ayrı segment yapan bu farklardır.",
    "ref": "Video 6",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 4"
    ]
   },
   {
@@ -573,7 +581,8 @@
    "sources": [
     "derleme",
     "deneme 2",
-    "deneme 3"
+    "deneme 3",
+    "deneme 4"
    ]
   },
   {
@@ -614,7 +623,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 2"
+    "deneme 2",
+    "deneme 4"
    ]
   },
   {
@@ -635,7 +645,8 @@
    "sources": [
     "derleme",
     "deneme 2",
-    "deneme 3"
+    "deneme 3",
+    "deneme 4"
    ]
   },
   {
@@ -696,7 +707,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 3"
+    "deneme 3",
+    "deneme 4"
    ]
   },
   {
@@ -737,7 +749,8 @@
    "ref": "Video 9",
    "sources": [
     "derleme",
-    "deneme 2"
+    "deneme 2",
+    "deneme 4"
    ]
   },
   {
@@ -778,7 +791,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 2"
+    "deneme 2",
+    "deneme 4"
    ]
   },
   {
@@ -860,7 +874,8 @@
    "ref": "Video 11",
    "sources": [
     "derleme",
-    "deneme 1"
+    "deneme 1",
+    "deneme 4"
    ]
   },
   {
@@ -880,7 +895,8 @@
    "ref": "Video 11",
    "sources": [
     "derleme",
-    "deneme 2"
+    "deneme 2",
+    "deneme 4"
    ]
   },
   {
@@ -921,7 +937,8 @@
    "ref": "Video 12",
    "sources": [
     "derleme",
-    "deneme 1"
+    "deneme 1",
+    "deneme 4"
    ]
   },
   {
@@ -943,7 +960,8 @@
     "derleme",
     "deneme 1",
     "deneme 2",
-    "deneme 3"
+    "deneme 3",
+    "deneme 4"
    ]
   },
   {
@@ -963,7 +981,8 @@
    "ref": "Video 15",
    "sources": [
     "derleme",
-    "deneme 2"
+    "deneme 2",
+    "deneme 4"
    ]
   },
   {
@@ -1652,7 +1671,8 @@
    "why": "Ahlak, bireysel ve toplumsal gündelik yaşamı düzenleyen kurallar bütünüdür. Etik ise bu kuralları inceleyen felsefi alandır; bu yüzden kolayca karıştırılır.",
    "ref": "Kitap s. 152, Kendimizi Sınayalım S1",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 4"
    ]
   },
   {
@@ -1728,7 +1748,8 @@
    "why": "Kur, faiz, kredi, enflasyon ve büyüme verileri PEST analizinin ekonomik başlığına girer.",
    "ref": "Kitap s. 185, Kendimizi Sınayalım S4",
    "sources": [
-    "deneme 2"
+    "deneme 2",
+    "deneme 4"
    ]
   },
   {
@@ -2665,7 +2686,8 @@
    "ref": "Kitap s. 355, Kendimizi Sınayalım S7",
    "sources": [
     "derleme",
-    "deneme 3"
+    "deneme 3",
+    "deneme 4"
    ]
   },
   {
@@ -2817,7 +2839,8 @@
    "why": "İhracat, lisans sözleşmesi, doğrudan yatırım ile birleşme ve satın alma yabancı pazara giriş yollarıdır. Ürün çeşidini artırmak ise tamamen iç pazarda da yapılabilir; bu yüzden bir giriş yöntemi değildir.",
    "ref": "Kitap metni s. 352",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 4"
    ]
   },
   {
@@ -2932,6 +2955,63 @@
    "ref": "Kitap s. 370, Kendimizi Sınayalım S9",
    "sources": [
     "derleme"
+   ]
+  },
+  {
+   "id": "q141",
+   "topic": "kosgeb-07",
+   "lang": "tr",
+   "stem": "“Bir girişimci çabası olmaksızın marka, ambalaj, reklam ve benzeri yollarla haksız rekabete yol açacak eylemlere girişebilir.” ifadesi aşağıdaki etik ilkelerden hangisine ters düşmektedir?",
+   "options": [
+    "Kaynakları etkin kullanma",
+    "Sorumluluk bilinci",
+    "Güvenilirlik",
+    "Dürüstlük",
+    "Adil olma"
+   ],
+   "answer": 3,
+   "why": "Kitap, emek vermeden haksız rekabete yol açan bu eylemleri dürüstlükten uzaklaşma olarak anlatır. \"Haksız rekabet\" ifadesi yüzünden \"Adil olma\" şıkkı kolayca karıştırılır; adil olma, insanlara emeğinin karşılığını vermekle ilgilidir.",
+   "ref": "Kitap s. 153, Kendimizi Sınayalım S7",
+   "sources": [
+    "deneme 4"
+   ]
+  },
+  {
+   "id": "q142",
+   "topic": "kosgeb-12",
+   "lang": "tr",
+   "stem": "Aşağıdaki yenilik stratejilerinin hangisinde daha önce başkaları tarafından geliştirilen yeniliklerden ziyade öncü olan yenilikleri ortaya çıkarmaya yönelme söz konusudur?",
+   "options": [
+    "İlerleme stratejisi",
+    "Maliyet minimizasyonu stratejisi",
+    "Savunma stratejisi",
+    "Yakalama stratejisi",
+    "Sürdürme stratejisi"
+   ],
+   "answer": 0,
+   "why": "İlerleme stratejisini yenilikte öncü olan işletmeler izler; pazara sunulan yeni ürünlerin ilk kaynağı genellikle onlardır. Yakalama stratejisi ise başkalarının yeniliğini takip eder.",
+   "ref": "Kitap s. 295, Kendimizi Sınayalım S10; LMS Bölüm 12 S3",
+   "sources": [
+    "deneme 4"
+   ]
+  },
+  {
+   "id": "q143",
+   "topic": "kosgeb-01",
+   "lang": "tr",
+   "stem": "Aşağıdakilerden hangisi yönetim fonksiyonlarından biri değildir?",
+   "options": [
+    "Yürütme",
+    "Planlama",
+    "Örgütleme",
+    "Kontrol",
+    "Programlama"
+   ],
+   "answer": 4,
+   "why": "Kitaba göre yönetim fonksiyonları planlama, örgütleme, yürütme ve kontroldür. Programlama bu dört fonksiyondan biri değildir.",
+   "ref": "Kitap s. 44, Kendimizi Sınayalım S3",
+   "sources": [
+    "deneme 4"
    ]
   }
  ]

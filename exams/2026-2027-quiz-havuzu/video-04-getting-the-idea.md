@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/3 deneme
+**Kaç kez soruldu:** 3/4 deneme
 
 A building could save about 10% on energy costs by installing many more temperature sensors. According to the founder of Nowi, why did many early Internet of Things projects like this fail to deliver on their promise?
 
@@ -21,13 +21,13 @@ A building could save about 10% on energy costs by installing many more temperat
 
 Çok sayıda sensör, çok sayıda pil demektir. Pilleri birkaç ayda bir değiştirmek, sağlanan %10 enerji tasarrufundan pahalıya geldiği için iş mantığı çökmüştür.
 
-Kaynak: Video 4. Görüldüğü yer: derleme, deneme 2, deneme 3.
+Kaynak: Video 4. Görüldüğü yer: derleme, deneme 2, deneme 3, deneme 4.
 
 </details>
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/3 deneme
+**Kaç kez soruldu:** 1/4 deneme
 
 BitSensor's technology detects hackers by watching how an application itself is attacked, and it is offered as a cloud service. Before building a company around it, what did the founders need to validate first?
 
