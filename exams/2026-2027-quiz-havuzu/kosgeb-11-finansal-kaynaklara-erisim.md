@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
 
 Girişimcinin bir grup insan tarafından internet aracılığıyla finanse edilmesine ne denir?
 
@@ -27,7 +27,30 @@ Kaynak: Kitap s. 270, Kendimizi Sınayalım S8. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
+
+Aşağıdakilerden hangisi özsermaye bulmaya yönelik finansman türlerindendir?
+
+- a) faktoring
+- b) banka kredileri
+- c) melek yatırımcılar
+- d) finansal kiralama
+- e) spontan finansman
+
+<details>
+<summary>Cevap</summary>
+
+**c) melek yatırımcılar**
+
+Melek yatırımcılar şirketten pay karşılığında para verir; bu özsermayedir. Banka kredisi, finansal kiralama ve spontan finansman (ör. satıcı kredisi) borç doğurur, faktoring ise alacakları nakde çevirir.
+
+Kaynak: Kitap metni s. 255. Görüldüğü yer: derleme, deneme 6.
+
+</details>
+
+## Soru 3
+
+**Kaç kez soruldu:** 0/6 deneme
 
 Girişimcinin sattığı mal veya hizmetin bedelinin ödeme vadesinin, girişimcinin faaliyetlerini yürütmek üzere satın aldığı mal veya hizmetin ödeme vadesinden fazla olması neticesinde daha fazla fon ihtiyacının doğması durumunu ifade eden kavram aşağıdakilerden hangisidir?
 
@@ -48,9 +71,9 @@ Kaynak: Kitap metni s. 252; LMS Bölüm 11 S6. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 3
+## Soru 4
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Kısa vadeli krediler daha çok hangi amaçla kullanılmalıdır?
 
@@ -71,9 +94,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi özsermaye ile finansman çeşitlerindendir?
 
@@ -94,9 +117,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 İlgili şirketin, girişimcinin ihtiyaç duyduğu bir makine, techizat veya gayrimenkulü satın alıp kullanımını dönemlik kira ödemeleri karşılığında girişimciye vermesi ve sözleşme dönemi sonunda mülkiyetin sembolik bir bedelle veya bedelsiz olarak girişimciye devredilmesi işlemini ifade eden finansman türü aşağıdakilerden hangisidir?
 
@@ -117,9 +140,9 @@ Kaynak: Kitap metni s. 262. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 6
+## Soru 7
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Nakit girişi düzenli olan işletmeler, ne tür banka kredisi kullanmalıdır?
 
@@ -140,9 +163,9 @@ Kaynak: Kitap s. 269, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 7
+## Soru 8
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Risk (girişim) sermayesi daha çok ne amaçla finansman sağlar?
 
@@ -163,9 +186,9 @@ Kaynak: Kitap s. 270, Kendimizi Sınayalım S10; LMS Bölüm 11 S1. Görüldüğ
 
 </details>
 
-## Soru 8
+## Soru 9
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değildir?
 
@@ -183,28 +206,5 @@ Aşağıdakilerden hangisi borçla finansmanın girişimciye faydalarından değ
 Borç arttıkça riskin artması doğru bir ifadedir, ancak fayda değil sakıncadır: işler kötü gitse de faiz ve anapara ödenmek zorundadır. Diğer seçenekler borçla finansmanın avantajlarıdır.
 
 Kaynak: Kitap s. 269, Kendimizi Sınayalım S1. Görüldüğü yer: derleme.
-
-</details>
-
-## Soru 9
-
-**Kaç kez soruldu:** 0/5 deneme
-
-Aşağıdakilerden hangisi özsermaye bulmaya yönelik finansman türlerindendir?
-
-- a) faktoring
-- b) banka kredileri
-- c) melek yatırımcılar
-- d) finansal kiralama
-- e) spontan finansman
-
-<details>
-<summary>Cevap</summary>
-
-**c) melek yatırımcılar**
-
-Melek yatırımcılar şirketten pay karşılığında para verir; bu özsermayedir. Banka kredisi, finansal kiralama ve spontan finansman (ör. satıcı kredisi) borç doğurur, faktoring ise alacakları nakde çevirir.
-
-Kaynak: Kitap metni s. 255. Görüldüğü yer: derleme.
 
 </details>

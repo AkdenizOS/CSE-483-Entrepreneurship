@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi Kanvas İş Modelinin yapıtaşlarından değildir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 98, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi Müşteri Kesitleri tanımlamak için yaygın olarak kullanılan kriterlerden değildir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 98, Kendimizi Sınayalım S3; LMS Bölüm 4 S4. Görüldüğü 
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 “Alıcı ve satıcıları bir araya getirerek gerçekleşen işlemlerden komisyon almak.”  
 Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?
@@ -74,7 +74,7 @@ Kaynak: Kitap s. 99, Kendimizi Sınayalım S7. Görüldüğü yer: derleme.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Kişilik, İlgi alanları, Hobiler, Değerler gibi özelliklere göre yapılan müşteri kesitlerine ayırma aşağıdakilerden hangisine göre yapılmıştır?
 
@@ -97,7 +97,7 @@ Kaynak: Kitap s. 99, Kendimizi Sınayalım S4; LMS Bölüm 4 S2. Görüldüğü 
 
 ## Soru 5
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Kullanıcılardan ücret almak yerine onlara ürünlerini tanıtmak isteyen başkalarından gelir elde etmek.  
 Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?
@@ -121,7 +121,7 @@ Kaynak: Kitap s. 99, Kendimizi Sınayalım S8; LMS Bölüm 4 S10. Görüldüğü
 
 ## Soru 6
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Bir ürünü ucuza satarak başka bir ürünün düzenli olarak kullanılmasını ve oradan gelir elde edilmesini sağlamak.  
 Aşağıdakilerden hangisi yukarıda anlatılan fikrin gelir modelidir?

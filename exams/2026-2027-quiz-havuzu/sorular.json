@@ -5,7 +5,8 @@
   "deneme 2": "25 soruluk Moodle denemesi, doğru cevapları görünür",
   "deneme 3": "25 soruluk Moodle denemesi, doğru cevapları işaretli",
   "deneme 4": "25 soruluk Moodle denemesi, doğru cevapları işaretli",
-  "deneme 5": "25 soruluk Moodle denemesinin metin dökümü, doğru cevapları yazılı"
+  "deneme 5": "25 soruluk Moodle denemesinin metin dökümü, doğru cevapları yazılı",
+  "deneme 6": "20 soruluk metin dökümü, doğru cevapları yazılı; konu dağılımı 5 sorusu eksik bir denemeye uyuyor"
  },
  "topics": [
   {
@@ -272,7 +273,8 @@
    "ref": "Video 1",
    "sources": [
     "derleme",
-    "deneme 2"
+    "deneme 2",
+    "deneme 6"
    ]
   },
   {
@@ -313,7 +315,8 @@
    "sources": [
     "derleme",
     "deneme 2",
-    "deneme 5"
+    "deneme 5",
+    "deneme 6"
    ]
   },
   {
@@ -355,7 +358,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 3"
+    "deneme 3",
+    "deneme 6"
    ]
   },
   {
@@ -376,7 +380,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 2"
+    "deneme 2",
+    "deneme 6"
    ]
   },
   {
@@ -463,7 +468,8 @@
    "ref": "Video 4",
    "sources": [
     "derleme",
-    "deneme 1"
+    "deneme 1",
+    "deneme 6"
    ]
   },
   {
@@ -485,7 +491,8 @@
     "derleme",
     "deneme 1",
     "deneme 2",
-    "deneme 4"
+    "deneme 4",
+    "deneme 6"
    ]
   },
   {
@@ -547,7 +554,8 @@
     "derleme",
     "deneme 1",
     "deneme 2",
-    "deneme 3"
+    "deneme 3",
+    "deneme 6"
    ]
   },
   {
@@ -611,7 +619,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 5"
+    "deneme 5",
+    "deneme 6"
    ]
   },
   {
@@ -676,7 +685,8 @@
    "ref": "Video 8",
    "sources": [
     "derleme",
-    "deneme 3"
+    "deneme 3",
+    "deneme 6"
    ]
   },
   {
@@ -763,7 +773,8 @@
     "derleme",
     "deneme 2",
     "deneme 4",
-    "deneme 5"
+    "deneme 5",
+    "deneme 6"
    ]
   },
   {
@@ -783,7 +794,8 @@
    "ref": "Video 9",
    "sources": [
     "derleme",
-    "deneme 2"
+    "deneme 2",
+    "deneme 6"
    ]
   },
   {
@@ -890,7 +902,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 4"
+    "deneme 4",
+    "deneme 6"
    ]
   },
   {
@@ -955,7 +968,8 @@
    "sources": [
     "derleme",
     "deneme 1",
-    "deneme 4"
+    "deneme 4",
+    "deneme 6"
    ]
   },
   {
@@ -979,7 +993,8 @@
     "deneme 2",
     "deneme 3",
     "deneme 4",
-    "deneme 5"
+    "deneme 5",
+    "deneme 6"
    ]
   },
   {
@@ -1021,7 +1036,8 @@
    "sources": [
     "derleme",
     "deneme 3",
-    "deneme 5"
+    "deneme 5",
+    "deneme 6"
    ]
   },
   {
@@ -1712,7 +1728,8 @@
    "ref": "Kitap s. 152, Kendimizi Sınayalım S5",
    "sources": [
     "derleme",
-    "deneme 5"
+    "deneme 5",
+    "deneme 6"
    ]
   },
   {
@@ -2039,7 +2056,8 @@
    "why": "Net çalışma sermayesi, dönen varlıklar eksi kısa vadeli borçlardır. Cari oran da aynı iki kalemi karşılaştırdığı için bu konuda bilgi verir.",
    "ref": "Kitap s. 237, Kendimizi Sınayalım S10; LMS Bölüm 10 S5",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 6"
    ]
   },
   {
@@ -2268,7 +2286,8 @@
    "why": "Melek yatırımcılar şirketten pay karşılığında para verir; bu özsermayedir. Banka kredisi, finansal kiralama ve spontan finansman (ör. satıcı kredisi) borç doğurur, faktoring ise alacakları nakde çevirir.",
    "ref": "Kitap metni s. 255",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 6"
    ]
   },
   {
@@ -2787,7 +2806,8 @@
    "why": "Birçok küçük firmanın plan yapmaması, planlamanın onlara faydasız olduğu anlamına gelmez. Planlama yeteneği küçük işletmelerde de daha iyi performansla ilişkilidir; bu yüzden yanlış ifade budur.",
    "ref": "Kitap s. 355, Kendimizi Sınayalım S6",
    "sources": [
-    "derleme"
+    "derleme",
+    "deneme 6"
    ]
   },
   {
@@ -3076,6 +3096,26 @@
     "deneme 5"
    ],
    "note": "\"Dikey bütünleştirme gerçekleştirmiştir\" şıkkı da yanlış değildir, ama daha geneldir. Beklenen cevap yönü de söyleyen şıktır."
+  },
+  {
+   "id": "q146",
+   "topic": "kosgeb-02",
+   "lang": "tr",
+   "stem": "Aşağıdakilerden hangisi yanlıştır?",
+   "options": [
+    "Bir çok başarısız girişim ihtiyaç olmadığından değil parasızlıktan kapanmıştır.",
+    "Problem keşfetmek ve çözüm üretmek girişimcinin ilk adımıdır.",
+    "Bir çok başarılı girişim ilk günkü halini korumuştur.",
+    "İyi bir fikir bulduysak öncelikle test etmeliyiz.",
+    "Fırsatlar imkanlarla ve çevre şartlarıyla ilgilidir."
+   ],
+   "answer": 2,
+   "why": "Başarılı girişimler genellikle ilk günkü halinde kalmaz; pazardan öğrendikçe değişir ve evrim geçirir. Bu yüzden ilk günkü halini koruduklarını söyleyen ifade yanlıştır.",
+   "ref": "Kitap s. 59, Kendimizi Sınayalım S7",
+   "sources": [
+    "deneme 6"
+   ],
+   "note": "\"Parasızlıktan kapanmıştır\" şıkkı da tartışmalı görünür, ama kitabın anahtarı onu doğru ifade sayıyor."
   }
  ]
 }

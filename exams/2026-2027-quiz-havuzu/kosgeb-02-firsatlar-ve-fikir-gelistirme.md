@@ -1,10 +1,35 @@
 # Bölüm 2: Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme
 
-5 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md). Havuzun geneli: [README](README.md).
+6 soru. Konu anlatımı: [bölüm notu](../../kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md). Havuzun geneli: [README](README.md).
 
 ## Soru 1
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
+
+Aşağıdakilerden hangisi yanlıştır?
+
+- a) Bir çok başarısız girişim ihtiyaç olmadığından değil parasızlıktan kapanmıştır.
+- b) Problem keşfetmek ve çözüm üretmek girişimcinin ilk adımıdır.
+- c) Bir çok başarılı girişim ilk günkü halini korumuştur.
+- d) İyi bir fikir bulduysak öncelikle test etmeliyiz.
+- e) Fırsatlar imkanlarla ve çevre şartlarıyla ilgilidir.
+
+<details>
+<summary>Cevap</summary>
+
+**c) Bir çok başarılı girişim ilk günkü halini korumuştur.**
+
+Başarılı girişimler genellikle ilk günkü halinde kalmaz; pazardan öğrendikçe değişir ve evrim geçirir. Bu yüzden ilk günkü halini koruduklarını söyleyen ifade yanlıştır.
+
+**Dikkat:** "Parasızlıktan kapanmıştır" şıkkı da tartışmalı görünür, ama kitabın anahtarı onu doğru ifade sayıyor.
+
+Kaynak: Kitap s. 59, Kendimizi Sınayalım S7. Görüldüğü yer: deneme 6.
+
+</details>
+
+## Soru 2
+
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi müşterilerin “Yapılacak İşler Yönetimine” uygundur?
 
@@ -25,9 +50,9 @@ Kaynak: Kitap s. 59, Kendimizi Sınayalım S4. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 2
+## Soru 3
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi teknolojinin gelişmesi ile ortaya çıkmış bir inovasyondur?
 
@@ -48,9 +73,9 @@ Kaynak: Kitap s. 60, Kendimizi Sınayalım S10; LMS Bölüm 2 S8. Görüldüğü
 
 </details>
 
-## Soru 3
+## Soru 4
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi doğrudur?
 
@@ -71,9 +96,9 @@ Kaynak: Kitap s. 60, Kendimizi Sınayalım S9; LMS Bölüm 2 S5. Görüldüğü 
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi temel bir inovasyon kaynağı değildir?
 
@@ -94,9 +119,9 @@ Kaynak: Kitap s. 59, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi inovasyon çeşidi değildir?
 

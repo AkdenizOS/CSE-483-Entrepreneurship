@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 2/5 deneme
+**Kaç kez soruldu:** 2/6 deneme
 
 Firmanın "faaliyette bulunduğu mevcut iş alanları içinde veya benzer konularda yeni işlere girişmesi" durumunda firmanın hangi büyüme stratejisini uyguladığını iddia edebiliriz?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S7. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
 
 Aşağıdakilerden hangisi imtiyaz verme yönteminin sağlıklı işlemesi için imtiyaz veren ve alanın dikkat etmesi gereken belli başlı unsurlardan değildir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S10. Görüldüğü yer: derleme, de
 
 ## Soru 3
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
 
 X işletmesinin resmi bir örgüt yapısının ve pek çok örgütsel sistemlerin de oluşturulmaya başlandığı bilinmektedir. ayrıca işletmenin, muhasebe, üretim, insan kaynakları, satın alma ve pazarlama sistemlerinin de kurulmaya başlandığı bilinmektedir. diğer taraftan iletişimin resmileşmeye ve kurumsallaşmaya başlamıştır.  
 Bu ifadelerden hareketle ilgili işletme için aşağıdakilerden hangisi söylenebilir?
@@ -74,7 +74,7 @@ Kaynak: Kitap metni s. 345. Görüldüğü yer: deneme 3.
 
 ## Soru 4
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
 
 Firmaların gelişmiş ülkedeki teknolojisi ve yetkinlikleri daha gelişmiş bir firmanın, iş gücü ve diğer kaynakların daha ucuz olduğu gelişmekte olan bir ülkede faaliyet gösteren bir firma ile üretim yapmak üzere yeteneklerini birleştirme yoluyla uluslararası pazarlara açılma stratejisi hangisidir?
 
@@ -97,7 +97,7 @@ Kaynak: Kitap metni s. 352; LMS Bölüm 15 S2. Görüldüğü yer: deneme 3.
 
 ## Soru 5
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
 
 Uluslararası pazarlara ilk defa girecek hızla büyüyen şirket için en az riskli ve maliyetli metod aşağıdakilerden hangisidir?
 
@@ -120,7 +120,30 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S8. Görüldüğü yer: deneme 3.
 
 ## Soru 6
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
+
+Aşağıdakilerden hangisi büyümenin yönetimi ile ilgili doğru değildir?
+
+- a) büyümeyi kalıcı hale getirebilmek için girişimcinin içyapıyı büyüme ile uyumlu hale getirmesi önemlidir.
+- b) birçok küçük ve yeni firmaların planlama yapmadığı için planlama yeteneğinin küçük işletmelerde de daha iyi performansla ilgili olduğu iddia edilemez.
+- c) küçük işletmeler büyümek istiyorlarsa bankalar, yatırımcılar ve devlet destekleri gibi dış kaynaklardan faydalanma yoluna gitmelidirler
+- d) bu sebeple büyüme sürecinde olan yeni işletmelerin pazar araştırmasına özellikle zaman ve kaynak ayırması gerekmektedir.
+- e) büyümenin kalıcı olmasını isteyen işletmeler araştırma ve geliştirme (ar-ge) faaliyetlerine önem vermelidirler.
+
+<details>
+<summary>Cevap</summary>
+
+**b) birçok küçük ve yeni firmaların planlama yapmadığı için planlama yeteneğinin küçük işletmelerde de daha iyi performansla ilgili olduğu iddia edilemez.**
+
+Birçok küçük firmanın plan yapmaması, planlamanın onlara faydasız olduğu anlamına gelmez. Planlama yeteneği küçük işletmelerde de daha iyi performansla ilişkilidir; bu yüzden yanlış ifade budur.
+
+Kaynak: Kitap s. 355, Kendimizi Sınayalım S6. Görüldüğü yer: derleme, deneme 6.
+
+</details>
+
+## Soru 7
+
+**Kaç kez soruldu:** 1/6 deneme
 
 Aşağıdakilerden hangisi uluslararası pazarlarda faaliyet göstermek için kullanılan yöntemlerden biri değildir?
 
@@ -141,9 +164,9 @@ Kaynak: Kitap metni s. 352. Görüldüğü yer: derleme, deneme 4.
 
 </details>
 
-## Soru 7
+## Soru 8
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
 
 Bir catering firması başlangıçta sadece yemek üretimi yapmak üzere hizmet sektöründe faaliyet göstermeye başlamıştır. Takip eden süreçte ise bu üretimlerini bir restoran açarak tüketicilerine ulaştırma yoluna gitmiştir. Bu ifade edilenlerden hareketle ilgili catering firması ile ilgili aşağıdakilerden hangisi kesinlikle doğrudur?
 
@@ -166,32 +189,9 @@ Kaynak: Kitap metni s. 348. Görüldüğü yer: deneme 5.
 
 </details>
 
-## Soru 8
-
-**Kaç kez soruldu:** 0/5 deneme
-
-Aşağıdakilerden hangisi büyümenin yönetimi ile ilgili doğru değildir?
-
-- a) büyümeyi kalıcı hale getirebilmek için girişimcinin içyapıyı büyüme ile uyumlu hale getirmesi önemlidir.
-- b) birçok küçük ve yeni firmaların planlama yapmadığı için planlama yeteneğinin küçük işletmelerde de daha iyi performansla ilgili olduğu iddia edilemez.
-- c) küçük işletmeler büyümek istiyorlarsa bankalar, yatırımcılar ve devlet destekleri gibi dış kaynaklardan faydalanma yoluna gitmelidirler
-- d) bu sebeple büyüme sürecinde olan yeni işletmelerin pazar araştırmasına özellikle zaman ve kaynak ayırması gerekmektedir.
-- e) büyümenin kalıcı olmasını isteyen işletmeler araştırma ve geliştirme (ar-ge) faaliyetlerine önem vermelidirler.
-
-<details>
-<summary>Cevap</summary>
-
-**b) birçok küçük ve yeni firmaların planlama yapmadığı için planlama yeteneğinin küçük işletmelerde de daha iyi performansla ilgili olduğu iddia edilemez.**
-
-Birçok küçük firmanın plan yapmaması, planlamanın onlara faydasız olduğu anlamına gelmez. Planlama yeteneği küçük işletmelerde de daha iyi performansla ilişkilidir; bu yüzden yanlış ifade budur.
-
-Kaynak: Kitap s. 355, Kendimizi Sınayalım S6. Görüldüğü yer: derleme.
-
-</details>
-
 ## Soru 9
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 “İki veya daha fazla bağımsız işletmenin ortak stratejik amaçlar doğrultusunda oluşturduğu, her bir üyenin kimliklerini/ özerkliklerini koruduğu ancak her bir üyeye mülkiyet, operasyonel sorumluluklar ve finansal riskler ve ödüller veren bağımsız bir işletmenin kurulması” olarak tanımlanan işbirliği türü aşağıdakilerden hangisidir?
 
@@ -214,7 +214,7 @@ Kaynak: Kitap s. 355, Kendimizi Sınayalım S9. Görüldüğü yer: derleme.
 
 ## Soru 10
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Yeni ve küçük işletmelerin büyümesinde etkili olan girişimcilik yönelimini oluşturan unsurlar hangileridir?
 
@@ -237,7 +237,7 @@ Kaynak: Kitap s. 354, Kendimizi Sınayalım S2. Görüldüğü yer: derleme.
 
 ## Soru 11
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 I. maliyet liderliği  
 II. iletişim ağını genişletme  
@@ -264,7 +264,7 @@ Kaynak: Kitap metni s. 343. Görüldüğü yer: derleme.
 
 ## Soru 12
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Porter'a göre bir sektörde beş unsur, firmalar tarafından dikkate alınmalı ve analiz edilmelidir; aşağıdakilerden hangisi bunlardan biri değildir?
 
@@ -287,7 +287,7 @@ Kaynak: Kitap metni s. 342; LMS Bölüm 15 S9. Görüldüğü yer: derleme.
 
 ## Soru 13
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Farklılaştırma stratejisinin temel amacı aşağıdakilerden hangisidir?
 
@@ -310,7 +310,7 @@ Kaynak: Kitap metni s. 343. Görüldüğü yer: derleme.
 
 ## Soru 14
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi yeni kurulmuş bir işletmenin büyüme sürecinde yaşadığı kriz aşamalarından biri değildir?
 

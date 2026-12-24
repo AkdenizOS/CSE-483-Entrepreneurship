@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
 
 “Yönetici Özeti” bölümünde mutlaka olması gerekmez diyebileceğiniz bilgi aşağıdakilerden hangisidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 369, Kendimizi Sınayalım S3. Görüldüğü yer: deneme 3.
 
 ## Soru 2
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Finansal projeksiyonlar için elde edilebilecek en kolay bilgi aşağıdakilerden hangisidir?
 
@@ -50,7 +50,7 @@ Kaynak: Kitap s. 371, Kendimizi Sınayalım S10; LMS Bölüm 16 S3. Görüldüğ
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 İş Planının hangi bölümü en önemsiz bölümdür?
 

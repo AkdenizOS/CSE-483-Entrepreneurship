@@ -4,7 +4,7 @@
 
 ## Soru 1
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
 
 İşletmenin bir an için alacaklarını tahsil edilememesi durumunda kısa vadeli borçlarını ödeme gücü hakkında bilgi veren oran aşağıdakilerden hangisidir?
 
@@ -27,7 +27,7 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S8. Görüldüğü yer: derleme, den
 
 ## Soru 2
 
-**Kaç kez soruldu:** 1/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
 
 İşletmenin sahip olduğu varlıkları ve bunların kaynaklarını gösteren tabloya ne ad verilir?
 
@@ -50,7 +50,30 @@ Kaynak: Kitap s. 236, Kendimizi Sınayalım S1; LMS Bölüm 10 S6. Görüldüğ�
 
 ## Soru 3
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 1/6 deneme
+
+İşletmenin net çalışma sermayesi hakkında bilgi veren oran aşağıdakilerden hangisidir?
+
+- a) Nakit oran
+- b) Kârlılık oranı
+- c) Cari oran
+- d) Sermaye oranı
+- e) Asit-test oran
+
+<details>
+<summary>Cevap</summary>
+
+**c) Cari oran**
+
+Net çalışma sermayesi, dönen varlıklar eksi kısa vadeli borçlardır. Cari oran da aynı iki kalemi karşılaştırdığı için bu konuda bilgi verir.
+
+Kaynak: Kitap s. 237, Kendimizi Sınayalım S10; LMS Bölüm 10 S5. Görüldüğü yer: derleme, deneme 6.
+
+</details>
+
+## Soru 4
+
+**Kaç kez soruldu:** 0/6 deneme
 
 Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.  
 Dgn işletmesinin ekonomik sipariş miktarı ne olur?
@@ -72,9 +95,9 @@ Kaynak: Kitap metni s. 228; LMS Bölüm 10 S1 (aynı veri, farklı istenen). Gö
 
 </details>
 
-## Soru 4
+## Soru 5
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Ⅰ. bilanço  
 Ⅱ. gelir tablosu  
@@ -100,9 +123,9 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S4; LMS Bölüm 10 S7. Görüldüğ�
 
 </details>
 
-## Soru 5
+## Soru 6
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Bilanço eşitliğinde kaynaklara karşılık gelen kalemler toplamı aşağıdakilerden hangisidir?
 
@@ -123,9 +146,9 @@ Kaynak: Kitap metni s. 234. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 6
+## Soru 7
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Dgn işletmesinin stok bulundurma giderleri, stok tutarının %20'si, her parti için tedarik maliyeti 200 tl, birim alış fiyatı 30 tl ve gelecek dönem tahmini satışları 3000 birimdir.  
 Dgn işletmesinin ekonomik sipariş miktarı için toplam stok maliyeti aşağıdakilerden hangisidir?
@@ -147,32 +170,9 @@ Kaynak: Kitap metni s. 228; LMS Bölüm 10 S2. Görüldüğü yer: derleme.
 
 </details>
 
-## Soru 7
-
-**Kaç kez soruldu:** 0/5 deneme
-
-İşletmenin net çalışma sermayesi hakkında bilgi veren oran aşağıdakilerden hangisidir?
-
-- a) Nakit oran
-- b) Kârlılık oranı
-- c) Cari oran
-- d) Sermaye oranı
-- e) Asit-test oran
-
-<details>
-<summary>Cevap</summary>
-
-**c) Cari oran**
-
-Net çalışma sermayesi, dönen varlıklar eksi kısa vadeli borçlardır. Cari oran da aynı iki kalemi karşılaştırdığı için bu konuda bilgi verir.
-
-Kaynak: Kitap s. 237, Kendimizi Sınayalım S10; LMS Bölüm 10 S5. Görüldüğü yer: derleme.
-
-</details>
-
 ## Soru 8
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Sabit sermaye yatırımları olarak da ifade edilebilen, girişimcinin gerçekleştirmeyi düşündüğü proje ile ilgili ya da devam eden işletmecilik faaliyetleri içerisinde bilançonun duran varlıklarının finansmanını ifade eden kavram aşağıdakilerden hangisidir?
 
@@ -195,7 +195,7 @@ Kaynak: Kitap metni s. 223. Görüldüğü yer: derleme.
 
 ## Soru 9
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Bütçelerin oluşturulmasında başlangıç noktası aşağıdakilerden hangisidir?
 
@@ -218,7 +218,7 @@ Kaynak: Kitap s. 237, Kendimizi Sınayalım S5. Görüldüğü yer: derleme.
 
 ## Soru 10
 
-**Kaç kez soruldu:** 0/5 deneme
+**Kaç kez soruldu:** 0/6 deneme
 
 Aşağıdakilerden hangisi işletmenin bir an için stoklarını satamaması durumunda kısa vadeli borç ödeme kabiliyeti hakkında bilgi vermektedir?
 

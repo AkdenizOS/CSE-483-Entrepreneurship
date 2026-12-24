@@ -98,8 +98,9 @@ def readme(by_topic, place):
     old = lambda qs: sum("derleme" in q["sources"] for q in qs)
     again = lambda qs: sum(asked(q) > 1 for q in qs)
     out += ["", "## Havuz nasıl çalışıyor", "", f"{ND} denemeden çıkanlar (örnek küçük; finalin aynı düzende olacağı kesin değil):", ""]
-    if len({tuple(per(t, a) for t in group["video"]) for a in attempts}) == 1:
-        out.append("- **Video soruları kotalı.** Her denemede her videodan aynı sayıda soru geldi (yukarıdaki tablo). Video 13 ve 14'ten hiç soru yok.")
+    complete = [a for a in attempts if sum(a in q["sources"] for q in questions) == 25]
+    if len({tuple(per(t, a) for t in group["video"]) for a in complete}) == 1:
+        out.append(f"- **Video soruları kotalı.** 25 sorusu da elimizde olan {len(complete)} denemenin hepsinde her videodan aynı sayıda soru geldi (yukarıdaki tablo). Video 13 ve 14'ten hiç soru yok.")
     out += [f"- **Video:** denemelerde {len(seen_v)} farklı soru görüldü, {old(seen_v)} tanesi derlemede de vardı, {again(seen_v)} tanesi birden çok denemede çıktı.",
             f"- **KOSGEB:** denemelerde {len(seen_k)} farklı soru görüldü, {old(seen_k)} tanesi derlemede de vardı, {again(seen_k)} tanesi birden çok denemede çıktı. {sum(map(in_book_test, seen_k))} tanesi kitabın \"Kendimizi Sınayalım\" testlerinde aynen var.",
             "- Tekrar oranı yüksekse havuz küçük ve büyük ölçüde elimizde demektir; düşükse daha görmediğimiz çok soru vardır.", "",
