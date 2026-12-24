@@ -29,6 +29,7 @@ def anchor(title):
 
 
 def html_sections(source):
+    source = re.sub(r"<script\b.*?</script>", " ", source, flags=re.S)
     for n, part in enumerate(re.findall(r"<section\b.*?</section>", source, re.S), 1):
         found = re.match(r'<section\b[^>]*\bid="([^"]+)"', part)
         title = re.search(r"<h2\b.*?</h2>", part, re.S)
