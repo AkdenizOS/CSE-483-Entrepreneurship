@@ -1,0 +1,414 @@
+{
+ "lead": "Quiz soruları, KOSGEB bölümleri ve ders videolarının notları tek yerde.",
+ "start": {
+  "title": "Quiz havuzunu çöz",
+  "page": "quiz-havuzu.html#havuz"
+ },
+ "questions": [
+  "exams/2026-2027-quiz-havuzu/sorular.json",
+  "exams/2026-2027-ek-sorular/sorular.json"
+ ],
+ "parts": [
+  {
+   "title": "Sorular",
+   "note": "Quizlerde çıkan 118 soru, ayrıca 744 ek soru",
+   "items": [
+    {
+     "title": "Tüm sorularda ara",
+     "page": "quiz-havuzu.html"
+    },
+    {
+     "title": "Quiz havuzu",
+     "page": "quiz-havuzu.html#havuz",
+     "count": 118
+    },
+    {
+     "title": "KOSGEB kitap testleri",
+     "page": "quiz-havuzu.html#kitap",
+     "count": 97
+    },
+    {
+     "title": "KOSGEB çevrimiçi eğitim soruları",
+     "page": "quiz-havuzu.html#egitim",
+     "count": 125
+    },
+    {
+     "title": "KOSGEB alıştırmaları",
+     "page": "quiz-havuzu.html#ek-kitap",
+     "count": 250
+    },
+    {
+     "title": "Video alıştırmaları",
+     "page": "quiz-havuzu.html#ek-video",
+     "count": 272
+    }
+   ]
+  },
+  {
+   "title": "KOSGEB final",
+   "note": "İleri Girişimcilik, Bölüm 9–16: not, video özeti ve sorular",
+   "items": [
+    {
+     "title": "9 · Networking (Ağ Kurma)",
+     "page": "kosgeb.html?bolum=9",
+     "file": "kosgeb/ileri/09-networking.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-09",
+      "count": 17
+     }
+    },
+    {
+     "title": "10 · Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi",
+     "page": "kosgeb.html?bolum=10",
+     "file": "kosgeb/ileri/10-finansal-yapi-ve-yonetim.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-10",
+      "count": 19
+     }
+    },
+    {
+     "title": "11 · Yeni Girişimler için Finansal Kaynaklara Erişim",
+     "page": "kosgeb.html?bolum=11",
+     "file": "kosgeb/ileri/11-finansal-kaynaklara-erisim.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-11",
+      "count": 22
+     }
+    },
+    {
+     "title": "12 · Yenilik Yönetimi",
+     "page": "kosgeb.html?bolum=12",
+     "file": "kosgeb/ileri/12-yenilik-yonetimi.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-12",
+      "count": 17
+     }
+    },
+    {
+     "title": "13 · Fikri Mülkiyet Hakları",
+     "page": "kosgeb.html?bolum=13",
+     "file": "kosgeb/ileri/13-fikri-mulkiyet-haklari.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-13",
+      "count": 17
+     }
+    },
+    {
+     "title": "14 · Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim",
+     "page": "kosgeb.html?bolum=14",
+     "file": "kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-14",
+      "count": 14
+     }
+    },
+    {
+     "title": "15 · Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri",
+     "page": "kosgeb.html?bolum=15",
+     "file": "kosgeb/ileri/15-buyume-sureci-ve-stratejileri.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-15",
+      "count": 24
+     }
+    },
+    {
+     "title": "16 · İş Planı Geliştirme",
+     "page": "kosgeb.html?bolum=16",
+     "file": "kosgeb/ileri/16-is-plani-gelistirme.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-16",
+      "count": 17
+     }
+    }
+   ]
+  },
+  {
+   "title": "KOSGEB vize",
+   "note": "Geleneksel Girişimcilik, Bölüm 1–8: not, video özeti ve sorular",
+   "items": [
+    {
+     "title": "1 · Girişimcilikte Temel Kavramlar",
+     "page": "kosgeb.html?bolum=1",
+     "file": "kosgeb/geleneksel/01-girisimcilikte-temel-kavramlar.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-01",
+      "count": 53
+     }
+    },
+    {
+     "title": "2 · Girişim Fırsatlarını Görme ve Fikir Yaratma/Geliştirme",
+     "page": "kosgeb.html?bolum=2",
+     "file": "kosgeb/geleneksel/02-firsatlar-ve-fikir-gelistirme.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-02",
+      "count": 49
+     }
+    },
+    {
+     "title": "3 · Yapılabilirlik Analizi",
+     "page": "kosgeb.html?bolum=3",
+     "file": "kosgeb/geleneksel/03-yapilabilirlik-analizi.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-03",
+      "count": 51
+     }
+    },
+    {
+     "title": "4 · İş Modelleri, Müşteriler, Değer Önerileri ve Gelir Kaynakları",
+     "page": "kosgeb.html?bolum=4",
+     "file": "kosgeb/geleneksel/04-is-modelleri-musteriler-deger-onerileri.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-04",
+      "count": 51
+     }
+    },
+    {
+     "title": "5 · Ekonomi, Endüstri, Rekabet ve Müşteri Analizi",
+     "page": "kosgeb.html?bolum=5",
+     "file": "kosgeb/geleneksel/05-ekonomi-endustri-rekabet-musteri-analizi.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-05",
+      "count": 48
+     }
+    },
+    {
+     "title": "6 · Hukuki Altyapı",
+     "page": "kosgeb.html?bolum=6",
+     "file": "kosgeb/geleneksel/06-hukuki-altyapi.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-06",
+      "count": 51
+     }
+    },
+    {
+     "title": "7 · Girişimin Etik Temelleri",
+     "page": "kosgeb.html?bolum=7",
+     "file": "kosgeb/geleneksel/07-girisimin-etik-temelleri.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-07",
+      "count": 52
+     }
+    },
+    {
+     "title": "8 · Pazarlama İlkeleri ve Yönetimi",
+     "page": "kosgeb.html?bolum=8",
+     "file": "kosgeb/geleneksel/08-pazarlama-ilkeleri-ve-yonetimi.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-08",
+      "count": 49
+     }
+    }
+   ]
+  },
+  {
+   "title": "Ders videoları",
+   "note": "15 videonun görselli notları, Türkçe ve İngilizce",
+   "items": [
+    {
+     "title": "1 · Teknoloji kahramanları",
+     "page": "video-notlari.html?sayfa=tr/01-tech-heroes.html",
+     "file": "resources/videos/tr/01-tech-heroes.html"
+    },
+    {
+     "title": "2 · Girişimciler nasıl başladı",
+     "page": "video-notlari.html?sayfa=tr/02-how-entrepreneurs-started.html",
+     "file": "resources/videos/tr/02-how-entrepreneurs-started.html"
+    },
+    {
+     "title": "3 · Girişimcilik fırsatları",
+     "page": "video-notlari.html?sayfa=tr/03-entrepreneurial-opportunities.html",
+     "file": "resources/videos/tr/03-entrepreneurial-opportunities.html"
+    },
+    {
+     "title": "4 · Fikri bulmak",
+     "page": "video-notlari.html?sayfa=tr/04-getting-the-idea.html",
+     "file": "resources/videos/tr/04-getting-the-idea.html"
+    },
+    {
+     "title": "5 · Çözüm geliştirme",
+     "page": "video-notlari.html?sayfa=tr/05-solution-development.html",
+     "file": "resources/videos/tr/05-solution-development.html"
+    },
+    {
+     "title": "6 · Müşteri keşfi ve doğrulama",
+     "page": "video-notlari.html?sayfa=tr/06-customer-discovery-and-validation.html",
+     "file": "resources/videos/tr/06-customer-discovery-and-validation.html"
+    },
+    {
+     "title": "7 · Minimum viable product (MVP)",
+     "page": "video-notlari.html?sayfa=tr/07-minimum-viable-product.html",
+     "file": "resources/videos/tr/07-minimum-viable-product.html"
+    },
+    {
+     "title": "8 · Müşteri katılımı",
+     "page": "video-notlari.html?sayfa=tr/08-customer-involvement.html",
+     "file": "resources/videos/tr/08-customer-involvement.html"
+    },
+    {
+     "title": "9 · İş modeli",
+     "page": "video-notlari.html?sayfa=tr/09-business-model.html",
+     "file": "resources/videos/tr/09-business-model.html"
+    },
+    {
+     "title": "10 · Uygulamada iş modelleri",
+     "page": "video-notlari.html?sayfa=tr/10-business-model-in-practice.html",
+     "file": "resources/videos/tr/10-business-model-in-practice.html"
+    },
+    {
+     "title": "11 · Fon bulmak",
+     "page": "video-notlari.html?sayfa=tr/11-funding.html",
+     "file": "resources/videos/tr/11-funding.html"
+    },
+    {
+     "title": "12 · Uygulamada fonlama",
+     "page": "video-notlari.html?sayfa=tr/12-funding-in-practice.html",
+     "file": "resources/videos/tr/12-funding-in-practice.html"
+    },
+    {
+     "title": "13 · Ekosistemindeki yeniliği kaldıraç olarak kullanmak",
+     "page": "video-notlari.html?sayfa=tr/13-innovation-ecosystem.html",
+     "file": "resources/videos/tr/13-innovation-ecosystem.html"
+    },
+    {
+     "title": "14 · Uygulamada ekosistemler",
+     "page": "video-notlari.html?sayfa=tr/14-ecosystem-in-practice.html",
+     "file": "resources/videos/tr/14-ecosystem-in-practice.html"
+    },
+    {
+     "title": "15 · Fikirleri iş planında toplamak",
+     "page": "video-notlari.html?sayfa=tr/15-wrapping-up.html",
+     "file": "resources/videos/tr/15-wrapping-up.html"
+    }
+   ]
+  },
+  {
+   "title": "Konu dersleri",
+   "note": "Haftalık konuların etkileşimli anlatımı, 13 ders",
+   "items": [
+    {
+     "slug": "girisimcilik-nedir",
+     "title": "Girişimcilik nedir: türler ve myth'ler",
+     "lecture": "W1–W2",
+     "min": 43,
+     "desc": "Entrepreneur, manager ve investor farkı, girişimcilik türleri, KOBİ sınıflandırması, yeni işler neden batar, girişimcilik myth'leri.",
+     "tags": [
+      "Eski KOSGEB sorusu"
+     ]
+    },
+    {
+     "slug": "firsat-yaraticilik-yenilik",
+     "title": "İş fırsatı, yaratıcılık ve innovation",
+     "lecture": "W3",
+     "min": 41,
+     "desc": "Fikir ile fırsat farkı, information asymmetry, gizli ihtiyaçlar, value proposition canvas, empathy map, Rogers'ın benimseme grupları.",
+     "tags": [
+      "Eski KOSGEB sorusu"
+     ]
+    },
+    {
+     "slug": "musteri-kesfi-ve-mvp",
+     "title": "Customer discovery, beachhead market ve MVP",
+     "lecture": "TTE01x 05–08",
+     "min": 42,
+     "desc": "Go out of the building, beachhead market ve persona, müşteri görüşmesi, Webvan ve Zappos, landing page, Wizard of Oz ve Concierge MVP.",
+     "tags": [
+      "Eski KOSGEB sorusu"
+     ]
+    },
+    {
+     "slug": "ekosistem-turkiye-dunya",
+     "title": "Türkiye'de ve dünyada girişimcilik ekosistemi",
+     "lecture": "W4",
+     "min": 44,
+     "desc": "Complements ve ecosystem pie model, partner seçme stratejileri, Türkiye'deki destek kurumları, Silicon Valley, Avrupa ve Asya.",
+     "tags": []
+    },
+    {
+     "slug": "fizibilite-ve-kurulus-yeri",
+     "title": "Feasibility, hukuki yapı ve kuruluş yeri",
+     "lecture": "W5–W6",
+     "min": 40,
+     "desc": "Fizibilite etüdünün dört boyutu, misyon ve vizyon, şahıs işletmesi, limited ve anonim şirket, ağırlıklı puanlama ile kuruluş yeri.",
+     "tags": [
+      "Hesap"
+     ]
+    },
+    {
+     "slug": "pazar-arastirmasi",
+     "title": "Market research: segmentation, TAM/SAM/SOM, SWOT",
+     "lecture": "W7",
+     "min": 45,
+     "desc": "Primary ve secondary research, segmentation ve hedef segment, sampling ve sample size, competitor analysis ve SWOT, TAM, SAM, SOM.",
+     "tags": [
+      "Hesap"
+     ]
+    },
+    {
+     "slug": "pazarlama-plani",
+     "title": "Pazarlama planı: 4P, positioning, pricing",
+     "lecture": "W8",
+     "min": 42,
+     "desc": "Pazarlama körlüğü, 4P, positioning, değere göre fiyat, skimming ve penetration, dağıtım kanalları, CAC ve LTV, sales forecast.",
+     "tags": [
+      "Eski KOSGEB sorusu"
+     ]
+    },
+    {
+     "slug": "uretim-ve-yonetim-plani",
+     "title": "Üretim planı ve yönetim planı",
+     "lecture": "W9–W10",
+     "min": 39,
+     "desc": "Capacity ve technology selection, make-or-buy, layout, inventory ve quality control, yazılımda development plan, ekip, equity ve vesting.",
+     "tags": []
+    },
+    {
+     "slug": "finans-plani-ve-fonlama",
+     "title": "Finans planı: break-even, cash flow, fonlama",
+     "lecture": "W11",
+     "min": 42,
+     "desc": "Kuruluş maliyeti ve işletme sermayesi, üç finansal tablo, başabaş noktası, kâr nakit değildir, fonlama aşamaları, equity ve dilution.",
+     "tags": [
+      "Hesap"
+     ]
+    },
+    {
+     "slug": "is-modeli",
+     "title": "İş modeli: Business Model Canvas",
+     "lecture": "W12",
+     "min": 43,
+     "desc": "Business Model Canvas'ın dokuz bloğu, revenue model'ler, reseller ve franchising, platform ve pazaryeri, Nowi, Snocom, Bitsensor ve Tide.",
+     "tags": [
+      "Eski KOSGEB sorusu"
+     ]
+    },
+    {
+     "slug": "girisim-etigi",
+     "title": "Girişimin etik temelleri",
+     "lecture": "KOSGEB Bölüm 7",
+     "min": 45,
+     "desc": "Etik ve ahlak, girişimcinin bireysel ve sosyal sorumlulukları, beş etik ilke, etik liderlik; Bölüm 7'nin on öz değerlendirme sorusu.",
+     "tags": [
+      "KOSGEB Bölüm 7"
+     ]
+    },
+    {
+     "slug": "is-plani-pitch-unlu-girisimciler",
+     "title": "İş planı, pitch ve ünlü girişimciler",
+     "lecture": "W13–W14",
+     "min": 37,
+     "desc": "İş planının amacı ve bölümleri, pitch'te who cares ve why you, ünlü girişimci vakalarını okumak, survivorship bias.",
+     "tags": [
+      "Dönem projesi"
+     ]
+    },
+    {
+     "slug": "final-review",
+     "title": "Final çalışma dersi",
+     "lecture": "Final",
+     "min": 47,
+     "desc": "İleri Girişimcilik konularını bir iş vakasında dene ve kararlarını gerekçelendir."
+    }
+   ]
+  }
+ ]
+}
