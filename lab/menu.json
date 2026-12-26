@@ -10,121 +10,9 @@
  ],
  "parts": [
   {
-   "title": "Sorular",
-   "note": "Quizlerde çıkan 122 soru, ayrıca 740 ek soru",
-   "items": [
-    {
-     "title": "Tüm sorularda ara",
-     "page": "quiz-havuzu.html"
-    },
-    {
-     "title": "Quiz havuzu",
-     "page": "quiz-havuzu.html#havuz",
-     "count": 122
-    },
-    {
-     "title": "KOSGEB kitap testleri",
-     "page": "quiz-havuzu.html#kitap",
-     "count": 93
-    },
-    {
-     "title": "KOSGEB çevrimiçi eğitim soruları",
-     "page": "quiz-havuzu.html#egitim",
-     "count": 125
-    },
-    {
-     "title": "KOSGEB alıştırmaları",
-     "page": "quiz-havuzu.html#ek-kitap",
-     "count": 250
-    },
-    {
-     "title": "Video alıştırmaları",
-     "page": "quiz-havuzu.html#ek-video",
-     "count": 272
-    }
-   ]
-  },
-  {
-   "title": "KOSGEB final",
-   "note": "İleri Girişimcilik, Bölüm 9–16: not, video özeti ve sorular",
-   "items": [
-    {
-     "title": "9 · Networking (Ağ Kurma)",
-     "page": "kosgeb.html?bolum=9",
-     "file": "kosgeb/ileri/09-networking.md",
-     "questions": {
-      "page": "quiz-havuzu.html#kosgeb-09",
-      "count": 17
-     }
-    },
-    {
-     "title": "10 · Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi",
-     "page": "kosgeb.html?bolum=10",
-     "file": "kosgeb/ileri/10-finansal-yapi-ve-yonetim.md",
-     "questions": {
-      "page": "quiz-havuzu.html#kosgeb-10",
-      "count": 19
-     }
-    },
-    {
-     "title": "11 · Yeni Girişimler için Finansal Kaynaklara Erişim",
-     "page": "kosgeb.html?bolum=11",
-     "file": "kosgeb/ileri/11-finansal-kaynaklara-erisim.md",
-     "questions": {
-      "page": "quiz-havuzu.html#kosgeb-11",
-      "count": 22
-     }
-    },
-    {
-     "title": "12 · Yenilik Yönetimi",
-     "page": "kosgeb.html?bolum=12",
-     "file": "kosgeb/ileri/12-yenilik-yonetimi.md",
-     "questions": {
-      "page": "quiz-havuzu.html#kosgeb-12",
-      "count": 17
-     }
-    },
-    {
-     "title": "13 · Fikri Mülkiyet Hakları",
-     "page": "kosgeb.html?bolum=13",
-     "file": "kosgeb/ileri/13-fikri-mulkiyet-haklari.md",
-     "questions": {
-      "page": "quiz-havuzu.html#kosgeb-13",
-      "count": 17
-     }
-    },
-    {
-     "title": "14 · Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim",
-     "page": "kosgeb.html?bolum=14",
-     "file": "kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md",
-     "questions": {
-      "page": "quiz-havuzu.html#kosgeb-14",
-      "count": 14
-     }
-    },
-    {
-     "title": "15 · Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri",
-     "page": "kosgeb.html?bolum=15",
-     "file": "kosgeb/ileri/15-buyume-sureci-ve-stratejileri.md",
-     "questions": {
-      "page": "quiz-havuzu.html#kosgeb-15",
-      "count": 24
-     }
-    },
-    {
-     "title": "16 · İş Planı Geliştirme",
-     "page": "kosgeb.html?bolum=16",
-     "file": "kosgeb/ileri/16-is-plani-gelistirme.md",
-     "questions": {
-      "page": "quiz-havuzu.html#kosgeb-16",
-      "count": 17
-     }
-    }
-   ]
-  },
-  {
    "title": "KOSGEB vize",
    "note": "Geleneksel Girişimcilik, Bölüm 1–8: not, video özeti ve sorular",
+   "exam": "vize",
    "items": [
     {
      "title": "1 · Girişimcilikte Temel Kavramlar",
@@ -197,6 +85,127 @@
       "page": "quiz-havuzu.html#kosgeb-08",
       "count": 49
      }
+    }
+   ]
+  },
+  {
+   "title": "KOSGEB final",
+   "note": "İleri Girişimcilik, Bölüm 9–16: not, video özeti ve sorular",
+   "exam": "final",
+   "items": [
+    {
+     "title": "9 · Networking (Ağ Kurma)",
+     "page": "kosgeb.html?bolum=9",
+     "file": "kosgeb/ileri/09-networking.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-09",
+      "count": 17
+     }
+    },
+    {
+     "title": "10 · Girişimin Finansal Yapısının Belirlenmesi ve Yönetimi",
+     "page": "kosgeb.html?bolum=10",
+     "file": "kosgeb/ileri/10-finansal-yapi-ve-yonetim.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-10",
+      "count": 19
+     }
+    },
+    {
+     "title": "11 · Yeni Girişimler için Finansal Kaynaklara Erişim",
+     "page": "kosgeb.html?bolum=11",
+     "file": "kosgeb/ileri/11-finansal-kaynaklara-erisim.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-11",
+      "count": 22
+     }
+    },
+    {
+     "title": "12 · Yenilik Yönetimi",
+     "page": "kosgeb.html?bolum=12",
+     "file": "kosgeb/ileri/12-yenilik-yonetimi.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-12",
+      "count": 17
+     }
+    },
+    {
+     "title": "13 · Fikri Mülkiyet Hakları",
+     "page": "kosgeb.html?bolum=13",
+     "file": "kosgeb/ileri/13-fikri-mulkiyet-haklari.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-13",
+      "count": 17
+     }
+    },
+    {
+     "title": "14 · Girişimin Profesyonel Yönetimi ve KOBİ'lerde Stratejik Yönetim",
+     "page": "kosgeb.html?bolum=14",
+     "file": "kosgeb/ileri/14-profesyonel-yonetim-ve-stratejik-yonetim.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-14",
+      "count": 14
+     }
+    },
+    {
+     "title": "15 · Büyüme Sürecinin Yönetimi ve Büyüme Stratejileri",
+     "page": "kosgeb.html?bolum=15",
+     "file": "kosgeb/ileri/15-buyume-sureci-ve-stratejileri.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-15",
+      "count": 24
+     }
+    },
+    {
+     "title": "16 · İş Planı Geliştirme",
+     "page": "kosgeb.html?bolum=16",
+     "file": "kosgeb/ileri/16-is-plani-gelistirme.md",
+     "questions": {
+      "page": "quiz-havuzu.html#kosgeb-16",
+      "count": 17
+     }
+    },
+    {
+     "slug": "final-review",
+     "title": "Final çalışma dersi",
+     "lecture": "Final",
+     "min": 47,
+     "desc": "İleri Girişimcilik konularını bir iş vakasında dene ve kararlarını gerekçelendir."
+    }
+   ]
+  },
+  {
+   "title": "Sorular",
+   "note": "Quizlerde çıkan 122 soru, ayrıca 740 ek soru",
+   "items": [
+    {
+     "title": "Tüm sorularda ara",
+     "page": "quiz-havuzu.html"
+    },
+    {
+     "title": "Quiz havuzu",
+     "page": "quiz-havuzu.html#havuz",
+     "count": 122
+    },
+    {
+     "title": "KOSGEB kitap testleri",
+     "page": "quiz-havuzu.html#kitap",
+     "count": 93
+    },
+    {
+     "title": "KOSGEB çevrimiçi eğitim soruları",
+     "page": "quiz-havuzu.html#egitim",
+     "count": 125
+    },
+    {
+     "title": "KOSGEB alıştırmaları",
+     "page": "quiz-havuzu.html#ek-kitap",
+     "count": 250
+    },
+    {
+     "title": "Video alıştırmaları",
+     "page": "quiz-havuzu.html#ek-video",
+     "count": 272
     }
    ]
   },
@@ -283,7 +292,7 @@
   },
   {
    "title": "Konu dersleri",
-   "note": "Haftalık konuların etkileşimli anlatımı, 13 ders",
+   "note": "Haftalık konuların etkileşimli anlatımı, 12 ders",
    "items": [
     {
      "slug": "girisimcilik-nedir",
@@ -400,13 +409,6 @@
      "tags": [
       "Dönem projesi"
      ]
-    },
-    {
-     "slug": "final-review",
-     "title": "Final çalışma dersi",
-     "lecture": "Final",
-     "min": 47,
-     "desc": "İleri Girişimcilik konularını bir iş vakasında dene ve kararlarını gerekçelendir."
     }
    ]
   }
