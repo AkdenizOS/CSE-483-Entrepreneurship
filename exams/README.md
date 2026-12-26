@@ -26,7 +26,7 @@ when this was used.
 
 KOSGEB (Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi
 Başkanlığı) is Türkiye's SME development agency and its support programmes come up
-in week 4 — see [`weeks/04-examples.md`](../weeks/04-examples.md).
+in week 4 — see the [lab lesson](https://akdenizos.org/lab/cse-483/?konu=ekosistem-turkiye-dunya).
 
 ## Adding a paper
 
