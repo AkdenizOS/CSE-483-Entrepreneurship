@@ -42,29 +42,29 @@ business model, weeks 13-14 are cases.
 for one more section of a plan for the *same* venture. If you carry one idea
 through, the project (30%) is finished by week 12 as a by-product of attending.
 
-**2. Open the lesson you are on** in the [lab](https://akdenizos.org/lab/cse-483/). This course is definitional —
+**2. Open the lesson you are on** in the [lab](https://akdenizos.org/lec/cse-483/). This course is definitional —
 if you can define every bolded term in a lesson, you know that week.
 
 **3. Use the CSE 321 statistics for week 7.** Market research is sampling; you have
 already done confidence intervals.
 
 **4. The exams come from KOSGEB.** The midterm is KOSGEB's *Geleneksel Girişimcilik* training,
-the final its *İleri Girişimcilik* training. [`kosgeb/`](kosgeb/README.md) has the KOSGEB handbook
+the final its *İleri Girişimcilik* training. [`kosgeb/`](resources/kosgeb/README.md) has the KOSGEB handbook
 (PDF) and a study note for each of its 16 chapters, with video summaries and the book's own
 self-test answers. [`exams/undated-kosgeb-sinav3/`](exams/undated-kosgeb-sinav3/) holds material a
 previous student collected for an exam on it. [`exams/2026-2027-quiz-havuzu/`](exams/2026-2027-quiz-havuzu/)
 has the Moodle quiz questions with answers, sorted by course video and KOSGEB chapter; solve them as a
-quiz on the [lab page](https://akdenizos.org/lab/cse-483/quiz-havuzu.html).
+quiz on the [lab page](https://akdenizos.org/lec/cse-483/?sorular).
 Practice questions that have not appeared in a quiz are kept apart in
 [`exams/2026-2027-ek-sorular/`](exams/2026-2027-ek-sorular/). Read the chapter notes, each with a link to
-its own questions, on the [lab's KOSGEB page](https://akdenizos.org/lab/cse-483/kosgeb.html).
+its own questions, on the [lab's KOSGEB page](https://akdenizos.org/lec/cse-483/).
 
 **5. Keep your notes in your own folder** — see [Taking notes](#taking-notes).
 
 **6. Read the course videos.** [`resources/videos/`](resources/videos/index.html) has one
 illustrated page for each of the 15 *Entrepreneurship for Engineers* (TTE01x) videos, in English
 and in [Turkish](resources/videos/tr/index.html). Read them on the
-[lab page](https://akdenizos.org/lab/cse-483/video-notlari.html), which loads them from this repository.
+[lab page](https://akdenizos.org/lec/cse-483/?not=resources/videos/tr/01-tech-heroes.html), which loads them from this repository.
 
 ## Layout
 
@@ -81,7 +81,7 @@ kosgeb/          KOSGEB handbook (PDF) and chapter notes in Turkish: geleneksel/
 ## Source of truth
 
 This repository holds the questions, KOSGEB notes, video notes and interactive lessons. The
-[lab](https://akdenizos.org/lab/cse-483/) reads them from the `main` branch and keeps no copy, so
+[lab](https://akdenizos.org/lec/cse-483/) reads them from the `main` branch and keeps no copy, so
 write and correct them here. [`lab/`](lab/README.md) has the lessons and the lab's menu;
 `python3 exams/olustur.py` refreshes the menu and the search index from the questions, chapters and
 video pages.
@@ -121,7 +121,7 @@ shared pages — which is the point.
 
 | Term | Instructor | Schedule | Midterm | Final | Notes |
 |------|-----------|----------|---------|-------|-------|
-| Fall 2026-2027 | TBD — fill in during week 1 | Fridays 10:30–12:20, D205 | KOSGEB *Geleneksel Girişimcilik*: questions from its videos and handbook chapters 1–8 ([kosgeb/](kosgeb/README.md)) | KOSGEB *İleri Girişimcilik* (handbook chapters 9–16) | [Lab lessons](https://akdenizos.org/lab/cse-483/) |
+| Fall 2026-2027 | TBD — fill in during week 1 | Fridays 10:30–12:20, D205 | KOSGEB *Geleneksel Girişimcilik*: questions from its videos and handbook chapters 1–8 ([kosgeb/](resources/kosgeb/README.md)) | KOSGEB *İleri Girişimcilik* (handbook chapters 9–16) | [Lab lessons](https://akdenizos.org/lec/cse-483/) |
 | undated | — | — | — | — | KOSGEB exam material collected by a previous student ([exams/undated-kosgeb-sinav3/](exams/undated-kosgeb-sinav3/)) |
 
 ## Contributing
